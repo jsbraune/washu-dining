@@ -22,6 +22,8 @@ struct Place: Codable, Identifiable, Hashable {
     var area: String?
     var building: String?
     var description: String?
+    var lat: Double?
+    var lng: Double?
     var parent: String?
     var tags: [String]?
     var links: [String]?

@@ -22,6 +22,7 @@ struct CafesView: View {
                                             VStack(alignment: .leading, spacing: 2) {
                                                 Text(p.name).font(.body.weight(.semibold))
                                                 if let b = p.building { Text(b).font(.footnote).foregroundStyle(.secondary) }
+                                                WalkLabel(place: p)
                                             }
                                             Spacer(minLength: 8)
                                             StatusBadge(status: p.hours.status(at: store.now))
@@ -53,7 +54,10 @@ struct PlaceDetailView: View {
                         Spacer()
                         StatusBadge(status: place.hours.status(at: store.now))
                     }
-                    if let b = place.building { Text(b).foregroundStyle(.secondary) }
+                    HStack(spacing: 10) {
+                        if let b = place.building { Text(b).foregroundStyle(.secondary) }
+                        WalkLabel(place: place)
+                    }
                     if let d = place.description { ExpandableText(markdown: d).padding(.top, 4) }
                 }
                 .padding(.vertical, 4)
@@ -205,6 +209,7 @@ struct CafeItemDetailView: View {
         }
         .listStyle(.insetGrouped)
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar { ToolbarItem(placement: .topBarTrailing) { StarButton(term: item.name) } }
     }
 }
 

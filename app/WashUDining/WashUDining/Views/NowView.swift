@@ -3,7 +3,10 @@ import SwiftUI
 /// Everything open now, grouped by campus area.
 struct NowView: View {
     @Environment(MenuStore.self) private var store
+    @Environment(LocationModel.self) private var location
     @Binding var tab: String
+    @State private var showMap = false
+    @State private var path: [Place] = []
 
     private let areas = ["South 40", "Danforth", "The Village", "West Campus"]
 
@@ -15,11 +18,25 @@ struct NowView: View {
     }
 
     var body: some View {
-        NavigationStack {
+        NavigationStack(path: $path) {
             VStack(spacing: 0) {
-                BrandHeader(title: title)
-                content
+                BrandHeader(title: title) {
+                    Button { withAnimation { showMap.toggle() } } label: {
+                        Image(systemName: showMap ? "list.bullet" : "map")
+                            .font(.system(size: 18, weight: .semibold))
+                            .foregroundStyle(.white)
+                            .frame(width: 44, height: 36)
+                            .contentShape(Rectangle())
+                    }
+                    .accessibilityLabel(showMap ? "Show list" : "Show map")
+                }
+                if showMap, case .ready = store.state {
+                    NowMapView(places: mapPlaces, open: open)
+                } else {
+                    content
+                }
             }
+            .onAppear { location.start() }
             .toolbar(.hidden, for: .navigationBar)
             .navigationDestination(for: Place.self) { PlaceDetailView(place: $0) }
         }
@@ -56,9 +73,24 @@ struct NowView: View {
             $0.area == area && ["hall", "cafe", "market"].contains($0.kind) && $0.parent == nil
         }
         return shown.sorted { a, b in
-            let ka = (a.kind == "hall" ? 0 : 1, a.hours.status(at: store.now).isOpen ? 0 : 1, a.name)
-            let kb = (b.kind == "hall" ? 0 : 1, b.hours.status(at: store.now).isOpen ? 0 : 1, b.name)
+            let ka = (a.kind == "hall" ? 0 : 1, a.hours.status(at: store.now).isOpen ? 0 : 1, location.meters(to: a) ?? 0, a.name)
+            let kb = (b.kind == "hall" ? 0 : 1, b.hours.status(at: store.now).isOpen ? 0 : 1, location.meters(to: b) ?? 0, b.name)
             return ka < kb
+        }
+    }
+
+    private var mapPlaces: [Place] {
+        store.places.filter { ["hall", "cafe", "market"].contains($0.kind) && $0.parent == nil && $0.lat != nil }
+    }
+
+    /// Halls open in the Halls tab; everything else pushes its detail page.
+    private func open(_ p: Place) {
+        if p.kind == "hall" {
+            store.selectedHall = p.slug
+            store.selectedDate = Campus.isoDate(Date())
+            tab = "halls"
+        } else {
+            path.append(p)
         }
     }
 
@@ -92,6 +124,7 @@ struct NowView: View {
                 if !subtitle.isEmpty {
                     Text(subtitle).font(.footnote).foregroundStyle(.secondary).lineLimit(2)
                 }
+                WalkLabel(place: p)
             }
             Spacer(minLength: 8)
             StatusBadge(status: status)

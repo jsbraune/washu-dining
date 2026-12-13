@@ -27,6 +27,7 @@ struct HallsView: View {
                     }
                     .pickerStyle(.segmented)
                     DateStrip(dates: store.pickerDates, selection: $store.selectedDate)
+                    mealControls
                 }
                 .padding(.horizontal, 16)
                 .padding(.top, 12)
@@ -47,23 +48,32 @@ struct HallsView: View {
         }
     }
 
+    /// Meal picker with a small filter button; shown only when a menu is posted.
+    @ViewBuilder private var mealControls: some View {
+        if let day, day.posted {
+            let meal = day.meals.first { $0.name == mealName } ?? day.meals[0]
+            VStack(alignment: .leading, spacing: 6) {
+                HStack(spacing: 4) {
+                    if day.meals.count > 1 {
+                        Picker("Meal", selection: Binding(get: { meal.name }, set: { mealName = $0 })) {
+                            ForEach(day.meals) { Text($0.name).tag($0.name) }
+                        }
+                        .pickerStyle(.segmented)
+                    } else {
+                        Text(meal.name).font(.subheadline.weight(.semibold))
+                        Spacer()
+                    }
+                    FilterButton(show: $showFilters)
+                }
+                FilterSummary()
+            }
+        }
+    }
+
     @ViewBuilder private var menu: some View {
         if let day, day.posted {
             let meal = day.meals.first { $0.name == mealName } ?? day.meals[0]
             List {
-                Section {
-                    VStack(spacing: 10) {
-                        if day.meals.count > 1 {
-                            Picker("Meal", selection: Binding(get: { meal.name }, set: { mealName = $0 })) {
-                                ForEach(day.meals) { Text($0.name).tag($0.name) }
-                            }
-                            .pickerStyle(.segmented)
-                        }
-                        FilterChips(showAll: $showFilters)
-                    }
-                    .listRowBackground(Color.clear)
-                    .listRowInsets(EdgeInsets())
-                }
                 let stations = filters.apply(meal)
                 if stations.isEmpty {
                     Section { Text("Nothing matches your filters.").foregroundStyle(.secondary) }
@@ -141,40 +151,49 @@ struct DateStrip: View {
     }
 }
 
-struct FilterChips: View {
+struct FilterButton: View {
     @Environment(Filters.self) private var filters
-    @Binding var showAll: Bool
+    @Binding var show: Bool
 
     var body: some View {
-        ScrollView(.horizontal, showsIndicators: false) {
+        Button { show = true } label: {
+            Image(systemName: filters.isActive
+                  ? "line.3.horizontal.decrease.circle.fill" : "line.3.horizontal.decrease.circle")
+                .font(.title2)
+                .foregroundStyle(filters.isActive ? Theme.accent : Color.secondary)
+                .frame(width: 44, height: 44)
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .zIndex(1)  // the segmented picker's touch margin otherwise swallows taps here
+        .accessibilityLabel(filters.isActive ? "Filters on" : "Filters")
+    }
+}
+
+/// One quiet line, only when something is filtered: "Vegan · hiding milk, egg  Clear".
+struct FilterSummary: View {
+    @Environment(Filters.self) private var filters
+
+    var body: some View {
+        if filters.isActive {
             HStack(spacing: 6) {
-                ForEach(DietTag.allCases) { tag in
-                    let on = filters.diets.contains(tag)
-                    chip(tag.label, on: on) {
-                        if on { filters.diets.remove(tag) } else { filters.diets.insert(tag) }
-                    }
+                Text(summary).foregroundStyle(.secondary).lineLimit(1)
+                Button("Clear") {
+                    filters.diets = []
+                    filters.excludedAllergens = []
                 }
-                let n = filters.excludedAllergens.count
-                chip(n == 0 ? "Allergens" : "No \(n) allergen\(n == 1 ? "" : "s")", on: n > 0, icon: "line.3.horizontal.decrease") {
-                    showAll = true
-                }
+                .foregroundStyle(Theme.accent)
+                .buttonStyle(.plain)
             }
-            .padding(.horizontal, 2)
+            .font(.footnote)
         }
     }
 
-    private func chip(_ text: String, on: Bool, icon: String? = nil, action: @escaping () -> Void) -> some View {
-        Button(action: action) {
-            HStack(spacing: 4) {
-                if let icon { Image(systemName: icon).font(.caption2) }
-                Text(text)
-            }
-            .font(.footnote.weight(.medium))
-            .padding(.horizontal, 12).padding(.vertical, 6)
-            .foregroundStyle(on ? Color.white : Color.primary)
-            .background(on ? Theme.red : Color(.secondarySystemFill), in: Capsule())
-        }
-        .buttonStyle(.plain)
+    private var summary: String {
+        var parts = DietTag.allCases.filter { filters.diets.contains($0) }.map(\.label)
+        let a = Filters.allergens.filter { filters.excludedAllergens.contains($0) }
+        if !a.isEmpty { parts.append("hiding " + a.joined(separator: ", ")) }
+        return parts.joined(separator: " · ")
     }
 }
 
@@ -214,6 +233,13 @@ struct FiltersView: View {
     var body: some View {
         NavigationStack {
             List {
+                Section("Show only") {
+                    ForEach(DietTag.allCases) { tag in
+                        Toggle(tag.label, isOn: Binding(
+                            get: { filters.diets.contains(tag) },
+                            set: { if $0 { filters.diets.insert(tag) } else { filters.diets.remove(tag) } }))
+                    }
+                }
                 Section {
                     ForEach(Filters.allergens, id: \.self) { a in
                         Toggle(a.capitalized, isOn: Binding(
@@ -226,11 +252,11 @@ struct FiltersView: View {
                     Text("Hidden means no declared allergen, not safe. Sodexo warns any item may contain or contact major allergens.")
                 }
             }
-            .navigationTitle("Allergens")
+            .navigationTitle("Filters")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) {
-                    Button("Clear") { filters.excludedAllergens = [] }
+                    Button("Clear") { filters.diets = []; filters.excludedAllergens = [] }
                 }
                 ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } }
             }

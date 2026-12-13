@@ -49,6 +49,7 @@ struct ItemDetailView: View {
         }
         .listStyle(.insetGrouped)
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar { ToolbarItem(placement: .topBarTrailing) { StarButton(term: item.name) } }
     }
 
     static func tagName(_ t: String) -> String {

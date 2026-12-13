@@ -4,13 +4,32 @@ import SwiftUI
 struct WashUDiningApp: App {
     @State private var store = MenuStore()
     @State private var filters = Filters()
+    @State private var location = LocationModel()
+    @State private var favorites = Favorites()
+    @State private var showSplash = true
 
     var body: some Scene {
         WindowGroup {
-            RootView()
-                .environment(store)
-                .environment(filters)
-                .task { await store.loadAll() }
+            ZStack {
+                RootView()
+                    .environment(store)
+                    .environment(filters)
+                    .environment(location)
+                    .environment(favorites)
+                    .task { await store.loadAll() }
+                if showSplash {
+                    SplashView()
+                        .transition(.opacity)
+                        .zIndex(1)
+                }
+            }
+            .task {
+                try? await Task.sleep(for: .seconds(1.3))
+                #if DEBUG
+                if UserDefaults.standard.bool(forKey: "holdSplash") { return }  // -holdSplash YES
+                #endif
+                withAnimation(.easeOut(duration: 0.35)) { showSplash = false }
+            }
         }
     }
 }
@@ -35,9 +54,10 @@ struct RootView: View {
 }
 
 /// Red header bar: WashU logo, "Dining", and a serif title line.
-struct BrandHeader: View {
+struct BrandHeader<Accessory: View>: View {
     var title: String
     var trailing: String = "Dining"
+    @ViewBuilder var accessory: () -> Accessory
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
@@ -48,9 +68,13 @@ struct BrandHeader: View {
                     .frame(height: 38)
                     .accessibilityLabel("WashU")
                 Spacer()
-                Text(trailing)
-                    .font(.system(size: 14, weight: .medium))
-                    .foregroundStyle(.white.opacity(0.9))
+                if Accessory.self == EmptyView.self {
+                    Text(trailing)
+                        .font(.system(size: 14, weight: .medium))
+                        .foregroundStyle(.white.opacity(0.9))
+                } else {
+                    accessory()
+                }
             }
             Text(title)
                 .font(Theme.titleFont)
@@ -61,6 +85,28 @@ struct BrandHeader: View {
         .padding(.bottom, 14)
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(Theme.red.ignoresSafeArea(edges: .top))
+    }
+}
+
+extension BrandHeader where Accessory == EmptyView {
+    init(title: String, trailing: String = "Dining") {
+        self.init(title: title, trailing: trailing, accessory: { EmptyView() })
+    }
+}
+
+/// Small grey "figure.walk 6 min" line; nothing until location is known.
+struct WalkLabel: View {
+    @Environment(LocationModel.self) private var location
+    var place: Place
+    var body: some View {
+        if let w = location.walkLabel(to: place) {
+            HStack(spacing: 3) {
+                Image(systemName: "figure.walk")
+                Text(w)
+            }
+            .font(.caption)
+            .foregroundStyle(.secondary)
+        }
     }
 }
 
@@ -92,5 +138,29 @@ struct StaleBanner: View {
                 .font(.footnote)
                 .foregroundStyle(.secondary)
         }
+    }
+}
+
+/// Picks up from the launch screen (same red, same logo in the same spot),
+/// then fades "Dining" in beneath the logo before the app appears.
+struct SplashView: View {
+    @State private var showWord = false
+
+    var body: some View {
+        ZStack {
+            Color("LaunchRed").ignoresSafeArea()
+            Image("LaunchLogo")
+                .accessibilityLabel("WashU")
+                .overlay(alignment: .bottom) {
+                    Text("Dining")
+                        .font(.system(size: 30, weight: .semibold, design: .serif))
+                        .foregroundStyle(.white)
+                        .fixedSize()
+                        .offset(y: 52)
+                        .opacity(showWord ? 1 : 0)
+                }
+        }
+        .ignoresSafeArea()
+        .onAppear { withAnimation(.easeIn(duration: 0.45).delay(0.15)) { showWord = true } }
     }
 }
