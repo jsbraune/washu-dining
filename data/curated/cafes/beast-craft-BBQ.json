@@ -1,0 +1,773 @@
+{
+ "slug": "beast-craft-BBQ",
+ "asOf": "2026-12-13",
+ "source": "https://images-prd.sodexomyway.net/web/en-us/media/Beast%20Craft%20BBQ%20Nutrition%20Information%20-%202026-2027_tcm17-94829.pdf",
+ "sourceNote": "Sodexo nutrition sheet 2026-2027. Prices not published.",
+ "sections": [
+  {
+   "name": "Baskets",
+   "items": [
+    {
+     "name": "Chicken Tender Sandwich",
+     "portion": "1 sandwich",
+     "cal": 691,
+     "nutrition": {
+      "fat": 32,
+      "saturatedFat": 6,
+      "transFat": 0,
+      "cholesterol": 55,
+      "sodium": 1504,
+      "carbs": 72,
+      "fiber": 4,
+      "sugar": 13,
+      "addedSugar": 2,
+      "protein": 30,
+      "calcium": 31,
+      "iron": 2.4,
+      "potassium": 325,
+      "vitaminD": 0.1
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "egg"
+     ]
+    },
+    {
+     "name": "Chicken Tenders",
+     "portion": "4 tenders",
+     "note": "Detailed nutrition unreliable on the source sheet",
+     "cal": 680,
+     "allergens": [
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Classic American Burger",
+     "portion": "burger",
+     "cal": 1435,
+     "nutrition": {
+      "fat": 122,
+      "saturatedFat": 44,
+      "transFat": 4,
+      "cholesterol": 208,
+      "sodium": 2587,
+      "carbs": 39,
+      "fiber": 3,
+      "sugar": 9,
+      "addedSugar": 0,
+      "protein": 44,
+      "calcium": 81,
+      "iron": 4.4,
+      "potassium": 659,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "egg"
+     ]
+    },
+    {
+     "name": "Pork Steak Sandwich",
+     "portion": "1 sandwich",
+     "cal": 741,
+     "nutrition": {
+      "fat": 31,
+      "saturatedFat": 11,
+      "transFat": 0,
+      "cholesterol": 124,
+      "sodium": 3415,
+      "carbs": 76,
+      "fiber": 5,
+      "sugar": 29,
+      "addedSugar": 15,
+      "protein": 42,
+      "calcium": 102,
+      "iron": 4.5,
+      "potassium": 726,
+      "vitaminD": 1.5
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "fish",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Pork Steak Slider",
+     "portion": "1 sandwich",
+     "cal": 302,
+     "nutrition": {
+      "fat": 12,
+      "saturatedFat": 4,
+      "transFat": 0,
+      "cholesterol": 49,
+      "sodium": 1549,
+      "carbs": 33,
+      "fiber": 2,
+      "sugar": 10,
+      "addedSugar": 8,
+      "protein": 17,
+      "calcium": 87,
+      "iron": 3,
+      "potassium": 350,
+      "vitaminD": 0.6
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "fish",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Pulled Pork Slider",
+     "portion": "1 sandwich",
+     "cal": 294,
+     "nutrition": {
+      "fat": 12,
+      "saturatedFat": 4,
+      "transFat": 0,
+      "cholesterol": 51,
+      "sodium": 2030,
+      "carbs": 31,
+      "fiber": 2,
+      "sugar": 9,
+      "addedSugar": 7,
+      "protein": 17,
+      "calcium": 89,
+      "iron": 3.1,
+      "potassium": 356,
+      "vitaminD": 0.6
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "fish",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Smoked Brisket Slider",
+     "portion": "1 sandwich",
+     "cal": 263,
+     "nutrition": {
+      "fat": 6,
+      "saturatedFat": 2,
+      "transFat": 0,
+      "cholesterol": 52,
+      "sodium": 1421,
+      "carbs": 31,
+      "fiber": 2,
+      "sugar": 9,
+      "addedSugar": 7,
+      "protein": 22,
+      "calcium": 83,
+      "iron": 3.7,
+      "potassium": 336,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "fish",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Smoked Turkey Breast Slider",
+     "portion": "1 sandwich",
+     "cal": 235,
+     "nutrition": {
+      "fat": 4,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 44,
+      "sodium": 1103,
+      "carbs": 31,
+      "fiber": 2,
+      "sugar": 9,
+      "addedSugar": 7,
+      "protein": 21,
+      "calcium": 75,
+      "iron": 2.5,
+      "potassium": 320,
+      "vitaminD": 0.1
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "fish",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Smoked Wings",
+     "portion": "1 lb",
+     "cal": 1209,
+     "nutrition": {
+      "fat": 69,
+      "saturatedFat": 19,
+      "transFat": 0,
+      "cholesterol": 427,
+      "sodium": 4697,
+      "carbs": 27,
+      "fiber": 1,
+      "sugar": 10,
+      "addedSugar": 5,
+      "protein": 119,
+      "calcium": 23,
+      "iron": 8.1,
+      "potassium": 99,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "soy"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Beast Classics",
+   "items": [
+    {
+     "name": "Classic Caesar",
+     "portion": "1 salad",
+     "cal": 630,
+     "nutrition": {
+      "fat": 46,
+      "saturatedFat": 16,
+      "transFat": 1,
+      "cholesterol": 76,
+      "sodium": 1648,
+      "carbs": 36,
+      "fiber": 4,
+      "sugar": 4,
+      "addedSugar": 2,
+      "protein": 18,
+      "calcium": 464,
+      "iron": 2.7,
+      "potassium": 307,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "milk",
+      "egg",
+      "soy",
+      "fish"
+     ]
+    },
+    {
+     "name": "Loaded Fries",
+     "portion": "1 basket",
+     "cal": 989,
+     "nutrition": {
+      "fat": 53,
+      "saturatedFat": 9,
+      "transFat": 0,
+      "cholesterol": 57,
+      "sodium": 4823,
+      "carbs": 111,
+      "fiber": 9,
+      "sugar": 19,
+      "addedSugar": 15,
+      "protein": 22,
+      "calcium": 141,
+      "iron": 6.3,
+      "potassium": 1197,
+      "vitaminD": 0.5
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten",
+      "soy",
+      "fish"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dessert",
+   "items": [
+    {
+     "name": "Chocolate Chunk Cookies",
+     "portion": "1 cookie",
+     "note": "Detailed nutrition unreliable on the source sheet",
+     "cal": 470,
+     "allergens": [
+      "soy",
+      "wheat",
+      "gluten",
+      "milk",
+      "egg"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Entrees",
+   "items": [
+    {
+     "name": "Beast Pulled Pork",
+     "portion": "6 oz",
+     "cal": 430,
+     "nutrition": {
+      "fat": 28,
+      "saturatedFat": 10,
+      "transFat": 0,
+      "cholesterol": 154,
+      "sodium": 3637,
+      "carbs": 3,
+      "fiber": 1,
+      "sugar": 0,
+      "addedSugar": 0,
+      "protein": 40,
+      "calcium": 61,
+      "iron": 3.1,
+      "potassium": 532,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Smoked Brisket",
+     "portion": "6 oz",
+     "cal": 336,
+     "nutrition": {
+      "fat": 11,
+      "saturatedFat": 4,
+      "transFat": 0,
+      "cholesterol": 155,
+      "sodium": 1808,
+      "carbs": 3,
+      "fiber": 1,
+      "sugar": 0,
+      "addedSugar": 0,
+      "protein": 53,
+      "calcium": 43,
+      "iron": 5,
+      "potassium": 474,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Smoked Turkey Breast",
+     "portion": "6 oz",
+     "cal": 253,
+     "nutrition": {
+      "fat": 4,
+      "saturatedFat": 1,
+      "transFat": 0,
+      "cholesterol": 133,
+      "sodium": 855,
+      "carbs": 1,
+      "fiber": 0,
+      "sugar": 0,
+      "addedSugar": 0,
+      "protein": 50,
+      "calcium": 18,
+      "iron": 1.2,
+      "potassium": 424,
+      "vitaminD": 0
+     },
+     "allergens": []
+    }
+   ]
+  },
+  {
+   "name": "Grilled Cheese",
+   "items": [
+    {
+     "name": "BBQ Brisket Grilled Cheese",
+     "portion": "1 sandwich",
+     "cal": 1671,
+     "nutrition": {
+      "fat": 129,
+      "saturatedFat": 53,
+      "transFat": 3,
+      "cholesterol": 297,
+      "sodium": 2463,
+      "carbs": 50,
+      "fiber": 3,
+      "sugar": 5,
+      "addedSugar": 1,
+      "protein": 77,
+      "calcium": 835,
+      "iron": 7.8,
+      "potassium": 602,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "milk",
+      "egg"
+     ]
+    },
+    {
+     "name": "Beast Grilled Cheese",
+     "portion": "1 sandwich",
+     "cal": 995,
+     "nutrition": {
+      "fat": 78,
+      "saturatedFat": 40,
+      "transFat": 3,
+      "cholesterol": 136,
+      "sodium": 1608,
+      "carbs": 51,
+      "fiber": 2,
+      "sugar": 8,
+      "addedSugar": 0,
+      "protein": 22,
+      "calcium": 561,
+      "iron": 3.6,
+      "potassium": 293,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "milk"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sauce",
+   "items": [
+    {
+     "name": "Beast Craft BBQ Sauce",
+     "portion": "1 oz",
+     "cal": 0,
+     "nutrition": {
+      "fat": 0,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 380,
+      "carbs": 0,
+      "fiber": 0,
+      "sugar": 0,
+      "addedSugar": 0,
+      "protein": 0,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "fish"
+     ]
+    },
+    {
+     "name": "Fry Sauce",
+     "portion": "1 oz",
+     "cal": 143,
+     "nutrition": {
+      "fat": 14,
+      "saturatedFat": 2,
+      "transFat": 0,
+      "cholesterol": 11,
+      "sodium": 228,
+      "carbs": 4,
+      "fiber": 0,
+      "sugar": 3,
+      "addedSugar": 2,
+      "protein": 1,
+      "calcium": 11,
+      "iron": 0.4,
+      "potassium": 52,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "fish",
+      "soy",
+      "wheat",
+      "gluten",
+      "egg"
+     ]
+    },
+    {
+     "name": "Homemade Ranch",
+     "portion": "1 oz",
+     "cal": 113,
+     "nutrition": {
+      "fat": 12,
+      "saturatedFat": 2,
+      "transFat": 0,
+      "cholesterol": 10,
+      "sodium": 348,
+      "carbs": 1,
+      "fiber": 0,
+      "sugar": 1,
+      "addedSugar": 0,
+      "protein": 1,
+      "calcium": 18,
+      "iron": 0.2,
+      "potassium": 36,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "milk",
+      "soy"
+     ]
+    },
+    {
+     "name": "Tomato Mayo",
+     "portion": "1 oz",
+     "cal": 158,
+     "nutrition": {
+      "fat": 17,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 14,
+      "sodium": 141,
+      "carbs": 1,
+      "fiber": 0,
+      "sugar": 1,
+      "addedSugar": 0,
+      "protein": 0,
+      "calcium": 3,
+      "iron": 0.1,
+      "potassium": 23,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sides",
+   "items": [
+    {
+     "name": "Fries",
+     "portion": "6 oz",
+     "cal": 248,
+     "nutrition": {
+      "fat": 8,
+      "saturatedFat": 1,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 2000,
+      "carbs": 42,
+      "fiber": 4,
+      "sugar": 0,
+      "addedSugar": 0,
+      "protein": 4,
+      "calcium": 8,
+      "iron": 1.5,
+      "potassium": 511,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Grilled Cabbage Wedge",
+     "portion": "1 wedge",
+     "cal": 107,
+     "nutrition": {
+      "fat": 2,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 2423,
+      "carbs": 19,
+      "fiber": 4,
+      "sugar": 11,
+      "addedSugar": 4,
+      "protein": 5,
+      "calcium": 89,
+      "iron": 1.2,
+      "potassium": 531,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "soy",
+      "wheat",
+      "gluten",
+      "sesame"
+     ]
+    },
+    {
+     "name": "Miss Vicki Chips",
+     "portion": "1 bag",
+     "cal": 210,
+     "nutrition": {
+      "fat": 12,
+      "saturatedFat": 2,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 125,
+      "carbs": 23,
+      "fiber": 2,
+      "sugar": 1,
+      "addedSugar": 0,
+      "protein": 3,
+      "calcium": 10,
+      "iron": 0.8,
+      "potassium": 520,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Potato Salad",
+     "portion": "6 oz",
+     "cal": 574,
+     "nutrition": {
+      "fat": 58,
+      "saturatedFat": 14,
+      "transFat": 1,
+      "cholesterol": 70,
+      "sodium": 575,
+      "carbs": 12,
+      "fiber": 1,
+      "sugar": 4,
+      "addedSugar": 1,
+      "protein": 3,
+      "calcium": 79,
+      "iron": 0.5,
+      "potassium": 326,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "milk",
+      "soy"
+     ]
+    },
+    {
+     "name": "Sprouts w/ Belly",
+     "portion": "6 oz",
+     "cal": 127,
+     "nutrition": {
+      "fat": 7,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 20,
+      "sodium": 2246,
+      "carbs": 11,
+      "fiber": 4,
+      "sugar": 3,
+      "addedSugar": 0,
+      "protein": 8,
+      "calcium": 64,
+      "iron": 2.1,
+      "potassium": 512,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "milk",
+      "fish"
+     ]
+    },
+    {
+     "name": "White Cheddar Mac",
+     "portion": "6 oz",
+     "cal": 278,
+     "nutrition": {
+      "fat": 11,
+      "saturatedFat": 6,
+      "transFat": 0,
+      "cholesterol": 29,
+      "sodium": 354,
+      "carbs": 35,
+      "fiber": 2,
+      "sugar": 2,
+      "addedSugar": 0,
+      "protein": 11,
+      "calcium": 156,
+      "iron": 1.4,
+      "potassium": 104,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "milk"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Vegan Favs",
+   "items": [
+    {
+     "name": "Vegan Tender Sandwich",
+     "portion": "1 sandwich",
+     "cal": 548,
+     "nutrition": {
+      "fat": 29,
+      "saturatedFat": 5,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 811,
+      "carbs": 60,
+      "fiber": 6,
+      "sugar": 11,
+      "addedSugar": 0,
+      "protein": 16,
+      "calcium": 49,
+      "iron": 2.2,
+      "potassium": 181,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "soy",
+      "wheat",
+      "gluten"
+     ],
+     "tags": [
+      "vegan"
+     ]
+    },
+    {
+     "name": "Vegan Tenders",
+     "portion": "3 tenders",
+     "cal": 240,
+     "nutrition": {
+      "fat": 14,
+      "saturatedFat": 1,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 0,
+      "carbs": 16,
+      "fiber": 5,
+      "sugar": 1,
+      "addedSugar": 0,
+      "protein": 13,
+      "calcium": 50,
+      "iron": 2.4,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "soy",
+      "wheat",
+      "gluten"
+     ],
+     "tags": [
+      "vegan"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,539 @@
+{
+ "slug": "coffeestamp",
+ "asOf": "2026-12-13",
+ "source": "https://images-prd.sodexomyway.net/web/en-us/media/Coffeestatmp%20Nutrition%20Information%20-%202026-2027_tcm17-94830.pdf",
+ "sourceNote": "Sodexo nutrition sheet 2026-2027. Prices not published.",
+ "sections": [
+  {
+   "name": "Bakery",
+   "items": [
+    {
+     "name": "Alfajores Dulce de leche/coconut",
+     "portion": "1 ea",
+     "cal": 420,
+     "nutrition": {
+      "fat": 20,
+      "saturatedFat": 14,
+      "transFat": 1,
+      "cholesterol": 57,
+      "sodium": 176,
+      "carbs": 57,
+      "fiber": 2,
+      "sugar": 30,
+      "addedSugar": 27,
+      "protein": 6,
+      "calcium": 102,
+      "iron": 2.1,
+      "potassium": 208,
+      "vitaminD": 0.2
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Alfajores Keylime Pistachio",
+     "portion": "1 ea",
+     "cal": 309,
+     "nutrition": {
+      "fat": 23,
+      "saturatedFat": 14,
+      "transFat": 1,
+      "cholesterol": 116,
+      "sodium": 8,
+      "carbs": 25,
+      "fiber": 1,
+      "sugar": 16,
+      "addedSugar": 16,
+      "protein": 1,
+      "calcium": 17,
+      "iron": 0.2,
+      "potassium": 23,
+      "vitaminD": 0.3
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "tree nuts",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Blueberry Muffin",
+     "portion": "1 ea",
+     "cal": 309,
+     "nutrition": {
+      "fat": 16,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 36,
+      "sodium": 98,
+      "carbs": 39,
+      "fiber": 1,
+      "sugar": 21,
+      "addedSugar": 0,
+      "protein": 4,
+      "calcium": 57,
+      "iron": 1.2,
+      "potassium": 136,
+      "vitaminD": 0.2
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Chocolate Stamp Cookie",
+     "portion": "1 ea",
+     "cal": 448,
+     "nutrition": {
+      "fat": 27,
+      "saturatedFat": 11,
+      "transFat": 0,
+      "cholesterol": 51,
+      "sodium": 324,
+      "carbs": 50,
+      "fiber": 3,
+      "sugar": 30,
+      "addedSugar": 0,
+      "protein": 8,
+      "calcium": 45,
+      "iron": 2.5,
+      "potassium": 236,
+      "vitaminD": 0.2
+     },
+     "allergens": [
+      "tree nuts",
+      "milk",
+      "egg",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Espresso Cake",
+     "portion": "1 ea",
+     "cal": 410,
+     "nutrition": {
+      "fat": 11,
+      "saturatedFat": 1,
+      "transFat": 0,
+      "cholesterol": 2,
+      "sodium": 85,
+      "carbs": 76,
+      "fiber": 1,
+      "sugar": 52,
+      "addedSugar": 0,
+      "protein": 3,
+      "calcium": 15,
+      "iron": 1.6,
+      "potassium": 60,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Gingersnap Cookie",
+     "portion": "1 ea",
+     "cal": 302,
+     "nutrition": {
+      "fat": 13,
+      "saturatedFat": 8,
+      "transFat": 0,
+      "cholesterol": 37,
+      "sodium": 461,
+      "carbs": 45,
+      "fiber": 1,
+      "sugar": 23,
+      "addedSugar": 0,
+      "protein": 3,
+      "calcium": 26,
+      "iron": 1.6,
+      "potassium": 138,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Oatmeal Cookie",
+     "portion": "1 ea",
+     "cal": 336,
+     "nutrition": {
+      "fat": 17,
+      "saturatedFat": 9,
+      "transFat": 1,
+      "cholesterol": 64,
+      "sodium": 218,
+      "carbs": 42,
+      "fiber": 3,
+      "sugar": 21,
+      "addedSugar": 16,
+      "protein": 5,
+      "calcium": 42,
+      "iron": 1.8,
+      "potassium": 220,
+      "vitaminD": 0.2
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "tree nuts",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "PBJ Alfajores Cookie",
+     "portion": "1 ea",
+     "cal": 232,
+     "nutrition": {
+      "fat": 10,
+      "saturatedFat": 2,
+      "transFat": 0,
+      "cholesterol": 49,
+      "sodium": 41,
+      "carbs": 30,
+      "fiber": 1,
+      "sugar": 17,
+      "addedSugar": 0,
+      "protein": 6,
+      "calcium": 22,
+      "iron": 1.2,
+      "potassium": 130,
+      "vitaminD": 0.1
+     },
+     "allergens": [
+      "peanut",
+      "milk",
+      "egg",
+      "wheat",
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Empanadas",
+   "items": [
+    {
+     "name": "BBQ Hot Chicken Empanada",
+     "portion": "1 empanada",
+     "cal": 325,
+     "nutrition": {
+      "fat": 12,
+      "saturatedFat": 4,
+      "transFat": 0,
+      "cholesterol": 28,
+      "sodium": 407,
+      "carbs": 32,
+      "fiber": 3,
+      "sugar": 2,
+      "addedSugar": 0,
+      "protein": 20,
+      "calcium": 19,
+      "iron": 2.9,
+      "potassium": 187,
+      "vitaminD": 0.1
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "egg"
+     ]
+    },
+    {
+     "name": "Breakfast Empanada",
+     "portion": "1 empanada",
+     "cal": 607,
+     "nutrition": {
+      "fat": 32,
+      "saturatedFat": 13,
+      "transFat": 0,
+      "cholesterol": 490,
+      "sodium": 1001,
+      "carbs": 40,
+      "fiber": 3,
+      "sugar": 9,
+      "addedSugar": 0,
+      "protein": 37,
+      "calcium": 354,
+      "iron": 3.5,
+      "potassium": 309,
+      "vitaminD": 2.9
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "egg",
+      "milk"
+     ]
+    },
+    {
+     "name": "Ham and Cheese Empanada",
+     "portion": "1 empanada",
+     "cal": 521,
+     "nutrition": {
+      "fat": 28,
+      "saturatedFat": 14,
+      "transFat": 0,
+      "cholesterol": 109,
+      "sodium": 841,
+      "carbs": 29,
+      "fiber": 2,
+      "sugar": 2,
+      "addedSugar": 0,
+      "protein": 34,
+      "calcium": 393,
+      "iron": 2.9,
+      "potassium": 308,
+      "vitaminD": 0.8
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Napolitana Empanada",
+     "portion": "1 empanada",
+     "cal": 398,
+     "nutrition": {
+      "fat": 17,
+      "saturatedFat": 9,
+      "transFat": 0,
+      "cholesterol": 36,
+      "sodium": 516,
+      "carbs": 38,
+      "fiber": 5,
+      "sugar": 5,
+      "addedSugar": 0,
+      "protein": 22,
+      "calcium": 591,
+      "iron": 5.5,
+      "potassium": 677,
+      "vitaminD": 0.2
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Three Sisters (Vegan)",
+     "portion": "1 empanada",
+     "cal": 243,
+     "nutrition": {
+      "fat": 10,
+      "saturatedFat": 4,
+      "transFat": 0,
+      "cholesterol": 61,
+      "sodium": 309,
+      "carbs": 32,
+      "fiber": 3,
+      "sugar": 3,
+      "addedSugar": 0,
+      "protein": 6,
+      "calcium": 34,
+      "iron": 2.7,
+      "potassium": 287,
+      "vitaminD": 0.3
+     },
+     "allergens": [
+      "wheat",
+      "gluten"
+     ],
+     "tags": [
+      "vegan"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Entrees",
+   "items": [
+    {
+     "name": "3 Cheese Grilled Cheese Sandwich",
+     "portion": "1 sandwich",
+     "cal": 664,
+     "nutrition": {
+      "fat": 39,
+      "saturatedFat": 22,
+      "transFat": 1,
+      "cholesterol": 109,
+      "sodium": 879,
+      "carbs": 46,
+      "fiber": 2,
+      "sugar": 5,
+      "addedSugar": 0,
+      "protein": 33,
+      "calcium": 769,
+      "iron": 3.4,
+      "potassium": 198,
+      "vitaminD": 0.3
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Burrito A.M.",
+     "portion": "1 burrito",
+     "cal": 957,
+     "nutrition": {
+      "fat": 47,
+      "saturatedFat": 18,
+      "transFat": 0,
+      "cholesterol": 519,
+      "sodium": 1980,
+      "carbs": 53,
+      "fiber": 4,
+      "sugar": 6,
+      "addedSugar": 0,
+      "protein": 78,
+      "calcium": 550,
+      "iron": 7.3,
+      "potassium": 954,
+      "vitaminD": 2.6
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "egg",
+      "milk"
+     ]
+    },
+    {
+     "name": "Chicken Panini",
+     "portion": "1 sandwich",
+     "cal": 686,
+     "nutrition": {
+      "fat": 35,
+      "saturatedFat": 14,
+      "transFat": 0,
+      "cholesterol": 109,
+      "sodium": 1401,
+      "carbs": 52,
+      "fiber": 3,
+      "sugar": 6,
+      "addedSugar": 0,
+      "protein": 42,
+      "calcium": 466,
+      "iron": 4.9,
+      "potassium": 461,
+      "vitaminD": 0.7
+     },
+     "allergens": [
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Chicken Quesadilla",
+     "portion": "1 quesadilla",
+     "cal": 666,
+     "nutrition": {
+      "fat": 30,
+      "saturatedFat": 16,
+      "transFat": 0,
+      "cholesterol": 112,
+      "sodium": 1387,
+      "carbs": 62,
+      "fiber": 4,
+      "sugar": 5,
+      "addedSugar": 0,
+      "protein": 39,
+      "calcium": 530,
+      "iron": 5.3,
+      "potassium": 330,
+      "vitaminD": 0.3
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Cubano Sandwich",
+     "portion": "1 sandwich",
+     "cal": 812,
+     "nutrition": {
+      "fat": 37,
+      "saturatedFat": 17,
+      "transFat": 0,
+      "cholesterol": 178,
+      "sodium": 2098,
+      "carbs": 51,
+      "fiber": 3,
+      "sugar": 5,
+      "addedSugar": 0,
+      "protein": 66,
+      "calcium": 629,
+      "iron": 5.5,
+      "potassium": 814,
+      "vitaminD": 1.3
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Grab n Go",
+   "items": [
+    {
+     "name": "Parfait",
+     "portion": "1 parfait",
+     "cal": 278,
+     "nutrition": {
+      "fat": 12,
+      "saturatedFat": 6,
+      "transFat": 0,
+      "cholesterol": 28,
+      "sodium": 108,
+      "carbs": 35,
+      "fiber": 2,
+      "sugar": 22,
+      "addedSugar": 9,
+      "protein": 10,
+      "calcium": 262,
+      "iron": 0.7,
+      "potassium": 396,
+      "vitaminD": 1.6
+     },
+     "allergens": [
+      "tree nuts",
+      "milk"
+     ]
+    }
+   ]
+  }
+ ]
+}

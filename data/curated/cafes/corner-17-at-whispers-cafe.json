@@ -1,0 +1,1275 @@
+{
+ "slug": "corner-17-at-whispers-cafe",
+ "asOf": "2026-12-13",
+ "source": "https://images-prd.sodexomyway.net/web/en-us/media/Corner%2017%20Nutrition%20Information%20-%202026-2027_tcm17-94832.pdf",
+ "sourceNote": "Sodexo nutrition sheet 2026-2027. Prices not published.",
+ "sections": [
+  {
+   "name": "Bakery",
+   "items": [
+    {
+     "name": "All Butter Croissants",
+     "portion": "1 ea",
+     "cal": 320,
+     "nutrition": {
+      "fat": 19,
+      "saturatedFat": 12,
+      "transFat": 1,
+      "cholesterol": 50,
+      "sodium": 300,
+      "carbs": 33,
+      "fiber": 1,
+      "sugar": 5,
+      "addedSugar": 3,
+      "protein": 5,
+      "calcium": 30,
+      "iron": 0.5,
+      "potassium": 70,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Butter Croissant",
+     "portion": "1 ea",
+     "cal": 250,
+     "nutrition": {
+      "fat": 15,
+      "saturatedFat": 9,
+      "transFat": 1,
+      "cholesterol": 40,
+      "sodium": 230,
+      "carbs": 25,
+      "fiber": 1,
+      "sugar": 3,
+      "addedSugar": 4,
+      "protein": 3,
+      "calcium": 30,
+      "iron": 0.3,
+      "potassium": 60,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Chocolate Chip Cookie",
+     "portion": "1 ea",
+     "cal": 260,
+     "nutrition": {
+      "fat": 11,
+      "saturatedFat": 6,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 150,
+      "carbs": 36,
+      "fiber": 1,
+      "sugar": 22,
+      "addedSugar": 0,
+      "protein": 3,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "egg",
+      "milk",
+      "soy"
+     ]
+    },
+    {
+     "name": "Chocolate Croissant",
+     "portion": "1 ea",
+     "cal": 270,
+     "nutrition": {
+      "fat": 16,
+      "saturatedFat": 10,
+      "transFat": 0,
+      "cholesterol": 30,
+      "sodium": 190,
+      "carbs": 28,
+      "fiber": 1,
+      "sugar": 9,
+      "addedSugar": 9,
+      "protein": 4,
+      "calcium": 20,
+      "iron": 0.3,
+      "potassium": 50,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Cinnamon Raisin Bagel",
+     "portion": "1 ea",
+     "cal": 180,
+     "nutrition": {
+      "fat": 1,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 250,
+      "carbs": 37,
+      "fiber": 1,
+      "sugar": 7,
+      "addedSugar": 0,
+      "protein": 6,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Everything Bagel",
+     "portion": "1 ea",
+     "cal": 250,
+     "nutrition": {
+      "fat": 0,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 510,
+      "carbs": 51,
+      "fiber": 2,
+      "sugar": 5,
+      "addedSugar": 5,
+      "protein": 8,
+      "calcium": 19,
+      "iron": 3,
+      "potassium": 81,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Ginger Molasses Cookie",
+     "portion": "1 cookie",
+     "cal": 480,
+     "nutrition": {
+      "fat": 18,
+      "saturatedFat": 11,
+      "transFat": 1,
+      "cholesterol": 70,
+      "sodium": 390,
+      "carbs": 75,
+      "fiber": 1,
+      "sugar": 40,
+      "addedSugar": 40,
+      "protein": 6,
+      "calcium": 40,
+      "iron": 1,
+      "potassium": 160,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Pineapple Cake",
+     "portion": "1 ea",
+     "cal": 238,
+     "nutrition": {
+      "fat": 18,
+      "saturatedFat": 8,
+      "transFat": 1,
+      "cholesterol": 33,
+      "sodium": 215,
+      "carbs": 16,
+      "fiber": 1,
+      "sugar": 9,
+      "addedSugar": 7,
+      "protein": 5,
+      "calcium": 60,
+      "iron": 0.9,
+      "potassium": 117,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Plain Bagel",
+     "portion": "1 ea",
+     "cal": 280,
+     "nutrition": {
+      "fat": 0,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 580,
+      "carbs": 57,
+      "fiber": 2,
+      "sugar": 6,
+      "addedSugar": 6,
+      "protein": 9,
+      "calcium": 16,
+      "iron": 3,
+      "potassium": 85,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Rousong Cake",
+     "portion": "1 ea",
+     "cal": 131,
+     "nutrition": {
+      "fat": 7,
+      "saturatedFat": 2,
+      "transFat": 0,
+      "cholesterol": 5,
+      "sodium": 528,
+      "carbs": 11,
+      "fiber": 1,
+      "sugar": 4,
+      "addedSugar": 3,
+      "protein": 9,
+      "calcium": 27,
+      "iron": 3.2,
+      "potassium": 189,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Entree",
+   "items": [
+    {
+     "name": "Beef and Broccoli w/ Rice (L)",
+     "portion": "1 plate",
+     "cal": 603,
+     "nutrition": {
+      "fat": 22,
+      "saturatedFat": 7,
+      "transFat": 1,
+      "cholesterol": 180,
+      "sodium": 824,
+      "carbs": 36,
+      "fiber": 3,
+      "sugar": 1,
+      "addedSugar": 0,
+      "protein": 66,
+      "calcium": 51,
+      "iron": 6.9,
+      "potassium": 702,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "sesame"
+     ]
+    },
+    {
+     "name": "Beef and Broccoli w/ Rice (S)",
+     "portion": "1 plate",
+     "cal": 497,
+     "nutrition": {
+      "fat": 11,
+      "saturatedFat": 4,
+      "transFat": 0,
+      "cholesterol": 90,
+      "sodium": 413,
+      "carbs": 60,
+      "fiber": 2,
+      "sugar": 1,
+      "addedSugar": 0,
+      "protein": 37,
+      "calcium": 41,
+      "iron": 5.2,
+      "potassium": 404,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "sesame"
+     ]
+    },
+    {
+     "name": "Black Pepper Chicken w/ Rice (L)",
+     "portion": "1 plate",
+     "cal": 827,
+     "nutrition": {
+      "fat": 26,
+      "saturatedFat": 6,
+      "transFat": 0,
+      "cholesterol": 294,
+      "sodium": 931,
+      "carbs": 78,
+      "fiber": 4,
+      "sugar": 34,
+      "addedSugar": 27,
+      "protein": 69,
+      "calcium": 97,
+      "iron": 5.9,
+      "potassium": 900,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "sesame"
+     ]
+    },
+    {
+     "name": "Black Pepper Chicken w/ Rice (S)",
+     "portion": "1 plate",
+     "cal": 609,
+     "nutrition": {
+      "fat": 13,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 147,
+      "sodium": 467,
+      "carbs": 81,
+      "fiber": 3,
+      "sugar": 17,
+      "addedSugar": 14,
+      "protein": 39,
+      "calcium": 64,
+      "iron": 4.8,
+      "potassium": 502,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "sesame"
+     ]
+    },
+    {
+     "name": "Chicken Fried Rice",
+     "portion": "1 plate",
+     "cal": 438,
+     "nutrition": {
+      "fat": 4,
+      "saturatedFat": 1,
+      "transFat": 0,
+      "cholesterol": 21,
+      "sodium": 492,
+      "carbs": 89,
+      "fiber": 2,
+      "sugar": 1,
+      "addedSugar": 1,
+      "protein": 10,
+      "calcium": 40,
+      "iron": 4,
+      "potassium": 148,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "soy",
+      "sesame",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Chicken Stir-Fried Noodles",
+     "portion": "1 plate",
+     "cal": 312,
+     "nutrition": {
+      "fat": 3,
+      "saturatedFat": 1,
+      "transFat": 0,
+      "cholesterol": 64,
+      "sodium": 590,
+      "carbs": 50,
+      "fiber": 2,
+      "sugar": 2,
+      "addedSugar": 1,
+      "protein": 18,
+      "calcium": 25,
+      "iron": 1,
+      "potassium": 157,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "soy"
+     ]
+    },
+    {
+     "name": "General Tso Chicken w/ Rice (L)",
+     "portion": "1 plate",
+     "cal": 790,
+     "nutrition": {
+      "fat": 28,
+      "saturatedFat": 6,
+      "transFat": 0,
+      "cholesterol": 199,
+      "sodium": 1991,
+      "carbs": 81,
+      "fiber": 2,
+      "sugar": 28,
+      "addedSugar": 27,
+      "protein": 49,
+      "calcium": 185,
+      "iron": 7.6,
+      "potassium": 859,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "soy",
+      "egg"
+     ]
+    },
+    {
+     "name": "General Tso Chicken w/ Rice (S)",
+     "portion": "1 plate",
+     "cal": 590,
+     "nutrition": {
+      "fat": 14,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 100,
+      "sodium": 997,
+      "carbs": 83,
+      "fiber": 2,
+      "sugar": 14,
+      "addedSugar": 13,
+      "protein": 28,
+      "calcium": 108,
+      "iron": 5.6,
+      "potassium": 482,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "soy",
+      "egg"
+     ]
+    },
+    {
+     "name": "House Special Fried Rice",
+     "portion": "1 plate",
+     "cal": 428,
+     "nutrition": {
+      "fat": 3,
+      "saturatedFat": 1,
+      "transFat": 0,
+      "cholesterol": 21,
+      "sodium": 575,
+      "carbs": 88,
+      "fiber": 2,
+      "sugar": 1,
+      "addedSugar": 1,
+      "protein": 10,
+      "calcium": 39,
+      "iron": 4,
+      "potassium": 151,
+      "vitaminD": 0.1
+     },
+     "allergens": [
+      "egg",
+      "shellfish",
+      "soy",
+      "sesame"
+     ]
+    },
+    {
+     "name": "Kung Pao Chicken w/ Rice (L)",
+     "portion": "1 plate",
+     "cal": 579,
+     "nutrition": {
+      "fat": 13,
+      "saturatedFat": 4,
+      "transFat": 0,
+      "cholesterol": 256,
+      "sodium": 671,
+      "carbs": 51,
+      "fiber": 1,
+      "sugar": 21,
+      "addedSugar": 21,
+      "protein": 59,
+      "calcium": 54,
+      "iron": 4.5,
+      "potassium": 552,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "soy"
+     ]
+    },
+    {
+     "name": "Kung Pao Chicken w/ Rice (S)",
+     "portion": "1 plate",
+     "cal": 485,
+     "nutrition": {
+      "fat": 7,
+      "saturatedFat": 2,
+      "transFat": 0,
+      "cholesterol": 128,
+      "sodium": 337,
+      "carbs": 68,
+      "fiber": 1,
+      "sugar": 11,
+      "addedSugar": 10,
+      "protein": 34,
+      "calcium": 42,
+      "iron": 4.1,
+      "potassium": 329,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "soy"
+     ]
+    },
+    {
+     "name": "Minced Pork Rice Bowl",
+     "portion": "1 plate",
+     "cal": 590,
+     "nutrition": {
+      "fat": 29,
+      "saturatedFat": 8,
+      "transFat": 0,
+      "cholesterol": 54,
+      "sodium": 1092,
+      "carbs": 62,
+      "fiber": 1,
+      "sugar": 5,
+      "addedSugar": 5,
+      "protein": 19,
+      "calcium": 40,
+      "iron": 3.3,
+      "potassium": 234,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "soy"
+     ]
+    },
+    {
+     "name": "Orange Chicken w/ Rice (L)",
+     "portion": "1 plate",
+     "cal": 686,
+     "nutrition": {
+      "fat": 21,
+      "saturatedFat": 5,
+      "transFat": 0,
+      "cholesterol": 199,
+      "sodium": 1569,
+      "carbs": 74,
+      "fiber": 2,
+      "sugar": 28,
+      "addedSugar": 27,
+      "protein": 47,
+      "calcium": 182,
+      "iron": 4.2,
+      "potassium": 646,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "soy",
+      "egg"
+     ]
+    },
+    {
+     "name": "Orange Chicken w/ Rice (S)",
+     "portion": "1 plate",
+     "cal": 538,
+     "nutrition": {
+      "fat": 11,
+      "saturatedFat": 2,
+      "transFat": 0,
+      "cholesterol": 100,
+      "sodium": 786,
+      "carbs": 79,
+      "fiber": 1,
+      "sugar": 14,
+      "addedSugar": 13,
+      "protein": 28,
+      "calcium": 106,
+      "iron": 3.9,
+      "potassium": 375,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "soy",
+      "egg"
+     ]
+    },
+    {
+     "name": "Pork with Garlic Sauce",
+     "portion": "1 plate",
+     "cal": 435,
+     "nutrition": {
+      "fat": 20,
+      "saturatedFat": 5,
+      "transFat": 0,
+      "cholesterol": 146,
+      "sodium": 749,
+      "carbs": 7,
+      "fiber": 1,
+      "sugar": 2,
+      "addedSugar": 2,
+      "protein": 53,
+      "calcium": 17,
+      "iron": 2.4,
+      "potassium": 885,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "soy"
+     ]
+    },
+    {
+     "name": "Sesame Chicken w/ Rice (L)",
+     "portion": "1 plate",
+     "cal": 793,
+     "nutrition": {
+      "fat": 28,
+      "saturatedFat": 6,
+      "transFat": 0,
+      "cholesterol": 199,
+      "sodium": 2003,
+      "carbs": 81,
+      "fiber": 2,
+      "sugar": 26,
+      "addedSugar": 25,
+      "protein": 49,
+      "calcium": 190,
+      "iron": 7.7,
+      "potassium": 861,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "soy",
+      "egg",
+      "sesame"
+     ]
+    },
+    {
+     "name": "Sesame Chicken w/ Rice (S)",
+     "portion": "1 plate",
+     "cal": 591,
+     "nutrition": {
+      "fat": 15,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 100,
+      "sodium": 1003,
+      "carbs": 83,
+      "fiber": 2,
+      "sugar": 13,
+      "addedSugar": 12,
+      "protein": 28,
+      "calcium": 110,
+      "iron": 5.6,
+      "potassium": 483,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "soy",
+      "egg",
+      "sesame"
+     ]
+    },
+    {
+     "name": "Sichuan Crispy Chicken w/ Rice (L)",
+     "portion": "1 plate",
+     "cal": 667,
+     "nutrition": {
+      "fat": 17,
+      "saturatedFat": 5,
+      "transFat": 0,
+      "cholesterol": 331,
+      "sodium": 1081,
+      "carbs": 47,
+      "fiber": 2,
+      "sugar": 2,
+      "addedSugar": 1,
+      "protein": 75,
+      "calcium": 66,
+      "iron": 6.2,
+      "potassium": 714,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "egg"
+     ]
+    },
+    {
+     "name": "Sichuan Crispy Chicken w/ Rice (S)",
+     "portion": "1 plate",
+     "cal": 528,
+     "nutrition": {
+      "fat": 9,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 166,
+      "sodium": 542,
+      "carbs": 66,
+      "fiber": 1,
+      "sugar": 1,
+      "addedSugar": 1,
+      "protein": 41,
+      "calcium": 48,
+      "iron": 4.9,
+      "potassium": 409,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "egg"
+     ]
+    },
+    {
+     "name": "Singapore Rice Noodle",
+     "portion": "1 plate",
+     "cal": 230,
+     "nutrition": {
+      "fat": 0,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 661,
+      "carbs": 51,
+      "fiber": 3,
+      "sugar": 2,
+      "addedSugar": 1,
+      "protein": 4,
+      "calcium": 20,
+      "iron": 0.6,
+      "potassium": 83,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Spicy Beef and Tripe",
+     "portion": "1 plate",
+     "cal": 275,
+     "nutrition": {
+      "fat": 14,
+      "saturatedFat": 4,
+      "transFat": 0,
+      "cholesterol": 137,
+      "sodium": 753,
+      "carbs": 3,
+      "fiber": 0,
+      "sugar": 2,
+      "addedSugar": 2,
+      "protein": 34,
+      "calcium": 34,
+      "iron": 2.8,
+      "potassium": 284,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "soy"
+     ]
+    },
+    {
+     "name": "Teriyaki Chicken w/ Rice (L)",
+     "portion": "1 plate",
+     "cal": 600,
+     "nutrition": {
+      "fat": 17,
+      "saturatedFat": 5,
+      "transFat": 0,
+      "cholesterol": 327,
+      "sodium": 1338,
+      "carbs": 34,
+      "fiber": 1,
+      "sugar": 3,
+      "addedSugar": 3,
+      "protein": 73,
+      "calcium": 65,
+      "iron": 5,
+      "potassium": 630,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "soy",
+      "egg"
+     ]
+    },
+    {
+     "name": "Teriyaki Chicken w/ Rice (S)",
+     "portion": "1 plate",
+     "cal": 495,
+     "nutrition": {
+      "fat": 9,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 164,
+      "sodium": 670,
+      "carbs": 59,
+      "fiber": 1,
+      "sugar": 2,
+      "addedSugar": 2,
+      "protein": 40,
+      "calcium": 47,
+      "iron": 4.3,
+      "potassium": 367,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "soy",
+      "egg"
+     ]
+    },
+    {
+     "name": "Three Cups Chicken w/ Rice (L)",
+     "portion": "1 plate",
+     "cal": 678,
+     "nutrition": {
+      "fat": 17,
+      "saturatedFat": 5,
+      "transFat": 0,
+      "cholesterol": 320,
+      "sodium": 274,
+      "carbs": 54,
+      "fiber": 1,
+      "sugar": 25,
+      "addedSugar": 25,
+      "protein": 72,
+      "calcium": 59,
+      "iron": 5.1,
+      "potassium": 627,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "sesame"
+     ]
+    },
+    {
+     "name": "Three Cups Chicken w/ Rice (S)",
+     "portion": "1 plate",
+     "cal": 534,
+     "nutrition": {
+      "fat": 9,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 160,
+      "sodium": 139,
+      "carbs": 69,
+      "fiber": 1,
+      "sugar": 13,
+      "addedSugar": 12,
+      "protein": 40,
+      "calcium": 45,
+      "iron": 4.3,
+      "potassium": 366,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "sesame"
+     ]
+    },
+    {
+     "name": "Veggie Fried Rice",
+     "portion": "1 plate",
+     "cal": 251,
+     "nutrition": {
+      "fat": 4,
+      "saturatedFat": 1,
+      "transFat": 0,
+      "cholesterol": 2,
+      "sodium": 321,
+      "carbs": 48,
+      "fiber": 1,
+      "sugar": 2,
+      "addedSugar": 1,
+      "protein": 5,
+      "calcium": 25,
+      "iron": 2.1,
+      "potassium": 116,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Veggie Stir-Fried Noodles",
+     "portion": "1 plate",
+     "cal": 236,
+     "nutrition": {
+      "fat": 0,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 545,
+      "carbs": 53,
+      "fiber": 3,
+      "sugar": 3,
+      "addedSugar": 1,
+      "protein": 5,
+      "calcium": 37,
+      "iron": 0.5,
+      "potassium": 141,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "soy"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Grab n Go",
+   "items": [
+    {
+     "name": "Chicken Salad Sandwich",
+     "portion": "1 sandwich",
+     "cal": 635,
+     "nutrition": {
+      "fat": 38,
+      "saturatedFat": 20,
+      "transFat": 1,
+      "cholesterol": 166,
+      "sodium": 1092,
+      "carbs": 48,
+      "fiber": 2,
+      "sugar": 8,
+      "addedSugar": 6,
+      "protein": 28,
+      "calcium": 207,
+      "iron": 3.1,
+      "potassium": 921,
+      "vitaminD": 0.6
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "egg",
+      "milk"
+     ]
+    },
+    {
+     "name": "Ribeye Kimchi Rice Wrap",
+     "portion": "1 wrap",
+     "cal": 277,
+     "nutrition": {
+      "fat": 17,
+      "saturatedFat": 7,
+      "transFat": 0,
+      "cholesterol": 61,
+      "sodium": 499,
+      "carbs": 15,
+      "fiber": 1,
+      "sugar": 0,
+      "addedSugar": 0,
+      "protein": 16,
+      "calcium": 11,
+      "iron": 1.7,
+      "potassium": 56,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Smoked Salmon Croissant",
+     "portion": "1 sandwich",
+     "cal": 652,
+     "nutrition": {
+      "fat": 29,
+      "saturatedFat": 20,
+      "transFat": 1,
+      "cholesterol": 136,
+      "sodium": 1293,
+      "carbs": 47,
+      "fiber": 3,
+      "sugar": 9,
+      "addedSugar": 6,
+      "protein": 28,
+      "calcium": 79,
+      "iron": 4,
+      "potassium": 408,
+      "vitaminD": 1.5
+     },
+     "allergens": [
+      "fish",
+      "milk",
+      "egg",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Tuna Salad",
+     "portion": "1 serving",
+     "cal": 521,
+     "nutrition": {
+      "fat": 28,
+      "saturatedFat": 5,
+      "transFat": 0,
+      "cholesterol": 76,
+      "sodium": 1555,
+      "carbs": 20,
+      "fiber": 1,
+      "sugar": 9,
+      "addedSugar": 8,
+      "protein": 47,
+      "calcium": 40,
+      "iron": 3.2,
+      "potassium": 516,
+      "vitaminD": 7.1
+     },
+     "allergens": [
+      "fish",
+      "egg"
+     ]
+    },
+    {
+     "name": "Tuna Salad Sandwich",
+     "portion": "1 sandwich",
+     "cal": 652,
+     "nutrition": {
+      "fat": 39,
+      "saturatedFat": 17,
+      "transFat": 1,
+      "cholesterol": 126,
+      "sodium": 802,
+      "carbs": 53,
+      "fiber": 2,
+      "sugar": 10,
+      "addedSugar": 8,
+      "protein": 24,
+      "calcium": 80,
+      "iron": 4.1,
+      "potassium": 363,
+      "vitaminD": 2.9
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "egg",
+      "milk"
+     ]
+    },
+    {
+     "name": "Veggie Rice Wrap",
+     "portion": "1 wrap",
+     "cal": 167,
+     "nutrition": {
+      "fat": 6,
+      "saturatedFat": 1,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 57,
+      "carbs": 27,
+      "fiber": 4,
+      "sugar": 3,
+      "addedSugar": 0,
+      "protein": 3,
+      "calcium": 16,
+      "iron": 0.9,
+      "potassium": 298,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Yogurt Parfait",
+     "portion": "1 serving",
+     "cal": 673,
+     "nutrition": {
+      "fat": 32,
+      "saturatedFat": 13,
+      "transFat": 1,
+      "cholesterol": 68,
+      "sodium": 487,
+      "carbs": 82,
+      "fiber": 5,
+      "sugar": 43,
+      "addedSugar": 21,
+      "protein": 19,
+      "calcium": 476,
+      "iron": 1.9,
+      "potassium": 688,
+      "vitaminD": 0.3
+     },
+     "allergens": [
+      "milk",
+      "soy"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Side",
+   "items": [
+    {
+     "name": "Chili Wonton",
+     "portion": "10 wontons",
+     "cal": 214,
+     "nutrition": {
+      "fat": 6,
+      "saturatedFat": 1,
+      "transFat": 0,
+      "cholesterol": 14,
+      "sodium": 752,
+      "carbs": 30,
+      "fiber": 1,
+      "sugar": 1,
+      "addedSugar": 0,
+      "protein": 8,
+      "calcium": 13,
+      "iron": 2.3,
+      "potassium": 91,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "sesame"
+     ]
+    },
+    {
+     "name": "Pork Bao",
+     "portion": "1 ea",
+     "cal": 646,
+     "nutrition": {
+      "fat": 22,
+      "saturatedFat": 7,
+      "transFat": 0,
+      "cholesterol": 73,
+      "sodium": 2205,
+      "carbs": 77,
+      "fiber": 3,
+      "sugar": 7,
+      "addedSugar": 7,
+      "protein": 33,
+      "calcium": 43,
+      "iron": 3.9,
+      "potassium": 427,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "soy"
+     ]
+    },
+    {
+     "name": "Pork Dumpling",
+     "portion": "10 dumplings",
+     "cal": 1315,
+     "nutrition": {
+      "fat": 62,
+      "saturatedFat": 20,
+      "transFat": 1,
+      "cholesterol": 243,
+      "sodium": 2202,
+      "carbs": 104,
+      "fiber": 4,
+      "sugar": 10,
+      "addedSugar": 10,
+      "protein": 85,
+      "calcium": 93,
+      "iron": 7,
+      "potassium": 1113,
+      "vitaminD": 1.4
+     },
+     "allergens": [
+      "wheat",
+      "soy"
+     ]
+    },
+    {
+     "name": "Veggie Bao",
+     "portion": "1 ea",
+     "cal": 426,
+     "nutrition": {
+      "fat": 6,
+      "saturatedFat": 1,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 1514,
+      "carbs": 79,
+      "fiber": 4,
+      "sugar": 9,
+      "addedSugar": 8,
+      "protein": 12,
+      "calcium": 39,
+      "iron": 3.1,
+      "potassium": 185,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "soy"
+     ]
+    },
+    {
+     "name": "Veggie Dumpling",
+     "portion": "10 dumplings",
+     "cal": 618,
+     "nutrition": {
+      "fat": 8,
+      "saturatedFat": 1,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 2084,
+      "carbs": 117,
+      "fiber": 8,
+      "sugar": 15,
+      "addedSugar": 10,
+      "protein": 19,
+      "calcium": 103,
+      "iron": 4.4,
+      "potassium": 557,
+      "vitaminD": 0.1
+     },
+     "allergens": [
+      "wheat",
+      "soy"
+     ]
+    }
+   ]
+  }
+ ]
+}

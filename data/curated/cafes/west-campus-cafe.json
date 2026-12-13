@@ -1,0 +1,62 @@
+{
+ "slug": "west-campus-cafe",
+ "asOf": "2026-12-13",
+ "source": "https://images-prd.sodexomyway.net/web/en-us/media/West-Campus-Cafe-768x994_tcm17-61246.png",
+ "sourceNote": "Transcribed from the café's menu board. No nutrition or allergen info published.",
+ "sections": [
+  {"name": "Breakfast", "items": [
+   {"name": "Bagel or Toast", "price": 2.50, "description": "Cream cheese or peanut butter $0.75"},
+   {"name": "Cereal", "price": 3.00},
+   {"name": "Breakfast Pizza", "price": 8.00},
+   {"name": "French Toast", "price": 4.00},
+   {"name": "Yogurt Parfait", "price": 4.00},
+   {"name": "Oatmeal", "price": 3.00},
+   {"name": "Snack Bars", "priceText": "Varies"},
+   {"name": "Pastries", "priceText": "Varies"}
+  ]},
+  {"name": "Lunch", "items": [
+   {"name": "Wraps", "price": 6.75, "description": "Turkey, chicken, Italian, veggie"},
+   {"name": "Pizzas", "price": 6.00, "description": "1 topping included, $0.75 per extra"},
+   {"name": "Salads", "price": 5.50, "description": "House, Caesar, seasonal. Add chicken $2.50"},
+   {"name": "Soup and Salad Combo", "price": 8.00},
+   {"name": "Soup", "price": 4.00},
+   {"name": "Side Salad", "price": 3.50},
+   {"name": "Chili", "price": 5.00},
+   {"name": "Grilled Cheese", "price": 5.00},
+   {"name": "Assorted Sandwiches", "price": 6.00}
+  ]},
+  {"name": "Snacks", "items": [
+   {"name": "Fresh Fruit Cup", "price": 5.00},
+   {"name": "Veggies and Dip Box", "price": 5.00},
+   {"name": "Egg and Cheddar Protein Box", "price": 5.00},
+   {"name": "Nachos and Cheese", "price": 4.00},
+   {"name": "Meat and Cheese Protein Box", "price": 5.00},
+   {"name": "Pasta Salad", "price": 3.50},
+   {"name": "Cookies", "price": 1.50},
+   {"name": "Chips", "price": 1.50}
+  ]},
+  {"name": "Coffee and tea", "note": "12 oz / 16 oz", "items": [
+   {"name": "Drip Coffee", "priceText": "$2.45 / $2.85"},
+   {"name": "Cold Brew", "priceText": "$4.75 / $6.00"},
+   {"name": "Iced Tea", "priceText": "$2.50 / $3.50"},
+   {"name": "Hot Tea", "price": 2.50}
+  ]},
+  {"name": "Espresso bar", "note": "12 oz / 16 oz", "items": [
+   {"name": "Americano", "priceText": "$3.15 / $3.35"},
+   {"name": "Latte", "priceText": "$3.90 / $4.65"},
+   {"name": "Mocha", "priceText": "$3.90 / $4.65"},
+   {"name": "Vanilla Latte", "priceText": "$4.70 / $5.40"},
+   {"name": "Hot Chocolate", "priceText": "$3.50 / $4.00"},
+   {"name": "Espresso", "priceText": "$2.40 / $2.75"},
+   {"name": "Cappuccino", "priceText": "$3.90 / $4.60"},
+   {"name": "Add a shot of espresso", "price": 1.50},
+   {"name": "Add a flavor", "price": 1.00}
+  ]},
+  {"name": "Cold drinks", "items": [
+   {"name": "Fresh Fruit Smoothies", "price": 5.00},
+   {"name": "Fountain Soda", "price": 2.25},
+   {"name": "Bottled Juice", "price": 2.50},
+   {"name": "Milk", "price": 2.50}
+  ]}
+ ]
+}

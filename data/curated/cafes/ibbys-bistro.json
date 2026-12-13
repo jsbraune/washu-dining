@@ -1,0 +1,70 @@
+{
+ "slug": "ibbys-bistro",
+ "asOf": "2026-12-13",
+ "source": "https://images-prd.sodexomyway.net/web/en-us/media/ILunchMenu_tcm17-94736.pdf",
+ "sourceNote": "Transcribed from Ibby's lunch and dinner menus. Allergens and vegan/vegetarian come from the menu's icons. 18% gratuity added to all checks.",
+ "sections": [
+  {"name": "Salads", "items": [
+   {"name": "Ibby's Garden Salad", "price": 7.99, "description": "Spring mix, heirloom cherry tomatoes, cucumber, carrots, cheddar, croutons, balsamic vinaigrette", "allergens": ["wheat", "gluten", "milk"]},
+   {"name": "Traditional Caesar Salad", "price": 9.99, "description": "Romaine, shaved parmesan, croutons, Caesar dressing", "allergens": ["wheat", "gluten", "milk", "egg", "fish"]},
+   {"name": "Cobb Salad", "price": 12.99, "description": "Romaine, hard-cooked egg, chicken, bacon, cherry tomatoes, avocado, blue cheese, buttermilk ranch", "allergens": ["egg", "milk", "soy"]},
+   {"name": "Strawberry Burrata Salad", "price": 11.99, "note": "Dinner", "description": "Kale, strawberries, red onion, toasted pepitas, burrata, balsamic vinaigrette", "allergens": ["milk"]},
+   {"name": "Add falafel or burrata", "price": 3.99},
+   {"name": "Add chicken", "price": 4.99},
+   {"name": "Add shrimp", "price": 5.99, "allergens": ["shellfish"]},
+   {"name": "Add salmon", "price": 6.99, "allergens": ["fish"]}
+  ]},
+  {"name": "Soups", "items": [
+   {"name": "Tomato Bisque", "price": 5.99, "description": "Roasted tomatoes, mirepoix, basil, cream", "allergens": ["milk"]},
+   {"name": "Soup of the Day", "price": 5.99, "description": "Ask your server"}
+  ]},
+  {"name": "Vegan power bowls", "note": "Lunch", "items": [
+   {"name": "Jackfruit Carnitas", "price": 13.99, "description": "Marinated jackfruit, tri-color quinoa, roasted corn, pinto beans, avocado, pico de gallo, salsa verde", "tags": ["vegan", "vegetarian"], "allergens": []},
+   {"name": "Mediterranean Falafel", "price": 12.99, "description": "Crispy falafel, quinoa, cucumber, tomato, herbs, pickled onion, vegan feta, red pepper hummus", "tags": ["vegan", "vegetarian"], "allergens": ["sesame"]}
+  ]},
+  {"name": "Handhelds", "note": "Lunch. Served with fries or sweet potato waffle fries.", "items": [
+   {"name": "Ibby's Grilled Cheese", "price": 10.99, "description": "American, Swiss, provolone and cheddar on griddled sourdough", "allergens": ["wheat", "gluten", "milk", "soy"]},
+   {"name": "Texas Brisket Cheesesteak", "price": 15.99, "description": "Smoked brisket, caramelized onion, poblanos, cheddar sauce, BBQ sauce, Amighetti's hoagie roll", "allergens": ["wheat", "gluten", "milk"]},
+   {"name": "Asian Tuna Wrap", "price": 11.99, "description": "Tuna salad, spring mix, tomato, pickled onion, carrot, avocado, wasabi aioli, spinach tortilla", "allergens": ["fish", "wheat", "gluten", "soy", "egg", "sesame"]},
+   {"name": "Impossible Burger", "price": 13.99, "description": "Plant-based patty, lettuce, tomato, pickle, onion, brioche", "tags": ["vegetarian"], "allergens": ["wheat", "gluten", "soy"]},
+   {"name": "Bistro Burger", "price": 14.99, "description": "8 oz Wenneman's beef, American cheese, lettuce, tomato, pickle, onion, bistro sauce, brioche", "allergens": ["wheat", "gluten", "milk", "egg"]},
+   {"name": "Deluxe Chicken Sandwich", "price": 13.99, "description": "Fried chicken breast, pepperjack, lettuce, tomato, pickles, onion, chipotle mayo, brioche", "allergens": ["wheat", "gluten", "milk", "egg", "soy"]},
+   {"name": "Danforth Club", "price": 12.99, "description": "Ham, turkey, bacon, provolone, lettuce, tomato, pickles, whole grain dijonnaise, wheatberry bread", "allergens": ["wheat", "gluten", "milk", "egg", "soy"]}
+  ]},
+  {"name": "Appetizers", "note": "Dinner", "items": [
+   {"name": "Spinach Artichoke Dip", "price": 11.99, "description": "Spinach, parmesan, goat cheese, artichokes, lemon. With tortilla chips.", "allergens": ["milk", "egg"]},
+   {"name": "Jumbo Shrimp Cocktail", "price": 15.99, "description": "Poached tiger shrimp, spicy cocktail sauce, lemon", "allergens": ["shellfish", "fish"]},
+   {"name": "Ibby's Wings", "price": 12.99, "description": "Choice of sauce and dressing. Allergens vary by sauce.", "allergens": ["egg", "sesame"]},
+   {"name": "Saint Louis Toasted Ravioli", "price": 11.99, "description": "Fazio's breaded beef ravioli, marinara", "allergens": ["wheat", "gluten", "egg", "soy", "milk"]},
+   {"name": "Artisan Cheese and Charcuterie Board", "price": 14.99, "description": "Chef's choice cheeses and cured meats, seasonal jam, olives, crostini", "allergens": ["wheat", "gluten", "milk"]}
+  ]},
+  {"name": "Entrees", "note": "Dinner", "items": [
+   {"name": "Tandoori Cauliflower Wedge", "price": 18.99, "description": "Basmati rice, coconut curry sauce, roasted cherry tomatoes", "tags": ["vegan"], "allergens": []},
+   {"name": "Braised Beef Short Rib", "price": 26.99, "description": "Cheddar grits, wild mushrooms, house vegetables, red wine demi-glace", "allergens": ["milk"]},
+   {"name": "16 oz Bone-In Ribeye Steak", "price": 33.99, "description": "Herb fingerling potatoes, house vegetables, fried onions, compound butter", "allergens": ["wheat", "gluten", "milk", "soy"]},
+   {"name": "Herb Roasted Half Chicken", "price": 22.99, "description": "Herb fingerling potatoes, house vegetables, tarragon pan jus"},
+   {"name": "Heritage Sakura Pork Chop", "price": 24.99, "description": "Cheddar grits, house vegetable, bacon-leek jam, bourbon demi-glace", "allergens": ["milk"]},
+   {"name": "Pappardelle Bolognese", "price": 21.99, "description": "Egg noodles, pork and beef sauce, cream, burrata, parmesan", "allergens": ["wheat", "gluten", "milk", "egg"]},
+   {"name": "Pan Seared Scottish Salmon", "price": 28.99, "description": "Wild mushroom, pea and sundried tomato risotto, dill beurre blanc", "allergens": ["fish", "milk"]},
+   {"name": "Butternut Squash Ravioli", "price": 19.99, "description": "Squash and ricotta ravioli, sage, leeks, pepitas, goat cheese, brown butter cream", "allergens": ["wheat", "gluten", "milk", "egg"]},
+   {"name": "Seafood Cioppino", "price": 24.99, "description": "Mussels, tiger shrimp, cod, potatoes, fennel, tomato-herb broth, focaccia", "allergens": ["shellfish", "fish"]},
+   {"name": "Bistro Burger", "price": 14.99, "description": "With fries", "allergens": ["wheat", "gluten", "egg", "milk"]},
+   {"name": "Impossible Burger", "price": 13.99, "description": "With fries", "tags": ["vegetarian"], "allergens": ["wheat", "gluten", "soy"]}
+  ]},
+  {"name": "Sides", "items": [
+   {"name": "Skin On French Fries", "price": 3.99},
+   {"name": "Sweet Potato Waffle Fries", "price": 3.99},
+   {"name": "Side Caesar Salad", "price": 4.99, "allergens": ["wheat", "gluten", "milk", "egg", "fish"]},
+   {"name": "Side Garden Salad", "price": 4.99, "allergens": ["wheat", "gluten", "milk"]},
+   {"name": "House Vegetables", "price": 4.99}
+  ]},
+  {"name": "Desserts", "items": [
+   {"name": "Ibby's Brownie Sundae", "price": 8.99, "allergens": ["milk", "egg", "wheat", "gluten", "soy"]},
+   {"name": "Hank's New York Cheesecake Flight", "price": 11.99, "allergens": ["milk", "egg", "wheat", "gluten"]},
+   {"name": "Hank's New York Cheesecake", "price": 9.99, "allergens": ["milk", "egg", "wheat", "gluten"]},
+   {"name": "Flourless Chocolate Torte", "price": 7.99, "description": "Gluten-free chocolate cake", "allergens": ["milk", "egg", "soy"]},
+   {"name": "Bold Spoon Affogato", "price": 9.99, "allergens": ["milk", "egg"]},
+   {"name": "Ice Cream or Sorbet", "price": 4.99, "allergens": ["milk", "egg"]}
+  ]}
+ ]
+}

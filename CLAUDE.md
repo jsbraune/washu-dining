@@ -5,6 +5,13 @@ internal TestFlight only. Not affiliated with WashU or Sodexo. Same overall
 shape as ~/Developer/quincy-dining (the Harvard app): archiver on a GitHub
 Actions cron -> static JSON -> SwiftUI app.
 
+## Repo
+
+Public (github.com/jsbraune/washu-dining), app included, by the user's
+choice (2026-12-13). The app reads `data/normalized/` from
+raw.githubusercontent.com without credentials, so the repo must stay public.
+Never commit secrets: the Sodexo key is read at run time only.
+
 ## Stack
 
 - Archiver: Python 3.9 (macOS system python), **stdlib only**. Avoid 3.10+
@@ -63,8 +70,30 @@ redirects to `washudining.sodexomyway.com`.
     cafes/<slug>.json        curated café menus
     index.json               dates per hall, lastSuccessfulFetch, unmapped places
 
+List rows show no calories (user preference); item detail pages do.
+
 Hours: `close` can exceed 1440 (past midnight). A special range applies to the
 weekdays it lists; other weekdays in the range fall back to weekly hours.
+
+## Café menus (hand-curated)
+
+`data/curated/cafes/<slug>.json`, copied to `normalized/cafes/` by the
+normalizer. Sources (checked 2026-12-13):
+
+- Six vendor cafés publish "Nutrition Information 2026-2027" PDF sheets in
+  one template. `tools/cafes/pdftable.swift` slices them by column position
+  (their text layer is scrambled on some pages) and
+  `tools/cafes/build_sheets.py` turns that into JSON. Review by eye: LaJoy's
+  sheet has rows shifted a column (iron 141 mg, protein 0); the builder keeps
+  calories and drops the rest, with a `note`. All-zero rows mean "not
+  analyzed", not zero.
+- Ibby's (lunch + dinner PDFs) and West Campus Cafe (menu-board PNG) are
+  typed by hand. Ibby's allergens come from menu icons; its legend uses
+  V = vegan and VG = vegetarian, the reverse of common use, so the app
+  shows "Vegan" / "Veg" in words.
+- Qdoba and Subway are national-chain nutrition books: linked, not curated.
+- Menu PDFs live on `images-prd.sodexomyway.net`, not the dining site
+  (site + uri 404s).
 
 ## Allergens
 

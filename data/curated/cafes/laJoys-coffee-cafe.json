@@ -1,0 +1,874 @@
+{
+ "slug": "laJoys-coffee-cafe",
+ "asOf": "2026-12-13",
+ "source": "https://images-prd.sodexomyway.net/web/en-us/media/LaJoy%27s%20Nutrition%20Information%20-%202026-2027_tcm17-94833.pdf",
+ "sourceNote": "Sodexo nutrition sheet 2026-2027. Prices not published.",
+ "sections": [
+  {
+   "name": "Bakery",
+   "items": [
+    {
+     "name": "Blueberry Muffin",
+     "cal": 309,
+     "nutrition": {
+      "fat": 16,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 36,
+      "sodium": 98,
+      "carbs": 39,
+      "fiber": 1,
+      "sugar": 21,
+      "addedSugar": 0,
+      "protein": 4,
+      "calcium": 57,
+      "iron": 1.2,
+      "potassium": 136,
+      "vitaminD": 0.2
+     },
+     "allergens": []
+    },
+    {
+     "name": "Blueberry Scone",
+     "cal": 270,
+     "nutrition": {
+      "fat": 12,
+      "saturatedFat": 4,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 280,
+      "carbs": 36,
+      "fiber": 1,
+      "sugar": 13,
+      "addedSugar": 0,
+      "protein": 4,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "soy",
+      "wheat",
+      "gluten"
+     ],
+     "mayContain": [
+      "tree nuts"
+     ]
+    },
+    {
+     "name": "Bobo's Bites",
+     "portion": "1 ea",
+     "cal": 170,
+     "nutrition": {
+      "fat": 7,
+      "saturatedFat": 2,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 65,
+      "carbs": 24,
+      "fiber": 2,
+      "sugar": 9,
+      "addedSugar": 0,
+      "protein": 2,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [],
+     "mayContain": [
+      "tree nuts",
+      "peanut"
+     ]
+    },
+    {
+     "name": "Vanilla Chocolate Chunk Muffin",
+     "portion": "1 ea",
+     "note": "Nutrition not yet analyzed",
+     "allergens": [
+      "egg",
+      "milk",
+      "soy",
+      "wheat",
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Breakfast",
+   "items": [
+    {
+     "name": "Bacon, Egg, & Cheese Breakfast Sandwich",
+     "portion": "1 sandwich",
+     "note": "Detailed nutrition unreliable on the source sheet",
+     "cal": 617,
+     "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Egg & Cheese Breakfast Sandwich",
+     "portion": "1 sandwich",
+     "note": "Detailed nutrition unreliable on the source sheet",
+     "cal": 408,
+     "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Ham, Egg, & Cheese Breakfast Sandwich",
+     "portion": "1 sandwich",
+     "note": "Detailed nutrition unreliable on the source sheet",
+     "cal": 645,
+     "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Oatmeal",
+     "portion": "1 serving",
+     "cal": 262,
+     "nutrition": {
+      "fat": 7,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 11,
+      "sodium": 485,
+      "carbs": 45,
+      "fiber": 5,
+      "sugar": 14,
+      "addedSugar": 14,
+      "protein": 6,
+      "calcium": 171,
+      "iron": 5.6,
+      "potassium": 182,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "milk"
+     ]
+    },
+    {
+     "name": "Sausage, Egg, & Cheese Breakfast Sandwich",
+     "portion": "1 sandwich",
+     "note": "Detailed nutrition unreliable on the source sheet",
+     "cal": 629,
+     "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Turkey Sausage, Egg, Cheese Croissant",
+     "portion": "1 sandwich",
+     "cal": 567,
+     "nutrition": {
+      "fat": 33,
+      "saturatedFat": 15,
+      "transFat": 0,
+      "cholesterol": 404,
+      "sodium": 766,
+      "carbs": 38,
+      "fiber": 2,
+      "sugar": 11,
+      "addedSugar": 1,
+      "protein": 28,
+      "calcium": 175,
+      "iron": 3.3,
+      "potassium": 257,
+      "vitaminD": 2
+     },
+     "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Old Town Donuts",
+   "items": [
+    {
+     "name": "Apple Fritter",
+     "portion": "1 ea",
+     "cal": 536,
+     "nutrition": {
+      "fat": 17,
+      "saturatedFat": 4,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 680,
+      "carbs": 85,
+      "fiber": 2,
+      "sugar": 31,
+      "addedSugar": 0,
+      "protein": 8,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "gluten",
+      "soy"
+     ]
+    },
+    {
+     "name": "Blueberry Cake Donut",
+     "portion": "1 ea",
+     "cal": 316,
+     "nutrition": {
+      "fat": 16,
+      "saturatedFat": 4,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 293,
+      "carbs": 40,
+      "fiber": 1,
+      "sugar": 24,
+      "addedSugar": 0,
+      "protein": 3,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "gluten",
+      "soy"
+     ]
+    },
+    {
+     "name": "Chocolate Covered Cake Donut",
+     "portion": "1 ea",
+     "cal": 259,
+     "nutrition": {
+      "fat": 15,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 244,
+      "carbs": 27,
+      "fiber": 1,
+      "sugar": 14,
+      "addedSugar": 0,
+      "protein": 3,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "gluten",
+      "soy"
+     ]
+    },
+    {
+     "name": "Cinnamon Sugar Cake Donut",
+     "portion": "1 ea",
+     "cal": 241,
+     "nutrition": {
+      "fat": 14,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 240,
+      "carbs": 25,
+      "fiber": 0,
+      "sugar": 12,
+      "addedSugar": 0,
+      "protein": 3,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "gluten",
+      "soy"
+     ]
+    },
+    {
+     "name": "Cinnamon Twist Pastry",
+     "portion": "1 ea",
+     "cal": 917,
+     "nutrition": {
+      "fat": 48,
+      "saturatedFat": 11,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 753,
+      "carbs": 108,
+      "fiber": 2,
+      "sugar": 48,
+      "addedSugar": 0,
+      "protein": 9,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "gluten",
+      "soy"
+     ]
+    },
+    {
+     "name": "Glaze Round Donut",
+     "portion": "1 ea",
+     "cal": 352,
+     "nutrition": {
+      "fat": 18,
+      "saturatedFat": 4,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 315,
+      "carbs": 41,
+      "fiber": 1,
+      "sugar": 16,
+      "addedSugar": 0,
+      "protein": 4,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "gluten",
+      "soy"
+     ]
+    },
+    {
+     "name": "Glaze Twist Donut",
+     "portion": "1 ea",
+     "cal": 375,
+     "nutrition": {
+      "fat": 20,
+      "saturatedFat": 5,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 315,
+      "carbs": 43,
+      "fiber": 1,
+      "sugar": 18,
+      "addedSugar": 0,
+      "protein": 4,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "gluten",
+      "soy"
+     ]
+    },
+    {
+     "name": "Long John - Caramel Donut",
+     "portion": "1 ea",
+     "cal": 407,
+     "nutrition": {
+      "fat": 23,
+      "saturatedFat": 5,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 335,
+      "carbs": 43,
+      "fiber": 1,
+      "sugar": 16,
+      "addedSugar": 0,
+      "protein": 4,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "gluten",
+      "soy"
+     ]
+    },
+    {
+     "name": "Long John - Chocolate Donut",
+     "portion": "1 ea",
+     "cal": 444,
+     "nutrition": {
+      "fat": 25,
+      "saturatedFat": 6,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 341,
+      "carbs": 49,
+      "fiber": 2,
+      "sugar": 21,
+      "addedSugar": 0,
+      "protein": 5,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "gluten",
+      "soy"
+     ]
+    },
+    {
+     "name": "Long John - Vanilla Donut",
+     "portion": "1 ea",
+     "cal": 428,
+     "nutrition": {
+      "fat": 22,
+      "saturatedFat": 5,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 329,
+      "carbs": 50,
+      "fiber": 1,
+      "sugar": 23,
+      "addedSugar": 0,
+      "protein": 4,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "gluten",
+      "soy"
+     ]
+    },
+    {
+     "name": "Plain Cake Donut",
+     "portion": "1 ea",
+     "cal": 221,
+     "nutrition": {
+      "fat": 14,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 240,
+      "carbs": 20,
+      "fiber": 0,
+      "sugar": 7,
+      "addedSugar": 0,
+      "protein": 3,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "gluten",
+      "soy"
+     ]
+    },
+    {
+     "name": "Vanilla Custard Filled Donut",
+     "portion": "1 ea",
+     "cal": 383,
+     "nutrition": {
+      "fat": 19,
+      "saturatedFat": 4,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 341,
+      "carbs": 49,
+      "fiber": 1,
+      "sugar": 21,
+      "addedSugar": 0,
+      "protein": 4,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "gluten",
+      "soy"
+     ]
+    },
+    {
+     "name": "Vanilla Sprinkle Cake Donut",
+     "portion": "1 ea",
+     "cal": 325,
+     "nutrition": {
+      "fat": 17,
+      "saturatedFat": 4,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 240,
+      "carbs": 40,
+      "fiber": 0,
+      "sugar": 26,
+      "addedSugar": 0,
+      "protein": 3,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "milk",
+      "wheat",
+      "gluten",
+      "soy"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Salads",
+   "items": [
+    {
+     "name": "Cobb Salad",
+     "portion": "1 salad",
+     "note": "Detailed nutrition unreliable on the source sheet",
+     "cal": 382,
+     "allergens": [
+      "egg",
+      "milk"
+     ]
+    },
+    {
+     "name": "Garden Salad",
+     "portion": "1 salad",
+     "cal": 233,
+     "nutrition": {
+      "fat": 17,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 1,
+      "sodium": 484,
+      "carbs": 19,
+      "fiber": 3,
+      "sugar": 14,
+      "addedSugar": 8,
+      "protein": 3,
+      "calcium": 66,
+      "iron": 0.9,
+      "potassium": 616,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "milk",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Grilled Chicken Salad",
+     "portion": "1 salad",
+     "note": "Detailed nutrition unreliable on the source sheet",
+     "cal": 372,
+     "allergens": [
+      "egg",
+      "milk"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sandwiches/Wraps",
+   "items": [
+    {
+     "name": "BLT Sandwich",
+     "portion": "1 sandwich",
+     "note": "Detailed nutrition unreliable on the source sheet",
+     "cal": 528,
+     "allergens": [
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Buffalo Chicken Wrap",
+     "portion": "1 wrap",
+     "note": "Detailed nutrition unreliable on the source sheet",
+     "cal": 650,
+     "allergens": [
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Chicken Caesar Wrap",
+     "portion": "1 wrap",
+     "note": "Detailed nutrition unreliable on the source sheet",
+     "cal": 834,
+     "allergens": [
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Turkey Bacon Ranch Sandwich",
+     "portion": "1 sandwich",
+     "note": "Detailed nutrition unreliable on the source sheet",
+     "cal": 499,
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Turkey Wrap",
+     "portion": "1 wrap",
+     "note": "Detailed nutrition unreliable on the source sheet",
+     "cal": 414,
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Veggie Wrap",
+     "portion": "1 wrap",
+     "note": "Detailed nutrition unreliable on the source sheet",
+     "cal": 337,
+     "allergens": [
+      "wheat",
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Smoothies/Lemonades",
+   "items": [
+    {
+     "name": "Amariyah's Sunshine Smoothie",
+     "portion": "16 fl oz",
+     "cal": 250,
+     "nutrition": {
+      "fat": 1,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 15,
+      "carbs": 64,
+      "fiber": 4,
+      "sugar": 54,
+      "addedSugar": 0,
+      "protein": 1,
+      "calcium": 200,
+      "iron": 0.8,
+      "potassium": 670,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Blue Raspberry Lemonade",
+     "portion": "16 fl oz",
+     "cal": 80,
+     "nutrition": {
+      "fat": 0,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 10,
+      "carbs": 19,
+      "fiber": 0,
+      "sugar": 19,
+      "addedSugar": 0,
+      "protein": 0,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Cotton Candy Lemonade",
+     "portion": "16 fl oz",
+     "cal": 90,
+     "nutrition": {
+      "fat": 0,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 10,
+      "carbs": 22,
+      "fiber": 0,
+      "sugar": 22,
+      "addedSugar": 0,
+      "protein": 0,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Ginger Greens Energy Smoothie",
+     "portion": "16 fl oz",
+     "cal": 240,
+     "nutrition": {
+      "fat": 7,
+      "saturatedFat": 1,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 80,
+      "carbs": 54,
+      "fiber": 5,
+      "sugar": 29,
+      "addedSugar": 0,
+      "protein": 4,
+      "calcium": 210,
+      "iron": 1.1,
+      "potassium": 890,
+      "vitaminD": 1.3
+     },
+     "allergens": []
+    },
+    {
+     "name": "Mango Lemonade",
+     "portion": "16 fl oz",
+     "cal": 100,
+     "nutrition": {
+      "fat": 0,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 10,
+      "carbs": 25,
+      "fiber": 0,
+      "sugar": 24,
+      "addedSugar": 0,
+      "protein": 0,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Parkside Antioxidant Smoothie",
+     "portion": "16 fl oz",
+     "cal": 230,
+     "nutrition": {
+      "fat": 1,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 20,
+      "carbs": 57,
+      "fiber": 5,
+      "sugar": 39,
+      "addedSugar": 0,
+      "protein": 2,
+      "calcium": 190,
+      "iron": 0.9,
+      "potassium": 930,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Peach Lemonade",
+     "portion": "16 fl oz",
+     "cal": 100,
+     "nutrition": {
+      "fat": 0,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 10,
+      "carbs": 22,
+      "fiber": 0,
+      "sugar": 22,
+      "addedSugar": 0,
+      "protein": 0,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Strawberry Lemonade",
+     "portion": "16 fl oz",
+     "cal": 100,
+     "nutrition": {
+      "fat": 0,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 10,
+      "carbs": 24,
+      "fiber": 0,
+      "sugar": 23,
+      "addedSugar": 0,
+      "protein": 0,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": []
+    }
+   ]
+  }
+ ]
+}

@@ -48,6 +48,9 @@ except Exception:  # noqa: BLE001 - no tz database; CST is close enough for "tod
 
 SITE = "https://washudining.sodexomyway.com"
 LOCATIONS_URL = SITE + "/en-us/locations"
+# Downloads (PDF menus) are served from Sodexo's media host, not the site:
+# SITE + uri 404s. Verified 2026-12-13.
+MEDIA = "https://images-prd.sodexomyway.net"
 UA = "Mozilla/5.0 (compatible; washu-dining-archiver/0.1; personal use)"
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -151,7 +154,7 @@ def find_media(o, acc):
     if isinstance(o, dict):
         main = o.get("main")
         if isinstance(main, dict) and main.get("type") == "Download" and main.get("uri"):
-            acc.append(SITE + main["uri"])
+            acc.append(MEDIA + main["uri"])
         for v in o.values():
             find_media(v, acc)
     elif isinstance(o, list):

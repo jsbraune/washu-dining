@@ -19,7 +19,7 @@
   "bistro-grille-DUCdining":           {"kind": "station", "area": "Danforth",    "parent": "duc-dining", "name": "Bistro Grille"},
   "cafe-bergson":                      {"kind": "station", "area": "Danforth",    "parent": "duc-dining", "name": "Cafe Bergson"},
   "crushedred-DUCdining":              {"kind": "station", "area": "Danforth",    "parent": "duc-dining", "name": "Crushed Red"},
-  "ibbys-bistro":                      {"kind": "station", "area": "Danforth",    "parent": "duc-dining", "name": "Ibby's Bistro"},
+  "ibbys-bistro":                      {"kind": "cafe",    "area": "Danforth",    "parent": "duc-dining", "name": "Ibby's Bistro"},
   "kalamata-DUCdining":                {"kind": "station", "area": "Danforth",    "parent": "duc-dining", "name": "Kalamata", "tags": ["halal"]},
   "qdoba":                             {"kind": "station", "area": "Danforth",    "parent": "duc-dining", "name": "Qdoba"},
   "simple-servings-duc":               {"kind": "station", "area": "Danforth",    "parent": "duc-dining", "name": "Simple Servings"},

@@ -1,6 +1,15 @@
 {
- "cafes": [],
- "generatedAt": "2026-12-13T17:09:12+00:00",
+ "cafes": [
+  "beast-craft-BBQ",
+  "bytes-cafe",
+  "coffeestamp",
+  "collins-farms-at-parkside-cafe",
+  "corner-17-at-whispers-cafe",
+  "ibbys-bistro",
+  "laJoys-coffee-cafe",
+  "west-campus-cafe"
+ ],
+ "generatedAt": "2026-12-13T17:20:17+00:00",
  "halls": {
   "bears-den": {
    "dates": [

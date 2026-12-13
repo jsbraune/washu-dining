@@ -1,0 +1,1449 @@
+{
+ "slug": "collins-farms-at-parkside-cafe",
+ "asOf": "2026-12-13",
+ "source": "https://images-prd.sodexomyway.net/web/en-us/media/Collins%20Farms%20Nutrition%20Information%202026-2027_tcm17-94831.pdf",
+ "sourceNote": "Sodexo nutrition sheet 2026-2027. Prices not published.",
+ "sections": [
+  {
+   "name": "Bakery",
+   "items": [
+    {
+     "name": "Banana Nut Muffin",
+     "portion": "1 ea",
+     "cal": 360,
+     "nutrition": {
+      "fat": 11,
+      "saturatedFat": 1.5,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 260,
+      "carbs": 60,
+      "fiber": 0,
+      "sugar": 26,
+      "addedSugar": 0,
+      "protein": 4,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "wheat",
+      "gluten",
+      "tree nuts"
+     ]
+    },
+    {
+     "name": "Blueberry Bagel",
+     "portion": "1 ea",
+     "cal": 240,
+     "nutrition": {
+      "fat": 1,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 320,
+      "carbs": 48,
+      "fiber": 1,
+      "sugar": 8,
+      "addedSugar": 0,
+      "protein": 8,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Blueberry Muffin",
+     "portion": "1 ea",
+     "cal": 309.02,
+     "nutrition": {
+      "fat": 15.58,
+      "saturatedFat": 3.23,
+      "transFat": 0.04,
+      "cholesterol": 35.73,
+      "sodium": 97.56,
+      "carbs": 38.93,
+      "fiber": 1.09,
+      "sugar": 21.19,
+      "addedSugar": 0,
+      "protein": 4.15,
+      "calcium": 57.13,
+      "iron": 1.22,
+      "potassium": 135.76,
+      "vitaminD": 0.16
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Chocolate Chip Cookie",
+     "portion": "1 ea",
+     "cal": 260,
+     "nutrition": {
+      "fat": 11,
+      "saturatedFat": 6,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 150,
+      "carbs": 36,
+      "fiber": 1,
+      "sugar": 22,
+      "addedSugar": 0,
+      "protein": 3,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "egg",
+      "milk",
+      "soy"
+     ]
+    },
+    {
+     "name": "Chocolate Chocolate Chip Muffin",
+     "portion": "1 ea",
+     "cal": 450,
+     "nutrition": {
+      "fat": 22,
+      "saturatedFat": 6,
+      "transFat": 0,
+      "cholesterol": 65,
+      "sodium": 350,
+      "carbs": 56,
+      "fiber": 2,
+      "sugar": 35,
+      "addedSugar": 34,
+      "protein": 7,
+      "calcium": 50,
+      "iron": 3.4,
+      "potassium": 350,
+      "vitaminD": 0.3
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "gluten",
+      "soy",
+      "sesame"
+     ]
+    },
+    {
+     "name": "Cinnamon Raisin Bagel",
+     "portion": "1 ea",
+     "cal": 180,
+     "nutrition": {
+      "fat": 0.5,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 250,
+      "carbs": 37,
+      "fiber": 1,
+      "sugar": 7,
+      "addedSugar": 0,
+      "protein": 6,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Cinnamon Roll",
+     "portion": "1 ea",
+     "cal": 290,
+     "nutrition": {
+      "fat": 17,
+      "saturatedFat": 6,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 280,
+      "carbs": 32,
+      "fiber": 1,
+      "sugar": 19,
+      "addedSugar": 0,
+      "protein": 3,
+      "calcium": 20,
+      "iron": 1.1,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "wheat",
+      "gluten",
+      "milk"
+     ]
+    },
+    {
+     "name": "Double Chocolate Muffin",
+     "portion": "1 ea",
+     "cal": 380,
+     "nutrition": {
+      "fat": 17,
+      "saturatedFat": 4,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 240,
+      "carbs": 54,
+      "fiber": 2,
+      "sugar": 31,
+      "addedSugar": 0,
+      "protein": 5,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "milk",
+      "soy",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Everything Bagel",
+     "portion": "1 ea",
+     "cal": 250,
+     "nutrition": {
+      "fat": 0,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 510,
+      "carbs": 51,
+      "fiber": 2,
+      "sugar": 5,
+      "addedSugar": 5,
+      "protein": 8,
+      "calcium": 19,
+      "iron": 3,
+      "potassium": 81,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Lemon Poppyseed Muffin",
+     "portion": "1 ea",
+     "cal": 380,
+     "nutrition": {
+      "fat": 17,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 270,
+      "carbs": 54,
+      "fiber": 1,
+      "sugar": 27,
+      "addedSugar": 0,
+      "protein": 5,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "wheat"
+     ]
+    },
+    {
+     "name": "M&M Cookie",
+     "portion": "1 ea",
+     "cal": 130,
+     "nutrition": {
+      "fat": 6,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 10,
+      "sodium": 90,
+      "carbs": 18,
+      "fiber": 0,
+      "sugar": 8,
+      "addedSugar": 8,
+      "protein": 1,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "egg",
+      "milk",
+      "soy"
+     ]
+    },
+    {
+     "name": "Plain Bagel",
+     "portion": "1 ea",
+     "cal": 280,
+     "nutrition": {
+      "fat": 0,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 580,
+      "carbs": 57,
+      "fiber": 2,
+      "sugar": 6,
+      "addedSugar": 6,
+      "protein": 9,
+      "calcium": 16,
+      "iron": 3,
+      "potassium": 85,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Sugar Cookie",
+     "portion": "1 ea",
+     "cal": 240,
+     "nutrition": {
+      "fat": 9,
+      "saturatedFat": 5,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 240,
+      "carbs": 35,
+      "fiber": 1,
+      "sugar": 17,
+      "addedSugar": 0,
+      "protein": 3,
+      "calcium": 0,
+      "iron": 0,
+      "potassium": 0,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "egg",
+      "milk",
+      "soy"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Breakfast",
+   "items": [
+    {
+     "name": "Avocado Toast",
+     "portion": "1 ea",
+     "cal": 423,
+     "nutrition": {
+      "fat": 28,
+      "saturatedFat": 7,
+      "transFat": 0,
+      "cholesterol": 25,
+      "sodium": 586,
+      "carbs": 36,
+      "fiber": 11,
+      "sugar": 4,
+      "addedSugar": 0,
+      "protein": 12,
+      "calcium": 182,
+      "iron": 2.7,
+      "potassium": 849,
+      "vitaminD": 0.1
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Greek Yogurt Parfait",
+     "portion": "1 ea",
+     "cal": 551,
+     "nutrition": {
+      "fat": 27,
+      "saturatedFat": 15,
+      "transFat": 1,
+      "cholesterol": 52,
+      "sodium": 194,
+      "carbs": 68,
+      "fiber": 5,
+      "sugar": 54,
+      "addedSugar": 37,
+      "protein": 13,
+      "calcium": 381,
+      "iron": 1.2,
+      "potassium": 612,
+      "vitaminD": 0.3
+     },
+     "allergens": [
+      "milk"
+     ]
+    },
+    {
+     "name": "The City Toast",
+     "portion": "1 ea",
+     "cal": 552,
+     "nutrition": {
+      "fat": 37,
+      "saturatedFat": 9,
+      "transFat": 1,
+      "cholesterol": 33,
+      "sodium": 2111,
+      "carbs": 40,
+      "fiber": 5,
+      "sugar": 12,
+      "addedSugar": 5,
+      "protein": 18,
+      "calcium": 254,
+      "iron": 2.2,
+      "potassium": 482,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "The Collins Farm Breakfast Sandwich",
+     "portion": "1 sandwich",
+     "cal": 822,
+     "nutrition": {
+      "fat": 47,
+      "saturatedFat": 19,
+      "transFat": 1,
+      "cholesterol": 299,
+      "sodium": 1952,
+      "carbs": 52,
+      "fiber": 3,
+      "sugar": 3,
+      "addedSugar": 1,
+      "protein": 47,
+      "calcium": 498,
+      "iron": 5.6,
+      "potassium": 389,
+      "vitaminD": 1.7
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "milk",
+      "egg",
+      "sesame"
+     ]
+    },
+    {
+     "name": "The Farmer's Toast",
+     "portion": "1 ea",
+     "cal": 1067,
+     "nutrition": {
+      "fat": 84,
+      "saturatedFat": 21,
+      "transFat": 1,
+      "cholesterol": 126,
+      "sodium": 2579,
+      "carbs": 41,
+      "fiber": 6,
+      "sugar": 8,
+      "addedSugar": 1,
+      "protein": 39,
+      "calcium": 272,
+      "iron": 3.6,
+      "potassium": 910,
+      "vitaminD": 0.5
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "milk",
+      "egg",
+      "soy"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Paninis",
+   "items": [
+    {
+     "name": "BBQ Chicken",
+     "portion": "1 sandwich",
+     "cal": 696,
+     "nutrition": {
+      "fat": 28,
+      "saturatedFat": 7,
+      "transFat": 0,
+      "cholesterol": 126,
+      "sodium": 1255,
+      "carbs": 58,
+      "fiber": 2,
+      "sugar": 14,
+      "addedSugar": 8,
+      "protein": 50,
+      "calcium": 207,
+      "iron": 4.8,
+      "potassium": 462,
+      "vitaminD": 0.2
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Buffalo Chicken",
+     "portion": "1 sandwich",
+     "cal": 675,
+     "nutrition": {
+      "fat": 30,
+      "saturatedFat": 7,
+      "transFat": 0,
+      "cholesterol": 126,
+      "sodium": 1890,
+      "carbs": 49,
+      "fiber": 2,
+      "sugar": 5,
+      "addedSugar": 0,
+      "protein": 50,
+      "calcium": 198,
+      "iron": 4.6,
+      "potassium": 397,
+      "vitaminD": 0.2
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten",
+      "soy"
+     ]
+    },
+    {
+     "name": "Buffalo Grilled Cheese Panini",
+     "portion": "1 sandwich",
+     "cal": 781,
+     "nutrition": {
+      "fat": 36,
+      "saturatedFat": 15,
+      "transFat": 0,
+      "cholesterol": 188,
+      "sodium": 1712,
+      "carbs": 46,
+      "fiber": 2,
+      "sugar": 5,
+      "addedSugar": 0,
+      "protein": 66,
+      "calcium": 438,
+      "iron": 5.7,
+      "potassium": 565,
+      "vitaminD": 0.3
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Caprese",
+     "portion": "1 sandwich",
+     "cal": 412,
+     "nutrition": {
+      "fat": 15,
+      "saturatedFat": 7,
+      "transFat": 0,
+      "cholesterol": 37,
+      "sodium": 1004,
+      "carbs": 51,
+      "fiber": 3,
+      "sugar": 8,
+      "addedSugar": 2,
+      "protein": 19,
+      "calcium": 297,
+      "iron": 3.7,
+      "potassium": 286,
+      "vitaminD": 0.2
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Chicken Bacon Ranch Panini",
+     "portion": "1 sandwich",
+     "cal": 947,
+     "nutrition": {
+      "fat": 52,
+      "saturatedFat": 20,
+      "transFat": 0,
+      "cholesterol": 244,
+      "sodium": 2436,
+      "carbs": 47,
+      "fiber": 2,
+      "sugar": 5,
+      "addedSugar": 0,
+      "protein": 73,
+      "calcium": 438,
+      "iron": 4.8,
+      "potassium": 755,
+      "vitaminD": 0.6
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Chipotle Chicken Panini",
+     "portion": "1 sandwich",
+     "cal": 733,
+     "nutrition": {
+      "fat": 31,
+      "saturatedFat": 14,
+      "transFat": 0,
+      "cholesterol": 251,
+      "sodium": 1598,
+      "carbs": 46,
+      "fiber": 2,
+      "sugar": 5,
+      "addedSugar": 0,
+      "protein": 69,
+      "calcium": 443,
+      "iron": 4.7,
+      "potassium": 636,
+      "vitaminD": 0.3
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Croissant Sandwich",
+     "portion": "1 sandwich",
+     "cal": 1123,
+     "nutrition": {
+      "fat": 83,
+      "saturatedFat": 25,
+      "transFat": 1,
+      "cholesterol": 231,
+      "sodium": 868,
+      "carbs": 41,
+      "fiber": 6,
+      "sugar": 6,
+      "addedSugar": 3,
+      "protein": 54,
+      "calcium": 284,
+      "iron": 3.9,
+      "potassium": 823,
+      "vitaminD": 0.9
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "milk",
+      "egg",
+      "soy"
+     ]
+    },
+    {
+     "name": "Grilled Cheese",
+     "portion": "1 sandwich",
+     "cal": 452,
+     "nutrition": {
+      "fat": 19,
+      "saturatedFat": 11,
+      "transFat": 1,
+      "cholesterol": 58,
+      "sodium": 953,
+      "carbs": 46,
+      "fiber": 2,
+      "sugar": 5,
+      "addedSugar": 0,
+      "protein": 23,
+      "calcium": 435,
+      "iron": 3.5,
+      "potassium": 148,
+      "vitaminD": 0.3
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Ham & Cheese Croissant",
+     "portion": "1 sandwich",
+     "cal": 536,
+     "nutrition": {
+      "fat": 35,
+      "saturatedFat": 21,
+      "transFat": 1,
+      "cholesterol": 136,
+      "sodium": 899,
+      "carbs": 34,
+      "fiber": 1,
+      "sugar": 5,
+      "addedSugar": 3,
+      "protein": 22,
+      "calcium": 477,
+      "iron": 2.5,
+      "potassium": 198,
+      "vitaminD": 2.1
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Spicy Southwest Chicken",
+     "portion": "1 sandwich",
+     "cal": 721,
+     "nutrition": {
+      "fat": 34,
+      "saturatedFat": 8,
+      "transFat": 0,
+      "cholesterol": 115,
+      "sodium": 1039,
+      "carbs": 53,
+      "fiber": 5,
+      "sugar": 6,
+      "addedSugar": 0,
+      "protein": 54,
+      "calcium": 209,
+      "iron": 6.1,
+      "potassium": 708,
+      "vitaminD": 0.2
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten",
+      "egg"
+     ]
+    },
+    {
+     "name": "Steak Panini",
+     "portion": "1 sandwich",
+     "cal": 928,
+     "nutrition": {
+      "fat": 61,
+      "saturatedFat": 17,
+      "transFat": 1,
+      "cholesterol": 118,
+      "sodium": 1344,
+      "carbs": 50,
+      "fiber": 3,
+      "sugar": 6,
+      "addedSugar": 0,
+      "protein": 45,
+      "calcium": 201,
+      "iron": 5.5,
+      "potassium": 622,
+      "vitaminD": 0.9
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten",
+      "egg"
+     ]
+    },
+    {
+     "name": "The Collins Farms Club",
+     "portion": "1 sandwich",
+     "cal": 1228,
+     "nutrition": {
+      "fat": 71,
+      "saturatedFat": 20,
+      "transFat": 1,
+      "cholesterol": 202,
+      "sodium": 2527,
+      "carbs": 67,
+      "fiber": 9,
+      "sugar": 10,
+      "addedSugar": 1,
+      "protein": 80,
+      "calcium": 501,
+      "iron": 6,
+      "potassium": 1308,
+      "vitaminD": 0.8
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "egg",
+      "milk"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pre-Made Salads",
+   "items": [
+    {
+     "name": "BBQ Chicken Salad (Large)",
+     "portion": "1 salad",
+     "cal": 834,
+     "nutrition": {
+      "fat": 41,
+      "saturatedFat": 11,
+      "transFat": 0,
+      "cholesterol": 66,
+      "sodium": 1208,
+      "carbs": 88,
+      "fiber": 13,
+      "sugar": 20,
+      "addedSugar": 0,
+      "protein": 33,
+      "calcium": 513,
+      "iron": 6.6,
+      "potassium": 1487,
+      "vitaminD": 0.2
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten",
+      "egg"
+     ]
+    },
+    {
+     "name": "BBQ Chicken Salad (Small)",
+     "portion": "1 salad",
+     "cal": 800,
+     "nutrition": {
+      "fat": 40,
+      "saturatedFat": 11,
+      "transFat": 0,
+      "cholesterol": 66,
+      "sodium": 1144,
+      "carbs": 82,
+      "fiber": 10,
+      "sugar": 18,
+      "addedSugar": 0,
+      "protein": 30,
+      "calcium": 431,
+      "iron": 4.7,
+      "potassium": 1047,
+      "vitaminD": 0.2
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten",
+      "egg"
+     ]
+    },
+    {
+     "name": "Buffalo Chicken Salad (Large)",
+     "portion": "1 salad",
+     "cal": 527,
+     "nutrition": {
+      "fat": 35,
+      "saturatedFat": 9,
+      "transFat": 0,
+      "cholesterol": 57,
+      "sodium": 1602,
+      "carbs": 35,
+      "fiber": 11,
+      "sugar": 8,
+      "addedSugar": 0,
+      "protein": 28,
+      "calcium": 850,
+      "iron": 18.1,
+      "potassium": 1624,
+      "vitaminD": 0.2
+     },
+     "allergens": [
+      "milk",
+      "egg"
+     ]
+    },
+    {
+     "name": "Buffalo Chicken Salad (Small)",
+     "portion": "1 salad",
+     "cal": 493,
+     "nutrition": {
+      "fat": 35,
+      "saturatedFat": 9,
+      "transFat": 0,
+      "cholesterol": 57,
+      "sodium": 1539,
+      "carbs": 28,
+      "fiber": 8,
+      "sugar": 6,
+      "addedSugar": 0,
+      "protein": 25,
+      "calcium": 768,
+      "iron": 16.2,
+      "potassium": 1184,
+      "vitaminD": 0.2
+     },
+     "allergens": [
+      "milk",
+      "egg"
+     ]
+    },
+    {
+     "name": "Caesar Salad (Large)",
+     "portion": "1 salad",
+     "cal": 834,
+     "nutrition": {
+      "fat": 47,
+      "saturatedFat": 11,
+      "transFat": 0,
+      "cholesterol": 47,
+      "sodium": 2315,
+      "carbs": 80,
+      "fiber": 10,
+      "sugar": 7,
+      "addedSugar": 0,
+      "protein": 26,
+      "calcium": 527,
+      "iron": 8.4,
+      "potassium": 1083,
+      "vitaminD": 0.2
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten",
+      "fish",
+      "soy",
+      "egg"
+     ]
+    },
+    {
+     "name": "Caesar Salad (Small)",
+     "portion": "1 salad",
+     "cal": 800,
+     "nutrition": {
+      "fat": 46,
+      "saturatedFat": 11,
+      "transFat": 0,
+      "cholesterol": 47,
+      "sodium": 2252,
+      "carbs": 73,
+      "fiber": 8,
+      "sugar": 5,
+      "addedSugar": 0,
+      "protein": 23,
+      "calcium": 445,
+      "iron": 6.4,
+      "potassium": 643,
+      "vitaminD": 0.2
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten",
+      "fish",
+      "soy",
+      "egg"
+     ]
+    },
+    {
+     "name": "Cobb Salad (Large)",
+     "portion": "1 salad",
+     "cal": 720,
+     "nutrition": {
+      "fat": 55,
+      "saturatedFat": 13,
+      "transFat": 0,
+      "cholesterol": 223,
+      "sodium": 1532,
+      "carbs": 32,
+      "fiber": 13,
+      "sugar": 8,
+      "addedSugar": 0,
+      "protein": 30,
+      "calcium": 392,
+      "iron": 5.4,
+      "potassium": 1435,
+      "vitaminD": 1.3
+     },
+     "allergens": [
+      "egg",
+      "milk"
+     ]
+    },
+    {
+     "name": "Cobb Salad (Small)",
+     "portion": "1 salad",
+     "cal": 686,
+     "nutrition": {
+      "fat": 55,
+      "saturatedFat": 13,
+      "transFat": 0,
+      "cholesterol": 223,
+      "sodium": 1468,
+      "carbs": 25,
+      "fiber": 10,
+      "sugar": 6,
+      "addedSugar": 0,
+      "protein": 27,
+      "calcium": 310,
+      "iron": 3.4,
+      "potassium": 995,
+      "vitaminD": 1.3
+     },
+     "allergens": [
+      "egg",
+      "milk"
+     ]
+    },
+    {
+     "name": "Greek Salad (Large)",
+     "portion": "1 salad",
+     "cal": 627,
+     "nutrition": {
+      "fat": 43,
+      "saturatedFat": 9,
+      "transFat": 0,
+      "cholesterol": 25,
+      "sodium": 1139,
+      "carbs": 48,
+      "fiber": 22,
+      "sugar": 7,
+      "addedSugar": 0,
+      "protein": 21,
+      "calcium": 1331,
+      "iron": 9.5,
+      "potassium": 1834,
+      "vitaminD": 0.1
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Greek Salad (Small)",
+     "portion": "1 salad",
+     "cal": 578,
+     "nutrition": {
+      "fat": 43,
+      "saturatedFat": 9,
+      "transFat": 0,
+      "cholesterol": 25,
+      "sodium": 900,
+      "carbs": 42,
+      "fiber": 18,
+      "sugar": 6,
+      "addedSugar": 0,
+      "protein": 15,
+      "calcium": 1150,
+      "iron": 6.5,
+      "potassium": 800,
+      "vitaminD": 0.1
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Harvest Salad (Large)",
+     "portion": "1 salad",
+     "cal": 820,
+     "nutrition": {
+      "fat": 20,
+      "saturatedFat": 8,
+      "transFat": 1,
+      "cholesterol": 33,
+      "sodium": 865,
+      "carbs": 141,
+      "fiber": 27,
+      "sugar": 65,
+      "addedSugar": 39,
+      "protein": 30,
+      "calcium": 1407,
+      "iron": 9.4,
+      "potassium": 2067,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "milk"
+     ]
+    },
+    {
+     "name": "Harvest Salad (Small)",
+     "portion": "1 salad",
+     "cal": 741,
+     "nutrition": {
+      "fat": 17,
+      "saturatedFat": 7,
+      "transFat": 1,
+      "cholesterol": 33,
+      "sodium": 745,
+      "carbs": 131,
+      "fiber": 18,
+      "sugar": 62,
+      "addedSugar": 24,
+      "protein": 39,
+      "calcium": 831,
+      "iron": 5.7,
+      "potassium": 1277,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "milk"
+     ]
+    },
+    {
+     "name": "Hummus Salad (Large)",
+     "portion": "1 salad",
+     "cal": 545,
+     "nutrition": {
+      "fat": 30,
+      "saturatedFat": 8,
+      "transFat": 0,
+      "cholesterol": 13,
+      "sodium": 1047,
+      "carbs": 50,
+      "fiber": 13,
+      "sugar": 8,
+      "addedSugar": 0,
+      "protein": 27,
+      "calcium": 388,
+      "iron": 7.3,
+      "potassium": 2334,
+      "vitaminD": 0.1
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Hummus Salad (Small)",
+     "portion": "1 salad",
+     "cal": 495,
+     "nutrition": {
+      "fat": 28,
+      "saturatedFat": 8,
+      "transFat": 0,
+      "cholesterol": 13,
+      "sodium": 804,
+      "carbs": 44,
+      "fiber": 10,
+      "sugar": 7,
+      "addedSugar": 0,
+      "protein": 20,
+      "calcium": 236,
+      "iron": 4.9,
+      "potassium": 1291,
+      "vitaminD": 0.1
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten"
+     ]
+    },
+    {
+     "name": "Kale Caesar Salad (Large)",
+     "portion": "1 salad",
+     "cal": 913,
+     "nutrition": {
+      "fat": 66,
+      "saturatedFat": 16,
+      "transFat": 1,
+      "cholesterol": 50,
+      "sodium": 2086,
+      "carbs": 57,
+      "fiber": 27,
+      "sugar": 9,
+      "addedSugar": 0,
+      "protein": 37,
+      "calcium": 1706,
+      "iron": 8.9,
+      "potassium": 2071,
+      "vitaminD": 0.3
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten",
+      "fish",
+      "soy",
+      "egg"
+     ]
+    },
+    {
+     "name": "Kale Caesar Salad (Small)",
+     "portion": "1 salad",
+     "cal": 834,
+     "nutrition": {
+      "fat": 62,
+      "saturatedFat": 16,
+      "transFat": 1,
+      "cholesterol": 50,
+      "sodium": 1965,
+      "carbs": 47,
+      "fiber": 18,
+      "sugar": 7,
+      "addedSugar": 0,
+      "protein": 31,
+      "calcium": 1130,
+      "iron": 5.2,
+      "potassium": 1282,
+      "vitaminD": 0.3
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten",
+      "fish",
+      "soy",
+      "egg"
+     ]
+    },
+    {
+     "name": "Summer Corn Salad (Large)",
+     "portion": "1 salad",
+     "cal": 821,
+     "nutrition": {
+      "fat": 50,
+      "saturatedFat": 15,
+      "transFat": 1,
+      "cholesterol": 164,
+      "sodium": 1759,
+      "carbs": 39,
+      "fiber": 13,
+      "sugar": 13,
+      "addedSugar": 1,
+      "protein": 60,
+      "calcium": 682,
+      "iron": 6.4,
+      "potassium": 1897,
+      "vitaminD": 0.5
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten",
+      "egg"
+     ]
+    },
+    {
+     "name": "Summer Corn Salad (Small)",
+     "portion": "1 salad",
+     "cal": 782,
+     "nutrition": {
+      "fat": 49,
+      "saturatedFat": 15,
+      "transFat": 1,
+      "cholesterol": 164,
+      "sodium": 1740,
+      "carbs": 31,
+      "fiber": 8,
+      "sugar": 10,
+      "addedSugar": 1,
+      "protein": 57,
+      "calcium": 607,
+      "iron": 4.2,
+      "potassium": 1336,
+      "vitaminD": 0.5
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten",
+      "egg"
+     ]
+    },
+    {
+     "name": "Summer Salad (Large)",
+     "portion": "1 salad",
+     "cal": 561,
+     "nutrition": {
+      "fat": 29,
+      "saturatedFat": 6,
+      "transFat": 0,
+      "cholesterol": 16,
+      "sodium": 819,
+      "carbs": 46,
+      "fiber": 13,
+      "sugar": 17,
+      "addedSugar": 0,
+      "protein": 24,
+      "calcium": 390,
+      "iron": 6,
+      "potassium": 2728,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "milk"
+     ]
+    },
+    {
+     "name": "Summer Salad (Small)",
+     "portion": "1 salad",
+     "cal": 467,
+     "nutrition": {
+      "fat": 29,
+      "saturatedFat": 6,
+      "transFat": 0,
+      "cholesterol": 16,
+      "sodium": 565,
+      "carbs": 38,
+      "fiber": 10,
+      "sugar": 15,
+      "addedSugar": 0,
+      "protein": 18,
+      "calcium": 284,
+      "iron": 4.1,
+      "potassium": 1714,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "milk"
+     ]
+    },
+    {
+     "name": "Sunny Salad",
+     "portion": "1 salad",
+     "cal": 628,
+     "nutrition": {
+      "fat": 42,
+      "saturatedFat": 9,
+      "transFat": 0,
+      "cholesterol": 35,
+      "sodium": 1275,
+      "carbs": 51,
+      "fiber": 10,
+      "sugar": 10,
+      "addedSugar": 1,
+      "protein": 19,
+      "calcium": 343,
+      "iron": 4.9,
+      "potassium": 1668,
+      "vitaminD": 0.1
+     },
+     "allergens": [
+      "milk",
+      "wheat",
+      "gluten",
+      "egg"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Smoothies and Acai",
+   "items": [
+    {
+     "name": "Get Your Greens Smoothie",
+     "portion": "1 smoothie",
+     "cal": 253,
+     "nutrition": {
+      "fat": 2,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 43,
+      "carbs": 57,
+      "fiber": 2,
+      "sugar": 42,
+      "addedSugar": 0,
+      "protein": 4,
+      "calcium": 483,
+      "iron": 4,
+      "potassium": 955,
+      "vitaminD": 2.3
+     },
+     "allergens": []
+    },
+    {
+     "name": "Strawberry Shortcake",
+     "portion": "1 smoothie",
+     "cal": 354,
+     "nutrition": {
+      "fat": 1,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 13,
+      "carbs": 86,
+      "fiber": 2,
+      "sugar": 81,
+      "addedSugar": 70,
+      "protein": 1,
+      "calcium": 58,
+      "iron": 0.3,
+      "potassium": 186,
+      "vitaminD": 0.5
+     },
+     "allergens": [
+      "milk"
+     ]
+    },
+    {
+     "name": "Triple Berry Blast",
+     "portion": "1 smoothie",
+     "cal": 1136,
+     "nutrition": {
+      "fat": 5,
+      "saturatedFat": 1,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 333,
+      "carbs": 251,
+      "fiber": 4,
+      "sugar": 229,
+      "addedSugar": 27,
+      "protein": 220,
+      "calcium": 103,
+      "iron": 8.2,
+      "potassium": 239,
+      "vitaminD": 0
+     },
+     "allergens": []
+    }
+   ]
+  }
+ ]
+}

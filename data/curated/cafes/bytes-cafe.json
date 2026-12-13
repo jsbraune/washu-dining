@@ -1,0 +1,1050 @@
+{
+ "slug": "bytes-cafe",
+ "asOf": "2026-12-13",
+ "source": "https://images-prd.sodexomyway.net/web/en-us/media/The%20Fattened%20Caf%20Nutrition%20Information%20-%202026-2027_tcm17-94834.pdf",
+ "sourceNote": "Sodexo nutrition sheet 2026-2027. Prices not published.",
+ "sections": [
+  {
+   "name": "Beverages",
+   "items": [
+    {
+     "name": "Banana Cue Shake",
+     "portion": "20 oz",
+     "cal": 348,
+     "nutrition": {
+      "fat": 10,
+      "saturatedFat": 6,
+      "transFat": 0,
+      "cholesterol": 34,
+      "sodium": 145,
+      "carbs": 54,
+      "fiber": 2,
+      "sugar": 49,
+      "addedSugar": 11,
+      "protein": 10,
+      "calcium": 390,
+      "iron": 0.2,
+      "potassium": 486,
+      "vitaminD": 2.7
+     },
+     "allergens": [
+      "milk"
+     ]
+    },
+    {
+     "name": "Blackberry Calamansi Mint",
+     "portion": "20 oz",
+     "cal": 156,
+     "nutrition": {
+      "fat": 1,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 25,
+      "carbs": 37,
+      "fiber": 1,
+      "sugar": 36,
+      "addedSugar": 33,
+      "protein": 0,
+      "calcium": 27,
+      "iron": 0.4,
+      "potassium": 67,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Blueberry Calamansi Mint",
+     "portion": "20 oz",
+     "cal": 156,
+     "nutrition": {
+      "fat": 1,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 25,
+      "carbs": 37,
+      "fiber": 1,
+      "sugar": 36,
+      "addedSugar": 33,
+      "protein": 0,
+      "calcium": 27,
+      "iron": 0.4,
+      "potassium": 67,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Calamansi Mint",
+     "portion": "20 oz",
+     "cal": 21,
+     "nutrition": {
+      "fat": 1,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 25,
+      "carbs": 4,
+      "fiber": 1,
+      "sugar": 3,
+      "addedSugar": 0,
+      "protein": 0,
+      "calcium": 27,
+      "iron": 0.4,
+      "potassium": 67,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Chocolate Caramel Shake",
+     "portion": "20 oz",
+     "cal": 324,
+     "nutrition": {
+      "fat": 10,
+      "saturatedFat": 6,
+      "transFat": 0,
+      "cholesterol": 34,
+      "sodium": 145,
+      "carbs": 50,
+      "fiber": 0,
+      "sugar": 47,
+      "addedSugar": 6,
+      "protein": 10,
+      "calcium": 364,
+      "iron": 0.3,
+      "potassium": 457,
+      "vitaminD": 2.7
+     },
+     "allergens": [
+      "milk"
+     ]
+    },
+    {
+     "name": "Dark Chocolate Strawberry Shake",
+     "portion": "20 oz",
+     "cal": 355,
+     "nutrition": {
+      "fat": 9,
+      "saturatedFat": 5,
+      "transFat": 0,
+      "cholesterol": 34,
+      "sodium": 133,
+      "carbs": 58,
+      "fiber": 0,
+      "sugar": 57,
+      "addedSugar": 44,
+      "protein": 10,
+      "calcium": 366,
+      "iron": 0.9,
+      "potassium": 526,
+      "vitaminD": 2.7
+     },
+     "allergens": [
+      "milk"
+     ]
+    },
+    {
+     "name": "Guava Calamansi Mint",
+     "portion": "20 oz",
+     "cal": 171,
+     "nutrition": {
+      "fat": 1,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 25,
+      "carbs": 40,
+      "fiber": 1,
+      "sugar": 37,
+      "addedSugar": 35,
+      "protein": 0,
+      "calcium": 27,
+      "iron": 0.4,
+      "potassium": 67,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Lavender Mint Calamansi",
+     "portion": "20 oz",
+     "cal": 156,
+     "nutrition": {
+      "fat": 1,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 25,
+      "carbs": 37,
+      "fiber": 1,
+      "sugar": 36,
+      "addedSugar": 33,
+      "protein": 0,
+      "calcium": 27,
+      "iron": 0.4,
+      "potassium": 67,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Mango Shake",
+     "portion": "20 oz",
+     "cal": 318,
+     "nutrition": {
+      "fat": 9,
+      "saturatedFat": 5,
+      "transFat": 0,
+      "cholesterol": 34,
+      "sodium": 134,
+      "carbs": 49,
+      "fiber": 0,
+      "sugar": 47,
+      "addedSugar": 22,
+      "protein": 9,
+      "calcium": 377,
+      "iron": 0.3,
+      "potassium": 455,
+      "vitaminD": 2.7
+     },
+     "allergens": [
+      "milk"
+     ]
+    },
+    {
+     "name": "Mixed Berry Shake",
+     "portion": "20 oz",
+     "cal": 350,
+     "nutrition": {
+      "fat": 9,
+      "saturatedFat": 5,
+      "transFat": 0,
+      "cholesterol": 34,
+      "sodium": 126,
+      "carbs": 57,
+      "fiber": 0,
+      "sugar": 57,
+      "addedSugar": 44,
+      "protein": 9,
+      "calcium": 362,
+      "iron": 0,
+      "potassium": 425,
+      "vitaminD": 2.7
+     },
+     "allergens": [
+      "milk"
+     ]
+    },
+    {
+     "name": "Pineapple Calamansi Mint",
+     "portion": "20 oz",
+     "cal": 44,
+     "nutrition": {
+      "fat": 1,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 25,
+      "carbs": 10,
+      "fiber": 2,
+      "sugar": 8,
+      "addedSugar": 0,
+      "protein": 0,
+      "calcium": 32,
+      "iron": 0.5,
+      "potassium": 125,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Strawberry Banana Shake",
+     "portion": "20 oz",
+     "cal": 279,
+     "nutrition": {
+      "fat": 9,
+      "saturatedFat": 5,
+      "transFat": 0,
+      "cholesterol": 34,
+      "sodium": 126,
+      "carbs": 39,
+      "fiber": 0,
+      "sugar": 39,
+      "addedSugar": 22,
+      "protein": 9,
+      "calcium": 362,
+      "iron": 0,
+      "potassium": 425,
+      "vitaminD": 2.7
+     },
+     "allergens": [
+      "milk"
+     ]
+    },
+    {
+     "name": "Strawberry Calamansi Mint",
+     "portion": "20 oz",
+     "cal": 156,
+     "nutrition": {
+      "fat": 1,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 25,
+      "carbs": 37,
+      "fiber": 1,
+      "sugar": 36,
+      "addedSugar": 33,
+      "protein": 0,
+      "calcium": 27,
+      "iron": 0.4,
+      "potassium": 67,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Strawberry Shake",
+     "portion": "20 oz",
+     "cal": 350,
+     "nutrition": {
+      "fat": 9,
+      "saturatedFat": 5,
+      "transFat": 0,
+      "cholesterol": 34,
+      "sodium": 126,
+      "carbs": 57,
+      "fiber": 0,
+      "sugar": 57,
+      "addedSugar": 44,
+      "protein": 9,
+      "calcium": 362,
+      "iron": 0,
+      "potassium": 425,
+      "vitaminD": 2.7
+     },
+     "allergens": [
+      "milk"
+     ]
+    },
+    {
+     "name": "Ube Calamansi",
+     "portion": "20 oz",
+     "cal": 170,
+     "nutrition": {
+      "fat": 1,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 25,
+      "carbs": 40,
+      "fiber": 1,
+      "sugar": 39,
+      "addedSugar": 36,
+      "protein": 0,
+      "calcium": 26,
+      "iron": 0.4,
+      "potassium": 64,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Ube Shake",
+     "portion": "20 oz",
+     "cal": 443,
+     "nutrition": {
+      "fat": 17,
+      "saturatedFat": 10,
+      "transFat": 1,
+      "cholesterol": 63,
+      "sodium": 234,
+      "carbs": 59,
+      "fiber": 0,
+      "sugar": 59,
+      "addedSugar": 37,
+      "protein": 16,
+      "calcium": 604,
+      "iron": 0.2,
+      "potassium": 741,
+      "vitaminD": 2.8
+     },
+     "allergens": [
+      "milk"
+     ]
+    },
+    {
+     "name": "Watermelon Calamansi Mint",
+     "portion": "20 oz",
+     "cal": 171,
+     "nutrition": {
+      "fat": 1,
+      "saturatedFat": 0,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 25,
+      "carbs": 40,
+      "fiber": 1,
+      "sugar": 37,
+      "addedSugar": 35,
+      "protein": 0,
+      "calcium": 27,
+      "iron": 0.4,
+      "potassium": 67,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "White Chocolate Strawberry Shake",
+     "portion": "20 oz",
+     "cal": 355,
+     "nutrition": {
+      "fat": 9,
+      "saturatedFat": 5,
+      "transFat": 0,
+      "cholesterol": 34,
+      "sodium": 126,
+      "carbs": 58,
+      "fiber": 0,
+      "sugar": 58,
+      "addedSugar": 45,
+      "protein": 9,
+      "calcium": 362,
+      "iron": 0,
+      "potassium": 425,
+      "vitaminD": 2.7
+     },
+     "allergensUnknown": true
+    }
+   ]
+  },
+  {
+   "name": "Bowls",
+   "items": [
+    {
+     "name": "Chicken BBQ Bowl (L)",
+     "portion": "1 bowl",
+     "cal": 657,
+     "nutrition": {
+      "fat": 28,
+      "saturatedFat": 5,
+      "transFat": 0,
+      "cholesterol": 119,
+      "sodium": 4825,
+      "carbs": 71,
+      "fiber": 2,
+      "sugar": 22,
+      "addedSugar": 18,
+      "protein": 29,
+      "calcium": 68,
+      "iron": 3.8,
+      "potassium": 638,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "soy"
+     ]
+    },
+    {
+     "name": "Chicken BBQ Bowl (S)",
+     "portion": "1 bowl",
+     "cal": 334,
+     "nutrition": {
+      "fat": 10,
+      "saturatedFat": 2,
+      "transFat": 0,
+      "cholesterol": 59,
+      "sodium": 2160,
+      "carbs": 47,
+      "fiber": 3,
+      "sugar": 31,
+      "addedSugar": 25,
+      "protein": 15,
+      "calcium": 64,
+      "iron": 2,
+      "potassium": 503,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "soy"
+     ]
+    },
+    {
+     "name": "Chicken Sisig (L)",
+     "portion": "1 bowl",
+     "cal": 686,
+     "nutrition": {
+      "fat": 24,
+      "saturatedFat": 4,
+      "transFat": 0,
+      "cholesterol": 156,
+      "sodium": 2727,
+      "carbs": 66,
+      "fiber": 3,
+      "sugar": 17,
+      "addedSugar": 14,
+      "protein": 51,
+      "calcium": 69,
+      "iron": 3.2,
+      "potassium": 881,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Chicken Sisig (S)",
+     "portion": "1 bowl",
+     "cal": 388,
+     "nutrition": {
+      "fat": 13,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 104,
+      "sodium": 1499,
+      "carbs": 34,
+      "fiber": 2,
+      "sugar": 10,
+      "addedSugar": 7,
+      "protein": 34,
+      "calcium": 41,
+      "iron": 1.7,
+      "potassium": 582,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Jackfruit Adobo (L)",
+     "portion": "1 bowl",
+     "cal": 551,
+     "nutrition": {
+      "fat": 20,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 3178,
+      "carbs": 84,
+      "fiber": 3,
+      "sugar": 32,
+      "addedSugar": 13,
+      "protein": 6,
+      "calcium": 110,
+      "iron": 2.4,
+      "potassium": 281,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "soy"
+     ]
+    },
+    {
+     "name": "Jackfruit Adobo (S)",
+     "portion": "1 bowl",
+     "cal": 298,
+     "nutrition": {
+      "fat": 10,
+      "saturatedFat": 2,
+      "transFat": 0,
+      "cholesterol": 0,
+      "sodium": 1800,
+      "carbs": 47,
+      "fiber": 2,
+      "sugar": 19,
+      "addedSugar": 6,
+      "protein": 3,
+      "calcium": 68,
+      "iron": 1.2,
+      "potassium": 182,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "soy"
+     ]
+    },
+    {
+     "name": "Pork Belly Tocino (L)",
+     "portion": "1 bowl",
+     "cal": 1062,
+     "nutrition": {
+      "fat": 59,
+      "saturatedFat": 18,
+      "transFat": 1,
+      "cholesterol": 134,
+      "sodium": 3005,
+      "carbs": 92,
+      "fiber": 2,
+      "sugar": 45,
+      "addedSugar": 40,
+      "protein": 39,
+      "calcium": 102,
+      "iron": 4.5,
+      "potassium": 649,
+      "vitaminD": 2.2
+     },
+     "allergens": []
+    },
+    {
+     "name": "Pork Belly Tocino (S)",
+     "portion": "1 bowl",
+     "cal": 639,
+     "nutrition": {
+      "fat": 36,
+      "saturatedFat": 11,
+      "transFat": 0,
+      "cholesterol": 89,
+      "sodium": 1684,
+      "carbs": 52,
+      "fiber": 2,
+      "sugar": 28,
+      "addedSugar": 24,
+      "protein": 25,
+      "calcium": 63,
+      "iron": 2.6,
+      "potassium": 427,
+      "vitaminD": 1.5
+     },
+     "allergens": []
+    },
+    {
+     "name": "Spicy Pork Longganisa (L)",
+     "portion": "1 bowl",
+     "cal": 776,
+     "nutrition": {
+      "fat": 25,
+      "saturatedFat": 5,
+      "transFat": 0,
+      "cholesterol": 103,
+      "sodium": 2321,
+      "carbs": 92,
+      "fiber": 3,
+      "sugar": 43,
+      "addedSugar": 38,
+      "protein": 44,
+      "calcium": 73,
+      "iron": 3.8,
+      "potassium": 798,
+      "vitaminD": 0
+     },
+     "allergens": []
+    },
+    {
+     "name": "Spicy Pork Longganisa (S)",
+     "portion": "1 bowl",
+     "cal": 448,
+     "nutrition": {
+      "fat": 14,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 68,
+      "sodium": 1229,
+      "carbs": 52,
+      "fiber": 2,
+      "sugar": 27,
+      "addedSugar": 23,
+      "protein": 29,
+      "calcium": 43,
+      "iron": 2.2,
+      "potassium": 527,
+      "vitaminD": 0
+     },
+     "allergens": []
+    }
+   ]
+  },
+  {
+   "name": "Liz's Bakery",
+   "items": [
+    {
+     "name": "Pan De Coco",
+     "portion": "1 roll",
+     "cal": 152,
+     "nutrition": {
+      "fat": 4,
+      "saturatedFat": 2,
+      "transFat": 0,
+      "cholesterol": 10,
+      "sodium": 63,
+      "carbs": 26,
+      "fiber": 1,
+      "sugar": 11,
+      "addedSugar": 2,
+      "protein": 3,
+      "calcium": 19,
+      "iron": 1,
+      "potassium": 51,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "egg",
+      "milk"
+     ]
+    },
+    {
+     "name": "Plain Ensaymada",
+     "portion": "1 roll",
+     "cal": 161,
+     "nutrition": {
+      "fat": 7,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 4,
+      "sodium": 130,
+      "carbs": 22,
+      "fiber": 0,
+      "sugar": 18,
+      "addedSugar": 0,
+      "protein": 2,
+      "calcium": 2,
+      "iron": 0,
+      "potassium": 2,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "egg",
+      "milk"
+     ]
+    },
+    {
+     "name": "Spanish Bread",
+     "portion": "1 roll",
+     "cal": 157,
+     "nutrition": {
+      "fat": 4,
+      "saturatedFat": 1,
+      "transFat": 0,
+      "cholesterol": 8,
+      "sodium": 93,
+      "carbs": 27,
+      "fiber": 1,
+      "sugar": 11,
+      "addedSugar": 0,
+      "protein": 3,
+      "calcium": 18,
+      "iron": 1,
+      "potassium": 29,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "egg",
+      "milk"
+     ]
+    },
+    {
+     "name": "Ube Ensaymada",
+     "portion": "1 roll",
+     "cal": 163,
+     "nutrition": {
+      "fat": 7,
+      "saturatedFat": 3,
+      "transFat": 0,
+      "cholesterol": 3,
+      "sodium": 136,
+      "carbs": 23,
+      "fiber": 0,
+      "sugar": 18,
+      "addedSugar": 0,
+      "protein": 1,
+      "calcium": 2,
+      "iron": 0,
+      "potassium": 2,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "egg",
+      "milk"
+     ]
+    },
+    {
+     "name": "Ube Pandesal",
+     "portion": "1 roll",
+     "cal": 163,
+     "nutrition": {
+      "fat": 3,
+      "saturatedFat": 1,
+      "transFat": 0,
+      "cholesterol": 15,
+      "sodium": 76,
+      "carbs": 30,
+      "fiber": 1,
+      "sugar": 8,
+      "addedSugar": 0,
+      "protein": 5,
+      "calcium": 28,
+      "iron": 1,
+      "potassium": 39,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "egg",
+      "milk"
+     ]
+    },
+    {
+     "name": "Ube Spanish Bread",
+     "portion": "1 roll",
+     "cal": 162,
+     "nutrition": {
+      "fat": 3,
+      "saturatedFat": 1,
+      "transFat": 0,
+      "cholesterol": 5,
+      "sodium": 140,
+      "carbs": 32,
+      "fiber": 1,
+      "sugar": 11,
+      "addedSugar": 0,
+      "protein": 2,
+      "calcium": 12,
+      "iron": 1,
+      "potassium": 19,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "wheat",
+      "gluten",
+      "egg",
+      "milk"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ready to Go",
+   "items": [
+    {
+     "name": "Breakfast Tocino Sandwich",
+     "portion": "1 sandwich",
+     "cal": 500,
+     "nutrition": {
+      "fat": 28,
+      "saturatedFat": 11,
+      "transFat": 0,
+      "cholesterol": 245,
+      "sodium": 1166,
+      "carbs": 38,
+      "fiber": 2,
+      "sugar": 19,
+      "addedSugar": 13,
+      "protein": 25,
+      "calcium": 139,
+      "iron": 2.8,
+      "potassium": 360,
+      "vitaminD": 2.9
+     },
+     "allergens": [
+      "milk",
+      "egg"
+     ]
+    },
+    {
+     "name": "Inasal Chicken Salad",
+     "portion": "8 oz",
+     "cal": 540,
+     "nutrition": {
+      "fat": 52,
+      "saturatedFat": 7,
+      "transFat": 0,
+      "cholesterol": 172,
+      "sodium": 424,
+      "carbs": 2,
+      "fiber": 0,
+      "sugar": 1,
+      "addedSugar": 0,
+      "protein": 40,
+      "calcium": 17,
+      "iron": 1.4,
+      "potassium": 571,
+      "vitaminD": 0.1
+     },
+     "allergens": []
+    },
+    {
+     "name": "Inasal Chicken Salad Sandwich",
+     "portion": "1 sandwich",
+     "cal": 527,
+     "nutrition": {
+      "fat": 24,
+      "saturatedFat": 4,
+      "transFat": 0,
+      "cholesterol": 86,
+      "sodium": 679,
+      "carbs": 49,
+      "fiber": 3,
+      "sugar": 7,
+      "addedSugar": 4,
+      "protein": 29,
+      "calcium": 160,
+      "iron": 3.8,
+      "potassium": 476,
+      "vitaminD": 0.1
+     },
+     "allergens": [
+      "egg",
+      "soy",
+      "gluten",
+      "wheat"
+     ],
+     "mayContain": [
+      "sesame"
+     ]
+    },
+    {
+     "name": "Pork Longganisa Sandwich",
+     "portion": "1 sandwich",
+     "cal": 387,
+     "nutrition": {
+      "fat": 6,
+      "saturatedFat": 1,
+      "transFat": 0,
+      "cholesterol": 35,
+      "sodium": 645,
+      "carbs": 59,
+      "fiber": 3,
+      "sugar": 17,
+      "addedSugar": 13,
+      "protein": 22,
+      "calcium": 157,
+      "iron": 3.6,
+      "potassium": 367,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "egg",
+      "soy",
+      "gluten",
+      "wheat"
+     ],
+     "mayContain": [
+      "sesame"
+     ]
+    },
+    {
+     "name": "Ube Banana Pudding",
+     "portion": "8 oz",
+     "cal": 534,
+     "nutrition": {
+      "fat": 30,
+      "saturatedFat": 19,
+      "transFat": 1,
+      "cholesterol": 98,
+      "sodium": 544,
+      "carbs": 57,
+      "fiber": 0,
+      "sugar": 52,
+      "addedSugar": 22,
+      "protein": 8,
+      "calcium": 257,
+      "iron": 0.1,
+      "potassium": 335,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "milk"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Salamat Cookies",
+   "items": [
+    {
+     "name": "Peach-Mango Tango",
+     "portion": "1 cookie",
+     "cal": 270,
+     "nutrition": {
+      "fat": 13,
+      "saturatedFat": 8,
+      "transFat": 0,
+      "cholesterol": 45,
+      "sodium": 130,
+      "carbs": 36,
+      "fiber": 2,
+      "sugar": 19,
+      "addedSugar": 16,
+      "protein": 4,
+      "calcium": 30,
+      "iron": 1.2,
+      "potassium": 30,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "gluten",
+      "soy"
+     ]
+    },
+    {
+     "name": "Space YAM!",
+     "portion": "1 cookie",
+     "cal": 280,
+     "nutrition": {
+      "fat": 12,
+      "saturatedFat": 8,
+      "transFat": 0,
+      "cholesterol": 40,
+      "sodium": 180,
+      "carbs": 39,
+      "fiber": 1,
+      "sugar": 23,
+      "addedSugar": 23,
+      "protein": 3,
+      "calcium": 30,
+      "iron": 1.2,
+      "potassium": 10,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "gluten",
+      "soy"
+     ]
+    },
+    {
+     "name": "WHOA Phillipine Mango",
+     "portion": "1 cookie",
+     "cal": 290,
+     "nutrition": {
+      "fat": 13,
+      "saturatedFat": 9,
+      "transFat": 0,
+      "cholesterol": 45,
+      "sodium": 140,
+      "carbs": 41,
+      "fiber": 2,
+      "sugar": 24,
+      "addedSugar": 19,
+      "protein": 4,
+      "calcium": 30,
+      "iron": 1.2,
+      "potassium": 20,
+      "vitaminD": 0
+     },
+     "allergens": [
+      "milk",
+      "egg",
+      "wheat",
+      "gluten",
+      "soy"
+     ]
+    }
+   ]
+  }
+ ]
+}
