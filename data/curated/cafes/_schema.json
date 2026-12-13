@@ -1,0 +1,16 @@
+{
+ "_doc": "One file per café, named <sodexo-slug>.json, hand-curated from that café's PDF or menu board. Prices and calories are optional. 'asOf' is the date the source was checked; 'source' is the URL or 'menu board'. Everything except 'sections' is optional.",
+ "example": {
+  "slug": "corner-17-at-whispers-cafe",
+  "asOf": "2027-01-15",
+  "source": "https://washudining.sodexomyway.com/web/en-us/media/...pdf",
+  "sections": [
+   {
+    "name": "Bubble tea",
+    "items": [
+     {"name": "Brown sugar milk tea", "price": 6.25, "calories": 420, "tags": ["vegetarian"], "allergens": ["milk"]}
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "_doc": "Hand-maintained. Maps the station names used in Sodexo's daily menus (keyed hall slug -> station name) to what the app shows. Sodexo uses generic names (Sizzle, Slices, ...) that do not match the signs students see. Only add a display name once it is confirmed against the actual counter. tags propagate to every item at that station (Sodexo has no halal/kosher flag).",
+ "stations": {
+  "duc-dining": {
+   "Kalamata": {"display": "Kalamata", "tags": ["halal"]}
+  },
+  "bears-den": {},
+  "village-house-dining": {}
+ }
+}

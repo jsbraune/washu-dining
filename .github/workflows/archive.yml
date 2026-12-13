@@ -1,0 +1,65 @@
+name: archive
+
+# Sodexo publishes about two weeks ahead and keeps no history we can rely on,
+# so a missed run can mean a lost day. Three runs a day give margin: each run
+# re-checks the past 2 days and refetches the whole forward window.
+#
+# Times are UTC: ~5:30 AM, 10:30 AM, 3:30 PM Central during CST (an hour later
+# in CDT). Harmless either way, since every run refetches the full window.
+on:
+  schedule:
+    - cron: "30 11 * * *"
+    - cron: "30 16 * * *"
+    - cron: "30 21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archive
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run archiver
+        run: python3 archiver/archive.py
+
+      # Normalized output is regenerable from data/raw; the raw snapshot is
+      # not. A normalizer crash must never cost us the commit below.
+      - name: Normalize
+        continue-on-error: true
+        run: python3 archiver/normalize.py
+
+      - name: Commit any new or changed data
+        run: |
+          git config user.name  "washu-dining archiver"
+          git config user.email "actions@github.com"
+          git add -A data/
+          if git diff --staged --quiet; then
+            echo "no changes"
+            exit 0
+          fi
+          # runs.jsonl appends every run. Separate real menu/hours edits from
+          # heartbeats so `git log --oneline` stays readable. Heartbeat commits
+          # also keep the repo "active" so GitHub doesn't disable the schedule.
+          if git diff --staged --name-only | grep -qv '^data/meta/\|^data/normalized/index.json'; then
+            MSG="archive: data changed $(date -u +%Y-%m-%dT%H:%MZ)"
+          else
+            MSG="heartbeat: no change $(date -u +%Y-%m-%dT%H:%MZ)"
+          fi
+          git commit -m "$MSG"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main && git push origin main && exit 0
+            echo "push attempt $i failed, retrying"
+            sleep 5
+          done
+          exit 1

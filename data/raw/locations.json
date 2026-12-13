@@ -1,0 +1,7709 @@
+{
+ "fetchedAt": "2026-12-13T16:24:54+00:00",
+ "locations": [
+  {
+   "building": "Village House",
+   "description": "The Village Coffee Connection serves coffee, tea, pastries, and bakery treats out of the Coffee Connection. Proudly serving Kaldi’s Coffee and Firepot Tea.",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-23T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-24T23:59:00Z"
+     },
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-25T23:59:00Z"
+     },
+     {
+      "from": "2026-11-26T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-26T23:59:00Z"
+     },
+     {
+      "from": "2026-11-27T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "02",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-27T23:59:00Z"
+     },
+     {
+      "from": "2026-11-28T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-28T23:59:00Z"
+     },
+     {
+      "from": "2026-12-16T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-16T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-17T23:59:00Z"
+     },
+     {
+      "from": "2026-12-18T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-14T23:59:00Z"
+     },
+     {
+      "from": "2027-01-15T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-15T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person and Grubhub orders",
+        "startTime": {
+         "hour": "08",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.65076821,
+   "lng": -90.31413834,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Coffee Connection",
+   "slug": "Coffee-Connection"
+  },
+  {
+   "building": "Village House",
+   "description": "The Bistro Grille station at the Village offers grilled favorites including burgers, grilled sandwiches, sides, and a beloved menu item – the Half & Half!\r\n\r\n \r\n\r\n[Today's menu with allergens and nutritional information - listed as Sizzle.](https://washudining.sodexomyway.com/en-us/locations/village-house-dining)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-23T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          },
+          "label": "Grubhub Orders",
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         },
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Orders",
+          "startTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "AM"
+          }
+         },
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Orders only",
+          "startTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-24T23:59:00Z"
+     },
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          },
+          "label": "Grubhub Orders",
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         },
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Orders",
+          "startTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-25T23:59:00Z"
+     },
+     {
+      "from": "2026-11-26T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday",
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-27T23:59:00Z"
+     },
+     {
+      "from": "2026-11-28T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "In Person Orders",
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         },
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Orders",
+          "startTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-28T23:59:00Z"
+     },
+     {
+      "from": "2026-12-16T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          },
+          "label": "In-Person Ordering",
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         },
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Ordering",
+          "startTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "AM"
+          }
+         },
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Ordering",
+          "startTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-16T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          },
+          "label": "In-Person Ordering",
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         },
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Ordering",
+          "startTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-17T23:59:00Z"
+     },
+     {
+      "from": "2026-12-18T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-14T23:59:00Z"
+     },
+     {
+      "from": "2027-01-15T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          },
+          "label": "In-Person Ordering",
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         },
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Ordering",
+          "startTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "AM"
+          }
+         },
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Ordering",
+          "startTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-15T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "10",
+         "minute": "00",
+         "period": "AM"
+        },
+        "label": "In-Person & Grubhub Orders",
+        "startTime": {
+         "hour": "08",
+         "minute": "00",
+         "period": "AM"
+        }
+       },
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "03",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "Grubhub Orders only",
+        "startTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "AM"
+        }
+       },
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "Grubhub Orders only",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "03",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person & Grubhub Orders ",
+        "startTime": {
+         "hour": "10",
+         "minute": "00",
+         "period": "AM"
+        }
+       },
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "Grubhub Orders only",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.65076821,
+   "lng": -90.31413834,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Bistro Grille",
+   "slug": "Village-house-bistro-grill"
+  },
+  {
+   "building": "Bauer Hall (Olin School of Business)",
+   "description": "Kaldi's Coffee is a St. Louis-based specialty coffee company known for hand-roasting fresh, balanced coffee beans and offering a variety of blends and single origins. Kaldi’s at Bauer Brew accepts meal points, credit, debit, and bear bucks.",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-18T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "02",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "08",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false"
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64962782671202,
+   "lng": -90.31082774813318,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Kaldi’s at Bauer Brew",
+   "slug": "bauer-hall"
+  },
+  {
+   "building": "Ursa's Fireside",
+   "description": "Bear Bodega is a 24/7 convenience store on the South 40 campus in Ursa's Fireside. The store is stocked with everything from grab-and-go options and fresh snacks to everyday grocery staples. No checkout lines, no waiting. Amazon's Just Walk Out technology means you walk in, scan the Grubhub app, grab what you need, and you're on your way. All day. Every day.\r\n\r\nBear Bodega accepts Meal Points, Bear Bucks, and credit and debit cards.",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-08-03T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "12",
+           "minute": "00",
+           "period": "AM"
+          },
+          "startTime": {
+           "hour": "12",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-08-03T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "11",
+         "minute": "59",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "12",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64505726,
+   "lng": -90.31309382,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Bear Bodega",
+   "slug": "bear-bodega"
+  },
+  {
+   "building": "Zetcher House",
+   "description": "Located in the heart of the South 40 within **ZETCHER HOUSE**, The Bear’s Den offers a diverse dining experience with something for everyone. Featuring a grill station, pasta station, salad bar, and Allergy Friendly (Simple Servings) options, it also hosts dedicated Kosher and Halal stations to meet students’ dietary preferences.\r\n\r\nThe Bear’s Den is home to WashU’s Bear Plate dinner program, Monday through Friday from 5pm to 9pm, inviting students to enjoy a wide variety of fresh and healthy options - all on one plate.\r\n\r\n\r\n\r\n[Bears Den Dining Menu](https://washudining.sodexomyway.com/en-us/locations/bears-den)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-23T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "07",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-24T23:59:00Z"
+     },
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "07",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-25T23:59:00Z"
+     },
+     {
+      "from": "2026-11-26T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday",
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-27T23:59:00Z"
+     },
+     {
+      "from": "2026-11-28T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-28T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday",
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-18T23:59:00Z"
+     },
+     {
+      "from": "2026-12-19T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-20T23:59:00Z"
+     },
+     {
+      "from": "2026-12-21T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-23T23:59:00Z"
+     },
+     {
+      "from": "2026-12-24T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-27T23:59:00Z"
+     },
+     {
+      "from": "2026-12-28T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-30T23:59:00Z"
+     },
+     {
+      "from": "2026-12-31T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-03T23:59:00Z"
+     },
+     {
+      "from": "2027-01-04T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-08T23:59:00Z"
+     },
+     {
+      "from": "2027-01-09T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-10T23:59:00Z"
+     },
+     {
+      "from": "2027-01-11T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-15T23:59:00Z"
+     },
+     {
+      "from": "2027-01-16T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-16T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "12",
+         "minute": "00",
+         "period": "AM"
+        },
+        "startTime": {
+         "hour": "07",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64505726,
+   "lng": -90.31309382,
+   "menuIds": [
+    [
+     "56412001",
+     "1410903"
+    ]
+   ],
+   "menuLinks": [],
+   "name": "Bears Den",
+   "slug": "bears-den"
+  },
+  {
+   "building": "Parkside Cafe",
+   "description": "David and Meggan Sandusky started Beast BBQ to honor St. Louis style barbecue in the winter of 2014 and received city-wide recognition in the Riverfront Times by the summer of 2015. David uses his background in fine dining and his passion to utilize ethically sourced meats in his barbecue. With appearances on the Food Network, Beast BBQ has continued to grow their craft and expand their reach. They are excited to share their style with the WashU community! Beast Craft BBQ at Parkside Café is located in Schnuck Pavilion and serves St. Louis style barbecue, sides, burgers, salads, and wings.",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-24T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Tuesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-24T23:59:00Z"
+     },
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-29T23:59:00Z"
+     },
+     {
+      "from": "2026-12-16T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-18T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "08",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "06",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false"
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64843065560454,
+   "lng": -90.30380480489637,
+   "menuIds": [],
+   "menuLinks": [
+    "https://washudining.sodexomyway.com/web/en-us/media/Beast%20Craft%20BBQ%20Nutrition%20Information%20-%202026-2027_tcm17-94829.pdf"
+   ],
+   "name": "Beast Craft BBQ",
+   "slug": "beast-craft-BBQ"
+  },
+  {
+   "building": "Danforth University Center",
+   "description": "The Bistro Grille station at the DUC offers grilled favorites including burgers, grilled sandwiches, sides, and a beloved menu item – the Half & Half!\r\n\r\n \r\n\r\n[Today's menu with allergen & nutritional information - listed under Sizzle.](https://washudining.sodexomyway.com/en-us/locations/duc-dining)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-29T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Beak"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-17T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "03",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person and Grubhub orders",
+        "startTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false"
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64803253,
+   "lng": -90.31026894,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Bistro Grille",
+   "slug": "bistro-grille-DUCdining"
+  },
+  {
+   "building": "Bear's Den",
+   "description": "The Bistro Grille station at The Bear's Den offers grilled favorites including burgers, grilled sandwiches, sides, and a beloved menu item – the Half & Half!\r\n\r\n \r\n\r\nDuring the Bear Plate program, Monday through Friday from 5 pm to 9 pm, Bistro Grille is available for a la carte ordering through Grubhub, including premium protein options.\r\n\r\n \r\n\r\n[Today's menu with allergens and nutritional information - listed as Sizzle.](https://washudining.sodexomyway.com/en-us/locations/bears-den)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-23T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          },
+          "label": "In-person Ordering",
+          "startTime": {
+           "hour": "07",
+           "minute": "00",
+           "period": "AM"
+          }
+         },
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Ordering",
+          "startTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "AM"
+          }
+         },
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub ordering",
+          "startTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-24T23:59:00Z"
+     },
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          },
+          "label": "In Person Ordering",
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         },
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Ordering",
+          "startTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-25T23:59:00Z"
+     },
+     {
+      "from": "2026-11-26T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          },
+          "label": "In Person Ordering",
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         },
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Ordering",
+          "startTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-26T23:59:00Z"
+     },
+     {
+      "from": "2026-11-27T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          },
+          "label": "In Person Ordering",
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         },
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Ordering",
+          "startTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-27T23:59:00Z"
+     },
+     {
+      "from": "2026-11-28T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "In Person Ordering",
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         },
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Ordering",
+          "startTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-28T23:59:00Z"
+     },
+     {
+      "from": "2026-12-16T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          },
+          "label": "In-Person Ordering",
+          "startTime": {
+           "hour": "07",
+           "minute": "00",
+           "period": "AM"
+          }
+         },
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Ordering",
+          "startTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "AM"
+          }
+         },
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Ordering",
+          "startTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-16T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-14T23:59:00Z"
+     },
+     {
+      "from": "2027-01-15T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          },
+          "label": "In-Person Ordering",
+          "startTime": {
+           "hour": "07",
+           "minute": "00",
+           "period": "AM"
+          }
+         },
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Ordering",
+          "startTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "AM"
+          }
+         },
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Ordering",
+          "startTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-15T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "10",
+         "minute": "00",
+         "period": "AM"
+        },
+        "label": "Grubhub & In-Person Orders",
+        "startTime": {
+         "hour": "07",
+         "minute": "00",
+         "period": "AM"
+        }
+       },
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "03",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "Grubhub Orders Only",
+        "startTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "AM"
+        }
+       },
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "12",
+         "minute": "00",
+         "period": "AM"
+        },
+        "label": "Grubhub Orders only",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "03",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person and Grubhub Orders",
+        "startTime": {
+         "hour": "10",
+         "minute": "00",
+         "period": "AM"
+        }
+       },
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "12",
+         "minute": "00",
+         "period": "AM"
+        },
+        "label": "Grubhub Orders only",
+        "startTime": {
+         "hour": "03",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64505726,
+   "lng": -90.31309382,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Bistro Grille",
+   "slug": "bistro-grille-bears-den"
+  },
+  {
+   "building": "McKelvey Hall",
+   "description": "The Fattened Caf. started with catering their friend’s game nights and sharing their Filipino heritage with their community. Owners Charlene Lopez Young and Darren Young officially established themselves in 2017, becoming a symbol of Filipino cuisine in St. Louis. In 2020, the Fattened Caf. partnered with Earthbound Beer on Cherokee Street, adapting with pre-ordered meals and to-go service and expanding their partnership with local grocers to sell their Filipino smoked sausage. Their menu features cherished family recipes, including smoked meats, rice bowls, bakery items, and a unique coffee and beverage menu. The Fattened Caf. at Bytes Cafe aims to create a culturally enriching community, inviting all to experience the heartwarming essence of Filipino cuisine.",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-24T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Tuesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "04",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-24T23:59:00Z"
+     },
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-29T23:59:00Z"
+     },
+     {
+      "from": "2026-12-14T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-15T23:59:00Z"
+     },
+     {
+      "from": "2026-12-16T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-18T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "08",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "10",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "06",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "10",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false"
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64845637,
+   "lng": -90.30142483,
+   "menuIds": [],
+   "menuLinks": [
+    "https://washudining.sodexomyway.com/web/en-us/media/The%20Fattened%20Caf%20Nutrition%20Information%20-%202026-2027_tcm17-94834.pdf"
+   ],
+   "name": "The Fattened Caf. at Bytes Café",
+   "slug": "bytes-cafe"
+  },
+  {
+   "building": "Danforth University Center",
+   "description": "Dining Services has revitalized Café Bergson to align with contemporary needs and culinary trends. Positioned conveniently in the southwest corner of the Danforth University Center, it’s your ideal stop for a swift meal or snack while you’re on campus plus offers both Grubhub and walk up ordering. The updated design prioritizes streamlined ordering paths, enhanced technological features for seamless menu board viewing, and a narrative that unveils the café’s namesake, Henri Bergson. This luminary figure influenced significant minds such as Jean-Paul Sartre, Carl Jung, T.S. Eliot, Willa Cather, and the Cubist painters, among others. Cafe Bergson proudly serves Kaldi’s Coffee, Freshen’s Smoothies, and Grab & Go Items.\r\n\r\n[Click for Freshen's Nutrition Information.](https://freshens.com/nutrition/)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-10-03T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Fall Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-10-04T23:59:00Z"
+     },
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-29T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday",
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-18T23:59:00Z"
+     },
+     {
+      "from": "2026-12-19T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-20T23:59:00Z"
+     },
+     {
+      "from": "2026-12-21T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-23T23:59:00Z"
+     },
+     {
+      "from": "2026-12-24T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday",
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-25T23:59:00Z"
+     },
+     {
+      "from": "2026-12-26T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-26T23:59:00Z"
+     },
+     {
+      "from": "2026-12-27T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-28T23:59:00Z"
+     },
+     {
+      "from": "2026-12-29T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Tuesday",
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-30T23:59:00Z"
+     },
+     {
+      "from": "2026-12-31T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-03T23:59:00Z"
+     },
+     {
+      "from": "2027-01-04T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-08T23:59:00Z"
+     },
+     {
+      "from": "2027-01-09T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-10T23:59:00Z"
+     },
+     {
+      "from": "2027-01-11T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-15T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "05",
+         "minute": "30",
+         "period": "PM"
+        },
+        "label": "In-Person and Grubhub orders",
+        "startTime": {
+         "hour": "07",
+         "minute": "30",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "03",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person and Grubhub orders",
+        "startTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64803253,
+   "lng": -90.31026894,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Cafe Bergson",
+   "slug": "cafe-bergson"
+  },
+  {
+   "building": "Bear's Den",
+   "description": "Cherry Tree is a great stop for a coffee, pastries, omelets, sandwiches, soups and more, located right in the heart of the South 40 in Zetcher House. Serving up Kaldi’s Coffee, a local favorite, late into the night for those last-minute study sessions. Sharing a space with the campus bakery, you won’t be able to turn away all of the delicious house-made pastries right at your fingertips! Cherry Tree accepts [coffee club membership](https://washudining.sodexomyway.com/en-us/navigate-dining/meal-plans) all year long!\r\n\r\n[Today's menu with allergens and nutritional information - soups listed as Spoonful.](https://washudining.sodexomyway.com/en-us/locations/bears-den)\r\n\r\nFood Stations - Handcrafted (Monday-Friday)\r\n\r\nOmelet Bar: 7 am to 10 am\r\n\r\nPick Two: 3 pm to 9 pm",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "PM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-25T23:59:00Z"
+     },
+     {
+      "from": "2026-11-26T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-26T23:59:00Z"
+     },
+     {
+      "from": "2026-11-27T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-27T23:59:00Z"
+     },
+     {
+      "from": "2026-11-28T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-28T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "07",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "07",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-17T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-14T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person and Grubhub orders",
+        "startTime": {
+         "hour": "07",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64505726,
+   "lng": -90.31309382,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Cherry Tree Cafe",
+   "slug": "cherry-tree"
+  },
+  {
+   "building": "Hillman Hall",
+   "description": "Coffeestamp, founded in 2018 by brothers Patrick and Spencer Clapp, began as a micro-roastery and has evolved into a full-service coffee bar located in Saint Louis’ Fox Park neighborhood. Their caffeine journey began during their teenage years, enjoying hand-picked, craft roasted coffee from neighbors’ farms in Marcala, near “La Tigra” National Park in Honduras. Coffeestamp aims to craft exceptional and ethically sourced coffee. Their mission is simple: to deliver the most delicious coffee possible. Coffeestamp meticulously sources the finest coffee beans from around the world, believing that the quality of the bean is the foundation of great coffee. Coffestamp offers empanadas, hot sandwiches, burritos, quesadillas, Honduran coffee, horchata, tea, and pastries.",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-29T23:59:00Z"
+     },
+     {
+      "from": "2026-12-15T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-18T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "02",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "08",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false"
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64870969,
+   "lng": -90.30765993,
+   "menuIds": [],
+   "menuLinks": [
+    "https://washudining.sodexomyway.com/web/en-us/media/Coffeestatmp%20Nutrition%20Information%20-%202026-2027_tcm17-94830.pdf"
+   ],
+   "name": "Coffeestamp at Grounds for Change",
+   "slug": "coffeestamp"
+  },
+  {
+   "building": "Parkside Cafe",
+   "description": "Collins Farms is an ode to the owner Sophie Gianaris’s grandparent’s farm that has been in their family for decades. The farm, which grows corn and soybeans and is home to cows and horses, is where her mother grew up and where she learned an appreciation for a healthy diet. Collins Farms was founded in the Summer of 2021 in Edwardsville, IL. Now here at Parkside Café, Collins Farms brings a gourmet experience that feels familiar. Using her grandfather’s saying, “Get your Greens!” Collins Farms is ready to share a little bit of home with our community, especially through their salads and baked goods. Collins Farms at Parkside Café is located at Schnuck Pavilion serving salads, paninis, coffee, smoothies, and desserts! Collins Farms at Parkside Cafe proudly serves Park Avenue Coffee.",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-24T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Tuesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "07",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-24T23:59:00Z"
+     },
+     {
+      "from": "2026-11-24T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-29T23:59:00Z"
+     },
+     {
+      "from": "2026-12-16T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-18T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "07",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false"
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64843065560454,
+   "lng": -90.30380480489637,
+   "menuIds": [],
+   "menuLinks": [
+    "https://washudining.sodexomyway.com/web/en-us/media/Collins%20Farms%20Nutrition%20Information%202026-2027_tcm17-94831.pdf"
+   ],
+   "name": "Collins Farms at Parkside Café",
+   "slug": "collins-farms-at-parkside-cafe"
+  },
+  {
+   "building": "Olin Library",
+   "description": "Corner 17 represents a family’s comeback story. After facing setbacks with a previous restaurant, the family embraced the American dream, working hard to build a better future. Growing up in poverty in rural China, the Corner 17 siblings learned the value of perseverance and sacrifice. The name “Corner 17” is symbolic, representing the age owner Xin Wei arrived in America. Corner 17, more than just a restaurant, is a platform for the family to share their most cherished family recipes and cultural heritage with the people of St. Louis. Located in Olin Library, Corner 17 at Whispers serves a full coffee menu from Clipper’s Coffee, a variety of Boba Tea, pastries, desserts, breakfast items, and grab & go meals. Corner 17 at Whispers Café may stop accepting Boba Tea orders on Grubhub 30 minutes before closing time to facilitate the shutdown of operations.",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-24T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Tuesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "04",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-24T23:59:00Z"
+     },
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-29T23:59:00Z"
+     },
+     {
+      "from": "2026-12-16T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-18T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "08",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "08",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "03",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "10",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64870969,
+   "lng": -90.30765993,
+   "menuIds": [],
+   "menuLinks": [
+    "https://washudining.sodexomyway.com/web/en-us/media/Corner%2017%20Nutrition%20Information%20-%202026-2027_tcm17-94832.pdf"
+   ],
+   "name": "Corner 17 at Whispers Cafe",
+   "slug": "corner-17-at-whispers-cafe"
+  },
+  {
+   "building": "Bear Bodega, DUC, Steinberg Hall / Open Subject To Building Hours",
+   "description": "Costa Coffee Machine located in Bear Bodega, DUC and Steinberg Hall. Open subject to individual building hours.",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "true",
+          "finishTime": {
+           "hour": "12",
+           "minute": "00",
+           "period": "AM"
+          },
+          "label": "Only DUC Location Open",
+          "startTime": {
+           "hour": "12",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-14T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "true",
+        "finishTime": {
+         "hour": "12",
+         "minute": "00",
+         "period": "AM"
+        },
+        "label": "Open 24/7",
+        "startTime": {
+         "hour": "12",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64505726,
+   "lng": -90.31309382,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Costa Coffee",
+   "slug": "costa-coffee"
+  },
+  {
+   "building": "Danforth University Center",
+   "description": "Crushed Red is proud to bring their fresh, handcrafted food to the WashU community. They serve made-from-scratch chopped salads, artisan pizzas (made with their house-made dough), and shareables prepared with premium ingredients and bold flavors. Whether you're grabbing a quick lunch between classes, meeting friends, or fueling a busy day, they're committed to delivering fresh, delicious meals with the speed and convenience your schedule demands. Crushed Red looks forward to becoming your destination for healthy, satisfying food on campus.\r\n\r\n \r\n\r\n[Click for Crushed Red Allergen and Nutrition Portal.](https://crushed-red.com/nutrition-portal/)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-29T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-17T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "03",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person Ordering only",
+        "startTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false"
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64803253,
+   "lng": -90.31026894,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Crushed Red",
+   "slug": "crushedred-DUCdining"
+  },
+  {
+   "building": "",
+   "description": "Located in the bustling Danforth University Center, DUC Dining offers a vibrant array of options to suit every palate. Popular stations include Qdoba, Crushed Red, Halal Mediterranean at Kalamata, and the classic favorite Bistro Grille, plus Ibby's Bistro. With a commitment to fresh, healthy options, DUC Dining also features Allergy Friendly (Simple Servings) meals for all students to enjoy.\r\n\r\n[DUC Dining Menu](https://washudining.sodexomyway.com/en-us/locations/duc-dining)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-29T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday",
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-18T23:59:00Z"
+     },
+     {
+      "from": "2026-12-19T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-20T23:59:00Z"
+     },
+     {
+      "from": "2026-12-21T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-23T23:59:00Z"
+     },
+     {
+      "from": "2026-12-24T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday",
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-25T23:59:00Z"
+     },
+     {
+      "from": "2026-12-26T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-26T23:59:00Z"
+     },
+     {
+      "from": "2026-12-27T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-28T23:59:00Z"
+     },
+     {
+      "from": "2026-12-29T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Tuesday",
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-30T23:59:00Z"
+     },
+     {
+      "from": "2026-12-31T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-03T23:59:00Z"
+     },
+     {
+      "from": "2027-01-04T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-08T23:59:00Z"
+     },
+     {
+      "from": "2027-01-09T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-10T23:59:00Z"
+     },
+     {
+      "from": "2027-01-11T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-15T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "07",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "03",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "Cafe Bergson only",
+        "startTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64803253,
+   "lng": -90.31026894,
+   "menuIds": [
+    [
+     "56412002",
+     "1410814"
+    ]
+   ],
+   "menuLinks": [],
+   "name": "DUC Dining",
+   "slug": "duc-dining"
+  },
+  {
+   "building": "Steinberg Hall",
+   "description": "Etta’s is a self-service micro-mart in Steinberg Hall featuring a Costa Coffee machine, Farmer’s Fridge machine, and Food Spot refrigerator stocked with grab & go items. All machines are available 24/7.",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2025-05-20T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": false,
+          "label": "Summer Hours - "
+         }
+        ]
+       }
+      ],
+      "to": "2025-08-14T23:59:59Z"
+     },
+     {
+      "from": "2025-08-15T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": false,
+          "label": "Open 24/7"
+         }
+        ]
+       }
+      ],
+      "to": "2025-08-24T23:59:59Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": true,
+        "label": "Open 24/7"
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64691915,
+   "lng": -90.30289568,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Etta's Micro-Mart in Steinberg Hall",
+   "slug": "ettas-micro-mart"
+  },
+  {
+   "building": "Bear Bodega, DUC and Steinberg Hall / Open Subject To Building Hours",
+   "description": "Farmers Fridge located at Bear Bodega, DUC and Steinberg Hall. Open subject to individual building hours.\r\n\r\n- Serve fresh, healthy salads, pasta, snacks, and more!",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "12",
+           "minute": "00",
+           "period": "AM"
+          },
+          "label": "Only DUC Location Open",
+          "startTime": {
+           "hour": "12",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-14T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "12",
+         "minute": "00",
+         "period": "AM"
+        },
+        "label": "Open 24/7",
+        "startTime": {
+         "hour": "12",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64505726,
+   "lng": -90.31309382,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Farmers Fridge",
+   "slug": "farmers-fridge"
+  },
+  {
+   "building": "Danforth University Center",
+   "description": "Nestled at the heart of Washington University in St. Louis campus, Ibby’s Bistro in the Danforth University Center is a culinary gem. This campus bistro serves fresh, creative cuisine inspired by local ingredients and the changing seasons. Behind the scenes, Ibby’s chefs use classical techniques to create eye-catching, palate-pleasing dishes. With a focus on sustainability and local sourcing, Ibby’s offers a delightful daily-changing à la carte menu. Named in honor of Elizabeth “Ibby” Danforth, who made a profound impact during her time as the university’s first lady, Ibby’s is a tribute to her legacy. Ibby’s embodies culinary excellence, sustainability, and a dedication to nurturing students, inspired by the woman who continues to influence Washington University’s community and values.\r\n\r\n[Make A Reservation On Open Table.](https://www.opentable.com/r/ibbys-st-louis \"Make A Reservation On Open Table.\")",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-21T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-30T23:59:00Z"
+     },
+     {
+      "from": "2026-11-20T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-20T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-18T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "03",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "Dine In and Grubhub orders",
+        "startTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "AM"
+        }
+       },
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "Dine In",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "02",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "Dine In",
+        "startTime": {
+         "hour": "10",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Monday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false"
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64803253,
+   "lng": -90.31026894,
+   "menuIds": [],
+   "menuLinks": [
+    "https://washudining.sodexomyway.com/web/en-us/media/IDinnerMenu_tcm17-94735.pdf",
+    "https://washudining.sodexomyway.com/web/en-us/media/ILunchMenu_tcm17-94736.pdf"
+   ],
+   "name": "Ibby's Bistro",
+   "slug": "ibbys-bistro"
+  },
+  {
+   "building": "Bear Bodega, DUC and Steinberg Hall / Open Subject To Building Hours",
+   "description": "Just Baked Machine located at Bear Bodega, DUC and Steinberg Hall. Open subject to individual building hours.\r\n\r\n- Offers both hot and cold menu items.",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "12",
+           "minute": "00",
+           "period": "AM"
+          },
+          "label": "Only DUC Location Open",
+          "startTime": {
+           "hour": "12",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-14T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "12",
+         "minute": "00",
+         "period": "AM"
+        },
+        "startTime": {
+         "hour": "12",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64505726,
+   "lng": -90.31309382,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Just Baked",
+   "slug": "just-baked"
+  },
+  {
+   "building": "Danforth University Center",
+   "description": "The Kalamata station at the DUC serves menu items inspired by Eastern Mediterranean cuisine, and is all Halal. This station features falafel, gyros, rice bowls, souvlaki, sides, and dips.\r\n\r\n \r\n\r\n[Today's menu with allergen & nutritional information - listed under Showcase.](https://washudining.sodexomyway.com/en-us/locations/duc-dining)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-29T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-17T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "03",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person Orders only",
+        "startTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false"
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64803253,
+   "lng": -90.31026894,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Kalamata",
+   "slug": "kalamata-DUCdining"
+  },
+  {
+   "building": "Law Cafe",
+   "description": "With a passion for making people happy and her appreciation of hard-working Americans, LaJoy Dabney opened her first coffee shop in St. Louis, Missouri in May 2021. Since then, the demand for convenient, quality coffee has grown. From their friendly and experienced baristas to their high-quality menu items, we believe LaJoy’s at Law Cafe will become your favorite local shop.\r\n\r\nLaJoy’s at Law Cafe is committed to serving their community and always strives to create a cultured community that is warm, welcoming, diverse and full of joy! LaJoy’s Coffee at Law Cafe is located in Anheuser Busch Hall and serves coffee, smoothies, pastries, bagels, donuts, salads, and sandwiches.",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-12-14T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-18T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "03",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "07",
+         "minute": "30",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false"
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64987475,
+   "lng": -90.31212072,
+   "menuIds": [],
+   "menuLinks": [
+    "https://washudining.sodexomyway.com/web/en-us/media/LaJoy%27s%20Nutrition%20Information%20-%202026-2027_tcm17-94833.pdf"
+   ],
+   "name": "LaJoy's at Law Cafe",
+   "slug": "laJoys-coffee-cafe"
+  },
+  {
+   "building": "Bear's Den",
+   "description": "The L'Chaim station at The Bear's Den is WashU's Kosher kitchen, prepared under the Rabbinic supervision of the Vaad Hoeir of St. Louis. Hot kosher lunches available at the DUC Monday-Friday 11 am to 3 pm, and hot kosher lunches and dinners are available Monday-Thursday at the Village.\r\n\r\n[Click to learn more about Kosher Dining at WashU, including where to find Kosher on campus.](https://washudining.sodexomyway.com/en-us/navigate-dining/religious-dietary-options)\r\n\r\n[Today's menu with allergens and nutritional information - listed as UCook.](http://https://washudining.sodexomyway.com/en-us/locations/bears-den)\r\n\r\n[Click for Kosher Catering Order Guidelines:](internalLink:/web/en-us/media/Kosher%20Guidelines_tcm17-83580.pdf \"Kosher Catering Guidelines\")\r\n\r\n- To ensure the best experience, catering requests should be submitted at least one month in advance.\r\n- Menus should be finalized three weeks prior to the event to allow for proper planning and sourcing.\r\n- Kosher catering is available for lunch and dinner service Sunday through Friday.\r\n- Meat selections and dairy meal offerings will align with the L'Chaim's weekly menu rotation.\r\n- Custom menu requests requiring special ordering/sourcing are available for an additional flat fee of $275.\r\n- For additional information or to place a catering order, please contact Sodexo Catering Director Meredith Beck at 618.520.8823 or meredith.beck@sodexo.com",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "02",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-25T23:59:00Z"
+     },
+     {
+      "from": "2026-11-26T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday",
+         "Friday",
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-28T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-14T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "02",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person Orders only",
+        "startTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "AM"
+        }
+       },
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "Bear Plate",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "02",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person Orders only",
+        "startTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday"
+      ],
+      "hours": [
+       {
+        "allDay": "false"
+       }
+      ]
+     },
+     {
+      "days": [
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "02",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person Orders only",
+        "startTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "AM"
+        }
+       },
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person Orders",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64505726,
+   "lng": -90.31309382,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "L'Chaim",
+   "slug": "lchaim"
+  },
+  {
+   "building": "Village House",
+   "description": "Millbrook Market is another one of our two campus convenience stores that features grocery items, grab & go products, snacks, fresh fruit and vegetables, and a wide variety of local products. Millbrook Market also offers a wide variety of allergen-friendly, Kosher, International, and vegan food items.\r\n\r\n \r\n\r\nLearn more about the local vendors featured in the store:\r\n\r\n- [Chef Mel](internalLink:/web/en-us/media/Chef%20Mel_tcm17-92991.jpg \"Chef Mel\")\r\n- [Chocolate Chocolate Chocolate](internalLink:/web/en-us/media/Chocolate%20Chocolate%20Chocolate_tcm17-92992.jpg \"Chocolate Chocolate Chocolate\")\r\n- [Farmstead Foods](internalLink:/web/en-us/media/Farmstead%20Foods_tcm17-92994.jpg \"Farmstead Foods\")\r\n- [Hacienda](internalLink:/web/en-us/media/Hacienda_tcm17-92997.jpg \"Hacidenda\")\r\n- [Papa Bear Popcorn](internalLink:/web/en-us/media/Papa%20Bear%20Popcorn_tcm17-93003.jpg \"Papa Bear Popcorn\")\r\n- [Reinneck Ranch](internalLink:/web/en-us/media/Reinneck%20Ranch%20Final_tcm17-93049.jpg \"Reinneck Ranch Final\")",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-23T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-24T23:59:00Z"
+     },
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-25T23:59:00Z"
+     },
+     {
+      "from": "2026-11-26T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-26T23:59:00Z"
+     },
+     {
+      "from": "2026-11-27T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "02",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-27T23:59:00Z"
+     },
+     {
+      "from": "2026-11-28T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-28T23:59:00Z"
+     },
+     {
+      "from": "2026-12-16T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-16T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-17T23:59:00Z"
+     },
+     {
+      "from": "2026-12-18T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-14T23:59:00Z"
+     },
+     {
+      "from": "2027-01-15T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-15T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "08",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.65076821,
+   "lng": -90.31413834,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Millbrook Market",
+   "slug": "millbrook-market"
+  },
+  {
+   "building": "Village House",
+   "description": null,
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-23T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-28T23:59:00Z"
+     },
+     {
+      "from": "2026-12-15T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-16T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "03",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person Orders only",
+        "startTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "AM"
+        }
+       },
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person Orders only",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.65076821,
+   "lng": -90.31413834,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Neapolitan",
+   "slug": "neapolitan"
+  },
+  {
+   "building": "Bear's Den",
+   "description": "The Neapolitan station at The Bear's Den offers the best flavors of Italy, one pizza at a time. Neapolitan also serves Italian sides and calzones, with rotating daily specials.\r\n\r\n[Today's menu with allergens and nutritional information - listed as Slices.](https://washudining.sodexomyway.com/en-us/locations/bears-den)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-23T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-28T23:59:00Z"
+     },
+     {
+      "from": "2026-12-16T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-16T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "Bear Plate",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person Ordering",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64505726,
+   "lng": -90.31309382,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Neapolitan Pizza",
+   "slug": "neapolitan-bears-den"
+  },
+  {
+   "building": "Bear's Den",
+   "description": "Paws & Go is one of our two campus convenience stores that features grocery items, grab & go products, snacks, fresh fruit and vegetables, and a wide variety of local products. Paws & Go also offers a wide variety of allergen-friendly, Kosher, International, and vegan food items.\r\n\r\n \r\n\r\nLearn more about the local vendors featured in the store:\r\n\r\n- [Amighetti's](internalLink:/web/en-us/media/Amighettis_tcm17-92988.jpg \"Amighettis\")\r\n- [Anthonino's Taverna](internalLink:/web/en-us/media/Anthoninos%20Taerna%20jpeg_tcm17-92987.jpg \"Anthonins Taverna\")\r\n- [Bear-y Sweet Shoppe](internalLink:/web/en-us/media/Beary%20Sweet%20Shoppe_tcm17-92989.jpg \"Beary Sweet Shopper\")\r\n- [Bold Spoon Creamery](internalLink:/web/en-us/media/Bold%20Spoon_tcm17-92990.jpg \"Bold Spoon\")\r\n- [Chef Mel](internalLink:/web/en-us/media/Chef%20Mel_tcm17-92991.jpg \"Chef Mel\")\r\n- [Chocolate Chocolate Chocolate](internalLink:/web/en-us/media/Chocolate%20Chocolate%20Chocolate_tcm17-92992.jpg \"Chocolate Chocolate Chocolate\")\r\n- [Dogtown Pizza](internalLink:/web/en-us/media/Dogtown_tcm17-92993.jpg \"Dogtown\")\r\n- [Farmstead Foods](internalLink:/web/en-us/media/Farmstead%20Foods_tcm17-92994.jpg \"Farmstead Foods\")\r\n- [Fazio's](internalLink:/web/en-us/media/Fazios_tcm17-92995.jpg \"Fazios\")\r\n- [The Grove Salsa](internalLink:/web/en-us/media/The%20Grove%20Salsa_tcm17-93007.jpg \"The Grove Salsa\")\r\n- [Gus' Pretzels](internalLink:/web/en-us/media/Gus_tcm17-92996.jpg \"Gus Pretzels\")\r\n- [Hacienda](internalLink:/web/en-us/media/Hacienda_tcm17-92997.jpg \"Hacidenda\")\r\n- [Hank's Cheesecake](internalLink:/web/en-us/media/Hanks%20Cheesecake_tcm17-92998.jpg \"Hanks Cheesecake\")\r\n- [Katie's](internalLink:/web/en-us/media/Katies_tcm17-92999.jpg \"Katies\")\r\n- [Motaste](internalLink:/web/en-us/media/Motaste_tcm17-93000.jpg \"Motaste\")\r\n- [Ole Tyme Produce](internalLink:/web/en-us/media/Ole%20Tyme_tcm17-93001.jpg \"Ole Tyme Produce\")\r\n- [Olivia's Oils](internalLink:/web/en-us/media/Olivias_tcm17-93002.jpg \"Olivias\")\r\n- [Papa Bear Popcorn](internalLink:/web/en-us/media/Papa%20Bear%20Popcorn_tcm17-93003.jpg \"Papa Bear Popcorn\")\r\n- [Reinneck Ranch](internalLink:/web/en-us/media/Reinneck%20Ranch%20Final_tcm17-93049.jpg \"Reinneck Ranch Final\")\r\n- [rootberry](internalLink:/web/en-us/media/rootberry_tcm17-93005.jpg \"rootberry\")\r\n- [Russell's](internalLink:/web/en-us/media/Russells_tcm17-93006.jpg \"Russells\")\r\n- [Williams Bros.](internalLink:/web/en-us/media/Williams%20Bros_tcm17-93009.jpg \"Williams Bros\")",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-23T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-24T23:59:00Z"
+     },
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-25T23:59:00Z"
+     },
+     {
+      "from": "2026-11-26T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-26T23:59:00Z"
+     },
+     {
+      "from": "2026-11-27T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-27T23:59:00Z"
+     },
+     {
+      "from": "2026-11-28T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-28T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-17T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-14T23:59:00Z"
+     },
+     {
+      "from": "2027-01-15T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-15T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "12",
+         "minute": "00",
+         "period": "AM"
+        },
+        "startTime": {
+         "hour": "08",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64505726,
+   "lng": -90.31309382,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Paws & Go",
+   "slug": "paws-go"
+  },
+  {
+   "building": "Bear's Den",
+   "description": "Pick Food You Love!\r\n\r\nPicadeli has everything you need to build your perfect meal. Mix a variety of fresh, real ingredients exactly the way you want and walk away with a filling meal you'll love.\r\n\r\nPicadeli is a complete food solution - made simple, combining premium equipment and built-in technology with the highest standards for freshness and food quality.",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-23T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "07",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-24T23:59:00Z"
+     },
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "07",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-25T23:59:00Z"
+     },
+     {
+      "from": "2026-11-26T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-26T23:59:00Z"
+     },
+     {
+      "from": "2026-11-27T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-27T23:59:00Z"
+     },
+     {
+      "from": "2026-11-28T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-28T23:59:00Z"
+     },
+     {
+      "from": "2026-12-16T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "07",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-16T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday",
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-18T23:59:00Z"
+     },
+     {
+      "from": "2026-12-19T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-20T23:59:00Z"
+     },
+     {
+      "from": "2026-12-21T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-23T23:59:00Z"
+     },
+     {
+      "from": "2026-12-24T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-27T23:59:00Z"
+     },
+     {
+      "from": "2026-12-28T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-30T23:59:00Z"
+     },
+     {
+      "from": "2026-12-31T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-03T23:59:00Z"
+     },
+     {
+      "from": "2027-01-04T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-08T23:59:00Z"
+     },
+     {
+      "from": "2027-01-09T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-10T23:59:00Z"
+     },
+     {
+      "from": "2027-01-11T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-15T23:59:00Z"
+     },
+     {
+      "from": "2027-01-16T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-16T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "12",
+         "minute": "00",
+         "period": "AM"
+        },
+        "startTime": {
+         "hour": "07",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64505726,
+   "lng": -90.31309382,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Picadeli",
+   "slug": "picadeli-bears-den"
+  },
+  {
+   "building": "Danforth University Center",
+   "description": "Qdoba at DUC Dining offers tacos, burritos, and more\r\n\r\n[Click for Nutrition & Allergy Information.](https://www.qdoba.com/nutrition-allergens)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-29T23:59:00Z"
+     },
+     {
+      "from": "2026-11-20T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-20T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-17T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "07",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person Orders only",
+        "startTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false"
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64803253,
+   "lng": -90.31026894,
+   "menuIds": [],
+   "menuLinks": [
+    "https://washudining.sodexomyway.com/web/en-us/media/Qdoba%20Allergens_tcm17-84778.pdf",
+    "https://washudining.sodexomyway.com/web/en-us/media/Qdoba%20Nutrition_tcm17-84777.pdf"
+   ],
+   "name": "Qdoba",
+   "slug": "qdoba"
+  },
+  {
+   "building": "Bear's Den",
+   "description": "The Savory station at The Bear's Den offers comfort food favorites.\r\n\r\n[Today's menu with allergens and nutritional information.](https://washudining.sodexomyway.com/en-us/locations/bears-den)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-25T23:59:00Z"
+     },
+     {
+      "from": "2026-11-26T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-26T23:59:00Z"
+     },
+     {
+      "from": "2026-11-27T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-27T23:59:00Z"
+     },
+     {
+      "from": "2026-11-28T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-28T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-16T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "Bear Plate",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "03",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person Orders only",
+        "startTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "AM"
+        }
+       },
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person Corders only",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64505726,
+   "lng": -90.31309382,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Savory",
+   "slug": "savory-bears-den"
+  },
+  {
+   "building": "Village House",
+   "description": "The Seasons station at Village House is a salad bar concept featuring a variety of fresh and in-season produce, along with proteins, toppings and composed salads.\r\n\r\n[Today's menu with allergen & nutritional information - listed under Salad Bar.](https://washudining.sodexomyway.com/en-us/locations/village-house-dining)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-23T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-28T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "03",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person Orders only",
+        "startTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "AM"
+        }
+       },
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person Orders only",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person Orders only",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64505726,
+   "lng": -90.31309382,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Seasons Salad Bar",
+   "slug": "seasons-village-house"
+  },
+  {
+   "building": "Bear's Den",
+   "description": "The Semolina's station at The Bear's Den has a pasta dish to satisfy every appetite. Semolina’s gives students the choice of chef-created dishes or create-your-own pasta plates, all made fresh to order. From traditional spaghetti with Italian sausage, to trendy farfalle with fennel and shrimp, to premium stuffed pastas, Semolina’s is Italian the way everybody likes it.\r\n\r\n[Today's menu with allergens and nutritional information - listed as Twists.](https://washudining.sodexomyway.com/en-us/locations/bears-den)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-28T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "12",
+           "minute": "00",
+           "period": "AM"
+          },
+          "startTime": {
+           "hour": "12",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-16T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "Bear Plate",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person Orders only",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64505726,
+   "lng": -90.31309382,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Semolina's Pasta",
+   "slug": "semolinas-bears-den"
+  },
+  {
+   "building": "Bear's Den",
+   "description": "Our Simple Servings menu items are made without the top 9 major food allergens: Eggs, Gluten, Milk, Peanuts, Sesame, Shellfish, Soy, Tree Nuts and Wheat.\r\n\r\nTo ensure the safety of our students, we minimize cross-contact through enhanced sanitation procedures, dedicated cooking spaces, frequent staff trainings, and process monitoring.\r\n\r\nAlso find Simple Servings at the DUC and the Village.\r\n\r\n[Today's menu with nutritional information.](https://washudining.sodexomyway.com/en-us/locations/bears-den)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-29T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-14T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "Bear Plate",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person Orders only",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64505726,
+   "lng": -90.31309382,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Simple Servings",
+   "slug": "simple-servings-bd"
+  },
+  {
+   "building": "Danforth University Center",
+   "description": "Our Simple Servings menu items are made without the top 9 major food allergens: Eggs, Gluten, Milk, Peanuts, Sesame, Shellfish, Soy, Tree Nuts and Wheat.\r\n\r\nTo ensure the safety of our students, we minimize cross-contact through enhanced sanitation procedures, dedicated cooking spaces, frequent staff trainings, and process monitoring.\r\n\r\n[Today's menu with nutritional information.](https://washudining.sodexomyway.com/en-us/locations/duc-dining)\r\n\r\nAlso find Simple Servings at the Bear’s Den and the Village!",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-29T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-17T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "03",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person Orders only",
+        "startTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false"
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64803253,
+   "lng": -90.31026894,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Simple Servings",
+   "slug": "simple-servings-duc"
+  },
+  {
+   "building": "Danforth University Center",
+   "description": "Simple Servings Plus is reserved for students with food allergies or dietary restrictions. To ensure safety and quality of the program, it’s customizable and made-to-order for students on the allergen-friendly student list. The Simple Servings Plus menu can only be ordered through Grubhub and is also prepared without the top 9 food allergens and prevent cross-contact.\r\n\r\nBefore using Simple Servings Plus, students need approval from a registered dietitian, who will coordinate with the culinary team to meet their dietary needs.\r\n\r\n***Grubhub:***\r\n\r\nMonday through Friday: 11 am to 7 pm",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-10-02T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Fall Break",
+          "startTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-10-02T23:59:00Z"
+     },
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-29T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-17T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "07",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "Grubhub Orders only",
+        "startTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false"
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64803253,
+   "lng": -90.31026894,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Simple Servings Plus",
+   "slug": "simple-servings-plus-DUCdining"
+  },
+  {
+   "building": "Bear's Den",
+   "description": "Simple Servings Plus is reserved for students with food allergies or dietary restrictions. To ensure safety and quality of the program, it’s customizable and made-to-order for students on the allergen-friendly student list. The Simple Servings Plus menu can only be ordered through Grubhub and is also prepared without the top 9 food allergens and prevent cross-contact.\r\n\r\nBefore using Simple Servings Plus, students need approval from a registered dietitian, who will coordinate with the culinary team to meet their dietary needs.\r\n\r\n***Grubhub:***\r\n\r\nMonday through Sunday: 7 am to 9 pm",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Orders Only",
+          "startTime": {
+           "hour": "07",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-25T23:59:00Z"
+     },
+     {
+      "from": "2026-11-26T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Orders Only",
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-26T23:59:00Z"
+     },
+     {
+      "from": "2026-11-27T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Orders Only",
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-27T23:59:00Z"
+     },
+     {
+      "from": "2026-11-28T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Grubhub Orders Only",
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-28T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-14T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "Grubhub Orders Only",
+        "startTime": {
+         "hour": "07",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64505726,
+   "lng": -90.31309382,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Simple Serving Plus",
+   "slug": "simple-servings-plus-bears-den"
+  },
+  {
+   "building": "Village House",
+   "description": "Simple Servings Plus is reserved for students with food allergies or dietary restrictions. To ensure safety and quality of the program, it’s customizable and made-to-order for students on the allergen-friendly student list. The Simple Servings Plus menu can only be ordered through Grubhub and is also prepared without the top 9 food allergens and prevent cross-contact.\r\n\r\nBefore using Simple Servings Plus, students need approval from a registered dietitian, who will coordinate with the culinary team to meet their dietary needs.\r\n\r\n*Grubhub:*\r\n\r\nMonday through Sunday: 8 am to 9 pm",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-23T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-24T23:59:00Z"
+     },
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-25T23:59:00Z"
+     },
+     {
+      "from": "2026-11-26T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday",
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanskgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-27T23:59:00Z"
+     },
+     {
+      "from": "2026-11-28T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-28T23:59:00Z"
+     },
+     {
+      "from": "2026-11-29T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-29T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-17T23:59:00Z"
+     },
+     {
+      "from": "2026-12-18T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-14T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "Grubhub Orders Only",
+        "startTime": {
+         "hour": "08",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64505726,
+   "lng": -90.31309382,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Simple Servings Plus",
+   "slug": "simple-servings-plus-village-house"
+  },
+  {
+   "building": "Village House",
+   "description": "Our Simple Servings menu items are made without the top 9 major food allergens: Eggs, Gluten, Milk, Peanuts, Sesame, Shellfish, Soy, Tree Nuts and Wheat.\r\n\r\nTo ensure the safety of our students, we minimize cross-contact through enhanced sanitation procedures, dedicated cooking spaces, frequent staff trainings, and process monitoring.\r\n\r\n[Today's menu with nutritional information.](https://washudining.sodexomyway.com/en-us/locations/village-house-dining)\r\n\r\nAlso find Simple Servings at the Bear’s Den and the DUC.",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-23T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-28T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-15T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person orders only",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "03",
+         "minute": "00",
+         "period": "AM"
+        },
+        "label": "In-Person orders only",
+        "startTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "AM"
+        }
+       },
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-person orders only",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64870969,
+   "lng": -90.30765993,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Simple Servings",
+   "slug": "simple-servings-village"
+  },
+  {
+   "building": "Bear's Den",
+   "description": "The Spice Market station at The Bear's Den offers Halal comfort food from a wide variety of global cuisines including Asian, Mexican, Creole, Indian, and more.\r\n\r\n[Today's menu with allergens and nutritional information - listed as Showcase.](https://washudining.sodexomyway.com/en-us/locations/bears-den)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-25T23:59:00Z"
+     },
+     {
+      "from": "2026-11-26T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          },
+          "label": "Thanksgiving Dinner",
+          "startTime": {
+           "hour": "11",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-26T23:59:00Z"
+     },
+     {
+      "from": "2026-11-27T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Friday",
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-28T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-16T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "Bear Plate",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person Ordering",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64505726,
+   "lng": -90.31309382,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Spice Market",
+   "slug": "spice-market-bears-den"
+  },
+  {
+   "building": "Lopata Hall",
+   "description": "Enjoy delicious sushi, bubble tea, and poke bowls right on campus! Located in Lopata Hall. Stanley’s features grab & go rolls as well as made to order rolls. Stanley’s also offers catering opportunities, such as sushi platters! [Visit our catering page to learn more.](https://diningservices.wustl.edu/catering/retail-catering-menus/)\r\n\r\nNutrition information coming soon. Questions? [Click here](https://washudining.sodexomyway.com/en-us/navigate-dining/nutrition-information).",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-24T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Tuesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "04",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-24T23:59:00Z"
+     },
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-29T23:59:00Z"
+     },
+     {
+      "from": "2026-12-14T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "03",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-15T23:59:00Z"
+     },
+     {
+      "from": "2026-12-16T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "12",
+           "minute": "00",
+           "period": "AM"
+          },
+          "label": "Winter Break",
+          "startTime": {
+           "hour": "12",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-18T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "06",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "10",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false"
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.649220499,
+   "lng": -90.30609899,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Stanley’s Sushi & Tea",
+   "slug": "stanleys-sushi-and-tea"
+  },
+  {
+   "building": "Mallinckrodt Center",
+   "description": "Located in the Mallinckrodt Center, Subway brings new bold flavors along with old favorites to satisfied guests every day, delivering mouth-watering flavors with our famous Footlongs, 6” sandwiches, wraps and salads.\r\n\r\n[Click for Nutrition & Allergy Information.](https://www.subway.com/en-us/menunutrition/nutrition \"Subway Nutrition &amp; Allergy Info\")",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-12-24T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-03T23:59:00Z"
+     },
+     {
+      "from": "2027-01-04T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-18T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64747656,
+   "lng": -90.30967385,
+   "menuIds": [],
+   "menuLinks": [
+    "https://washudining.sodexomyway.com/web/en-us/media/Subway%20Allergy%20Information_tcm17-84540.pdf",
+    "https://washudining.sodexomyway.com/web/en-us/media/Subway%20Nutrition%20Information_tcm17-84539.pdf"
+   ],
+   "name": "Subway",
+   "slug": "subway"
+  },
+  {
+   "building": "Village House",
+   "description": "Village House Dining, nestled in the Village House, combines fresh ingredients with bold flavors to create a satisfying dining experience. Highlights include the Bistro Grille, comfort food at Spice Market, Neapolitan pizza, Seasons salad bar, and an Allergy Friendly (Simple Servings) station. All stations are Halal. Whether you’re craving a hearty meal or a quick and healthy bite, Village House has you covered.\r\n\r\n[Village Dining Menu.](https://washudining.sodexomyway.com/en-us/locations/village-house-dining)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-23T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "10",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-24T23:59:00Z"
+     },
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-25T23:59:00Z"
+     },
+     {
+      "from": "2026-11-26T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-26T23:59:00Z"
+     },
+     {
+      "from": "2026-11-27T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "02",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-27T23:59:00Z"
+     },
+     {
+      "from": "2026-11-28T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-28T23:59:00Z"
+     },
+     {
+      "from": "2026-12-16T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-16T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "06",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-17T23:59:00Z"
+     },
+     {
+      "from": "2026-12-18T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-14T06:00:00Z"
+     },
+     {
+      "from": "2027-01-15T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "09",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-15T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "11",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "08",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.65076821,
+   "lng": -90.31413834,
+   "menuIds": [
+    [
+     "56412003",
+     "1410883"
+    ]
+   ],
+   "menuLinks": [],
+   "name": "Village House Dining",
+   "slug": "village-house-dining"
+  },
+  {
+   "building": "Village House",
+   "description": "The Spice Market station at Village House offers Halal Comfort Food from a wide variety of global cuisines including Asian, Mexican, Creole, Indian, and more.\r\n\r\n[Today's menu with allergen & nutritional information - listed under Showcase.](https://washudining.sodexomyway.com/en-us/locations/village-house-dining)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-23T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "08",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "05",
+           "minute": "00",
+           "period": "PM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-24T23:59:00Z"
+     },
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-28T23:59:00Z"
+     },
+     {
+      "from": "2026-12-17T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-16T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "09",
+         "minute": "00",
+         "period": "PM"
+        },
+        "label": "In-Person and Grubhub orders",
+        "startTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.65076821,
+   "lng": -90.31413834,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "Spice Market",
+   "slug": "village-house-spice-market"
+  },
+  {
+   "building": "West Campus",
+   "description": "Located on West Campus, West Campus Cafe offers a variety of fresh breakfast and lunch offerings as well as a full-service coffee menu. West Campus Cafe is owned and operated by a women-owned business. For catering requests, email i[nfo@healthymealcreations.com](mailto:info@healthymealcreations.com) or call (636) 278-0739.\r\n\r\n![west campus cafe](/web/en-us/media/West-Campus-Cafe-768x994_tcm17-61246.png \"west campus cafe\")",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-11-25T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Thanksgiving Break"
+         }
+        ]
+       }
+      ],
+      "to": "2026-11-29T23:59:00Z"
+     },
+     {
+      "from": "2026-12-16T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Monday",
+         "Tuesday",
+         "Wednesday",
+         "Thursday",
+         "Friday",
+         "Saturday",
+         "Sunday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "label": "Winter Break"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-18T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "02",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "07",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "01",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "07",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false"
+       }
+      ]
+     }
+    ]
+   },
+   "lat": 38.64747656,
+   "lng": -90.30967385,
+   "menuIds": [],
+   "menuLinks": [
+    "https://washudining.sodexomyway.com/web/en-us/media/West-Campus-Cafe-768x994_tcm17-61246.png"
+   ],
+   "name": "West Campus Cafe",
+   "slug": "west-campus-cafe"
+  }
+ ],
+ "sha256": "eead923d76f2162c3f6a8c27a3cfc7dded2dee82bea489e732ea439ddda6cc96",
+ "source": "https://washudining.sodexomyway.com/en-us/locations"
+}
