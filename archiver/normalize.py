@@ -177,7 +177,7 @@ def hours(raw, today):
 
 # ---------------------------------------------------------------- places
 
-def build_places(raw_locations, curated, today):
+def build_places(raw_locations, curated, blurbs, today):
     cur = curated.get("places", {})
     places, unmapped = [], []
     for loc in raw_locations:
@@ -193,7 +193,7 @@ def build_places(raw_locations, curated, today):
             "area": c.get("area"),
             "building": loc.get("building") or None,
             "description": loc.get("description") or None,
-            "lat": loc.get("lat"), "lng": loc.get("lng"),
+            "lat": c.get("lat", loc.get("lat")), "lng": c.get("lng", loc.get("lng")),
             "hours": hours(loc.get("hours") or {}, today),
             "menu": "daily" if loc.get("menuIds") else "none",
         }
@@ -203,6 +203,10 @@ def build_places(raw_locations, curated, today):
             p["tags"] = c["tags"]
         if loc.get("menuLinks"):
             p["links"] = loc["menuLinks"]
+        # A hand-written food-only line replaces Sodexo's marketing copy.
+        b = blurbs.get(loc["slug"])
+        if b:
+            p["description"] = b["text"]
         places.append(p)
     return places, unmapped
 
@@ -324,7 +328,8 @@ def main():
     if not locs:
         print("normalize: no data/raw/locations.json; run archive.py first")
         return 1
-    places, unmapped = build_places(locs, load(os.path.join(cur, "places.json"), {}), today)
+    blurbs = (load(os.path.join(cur, "blurbs.json"), {}) or {}).get("blurbs", {})
+    places, unmapped = build_places(locs, load(os.path.join(cur, "places.json"), {}), blurbs, today)
     write_json(os.path.join(out, "places.json"), {"places": places}, compact=True)
 
     stations = (load(os.path.join(cur, "stations.json"), {}) or {}).get("stations", {})

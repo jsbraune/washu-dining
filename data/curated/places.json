@@ -1,8 +1,8 @@
 {
- "_doc": "Hand-maintained. Keys are Sodexo location slugs. kind: hall | station | cafe | market | vending. parent: the hall a station lives in. area: South 40 | Danforth | The Village | West Campus | Various. name overrides the upstream display name. A slug missing from this file still ships, flagged unmapped, so new upstream places are never silently dropped.",
+ "_doc": "Hand-maintained. lat/lng override Sodexo coordinates where they are wrong (checked against OpenStreetMap building positions 2026-12-13). Keys are Sodexo location slugs. kind: hall | station | cafe | market | vending. parent: the hall a station lives in. area: South 40 | Danforth | The Village | West Campus | Various. name overrides the upstream display name. A slug missing from this file still ships, flagged unmapped, so new upstream places are never silently dropped.",
  "areas": ["South 40", "Danforth", "The Village", "West Campus", "Various"],
  "places": {
-  "bears-den":                         {"kind": "hall",    "area": "South 40",    "name": "Bear's Den"},
+  "bears-den":                         {"kind": "hall",    "area": "South 40",    "name": "Bear's Den", "lat": 38.644844, "lng": -90.313153},
   "duc-dining":                        {"kind": "hall",    "area": "Danforth",    "name": "DUC Dining"},
   "village-house-dining":              {"kind": "hall",    "area": "The Village", "name": "Village House"},
 
@@ -36,13 +36,13 @@
   "bauer-hall":                        {"kind": "cafe",    "area": "Danforth",    "name": "Kaldi's at Bauer Brew"},
   "beast-craft-BBQ":                   {"kind": "cafe",    "area": "Danforth",    "name": "Beast Craft BBQ"},
   "bytes-cafe":                        {"kind": "cafe",    "area": "Danforth",    "name": "The Fattened Caf"},
-  "coffeestamp":                       {"kind": "cafe",    "area": "Danforth",    "name": "Coffeestamp"},
+  "coffeestamp":                       {"kind": "cafe",    "area": "Danforth",    "name": "Coffeestamp", "lat": 38.646848, "lng": -90.304785},
   "collins-farms-at-parkside-cafe":    {"kind": "cafe",    "area": "Danforth",    "name": "Collins Farms"},
   "corner-17-at-whispers-cafe":        {"kind": "cafe",    "area": "Danforth",    "name": "Corner 17"},
   "laJoys-coffee-cafe":                {"kind": "cafe",    "area": "Danforth",    "name": "LaJoy's"},
   "stanleys-sushi-and-tea":            {"kind": "cafe",    "area": "Danforth",    "name": "Stanley's Sushi and Tea"},
-  "subway":                            {"kind": "cafe",    "area": "Danforth",    "name": "Subway"},
-  "west-campus-cafe":                  {"kind": "cafe",    "area": "West Campus", "name": "West Campus Cafe"},
+  "subway":                            {"kind": "cafe",    "area": "Danforth",    "name": "Subway", "lat": 38.646935, "lng": -90.308918},
+  "west-campus-cafe":                  {"kind": "cafe",    "area": "West Campus", "name": "West Campus Cafe", "lat": 38.649784, "lng": -90.329672},
 
   "bear-bodega":                       {"kind": "market",  "area": "South 40",    "name": "Bear Bodega"},
   "paws-go":                           {"kind": "market",  "area": "South 40",    "parent": "bears-den", "name": "Paws and Go"},

@@ -95,6 +95,21 @@ normalizer. Sources (checked 2026-12-13):
 - Menu PDFs live on `images-prd.sodexomyway.net`, not the dining site
   (site + uri 404s).
 
+## Places: blurbs, coordinates, map
+
+- `data/curated/blurbs.json`: one food-only line per place, shown instead of
+  Sodexo's marketing copy (user's call: food only, short, plain).
+- Sodexo coordinates are partly wrong (West Campus Cafe had Subway's, 1.8 km
+  off; Coffeestamp had Corner 17's). `places.json` overrides lat/lng where
+  OpenStreetMap's building position differs by >60 m, plus Bear's Den
+  (Zetcher House) so it doesn't sit on Bear Bodega's pin.
+- App: walking time = straight line x 1.3 at 80 m/min (an estimate, no
+  routing). Now has a list/map toggle; Apple POIs are hidden because the
+  Loop has an unrelated restaurant also called Corner 17.
+- Search: "My foods" (saved words, matched as substrings) shows the next
+  serving; commas search several dishes; hits come from hall days, café
+  menus, then café blurbs (boba is only in Corner 17's blurb).
+
 ## Allergens
 
 Sodexo's own warning: anything may contain or contact the major allergens.

@@ -1,0 +1,30 @@
+{
+ "_doc": "Hand-written one-liners shown on place pages instead of Sodexo's long descriptions. Food only: what you can get there. Keep them short and plain.",
+ "blurbs": {
+  "bears-den":                      {"text": "Grill, pasta, salad bar and allergy-friendly Simple Servings, plus kosher and halal stations. Bear Plate dinner weekdays 5–9 PM."},
+  "duc-dining":                     {"text": "Qdoba, Crushed Red, halal Mediterranean at Kalamata, Bistro Grille and allergy-friendly Simple Servings."},
+  "village-house-dining":           {"text": "Bistro Grille, Spice Market comfort food, Neapolitan pizza, Seasons salad bar and Simple Servings. All stations are halal."},
+
+  "bauer-hall":                     {"text": "Kaldi's coffee: espresso drinks, drip and single origins."},
+  "beast-craft-BBQ":                {"text": "St. Louis-style barbecue, burgers, wings, salads and sides."},
+  "bytes-cafe":                     {"text": "Filipino rice bowls and smoked meats, baked goods, shakes and calamansi drinks."},
+  "coffeestamp":                    {"text": "Honduran coffee, horchata and tea, plus empanadas, hot sandwiches, burritos, quesadillas and pastries."},
+  "collins-farms-at-parkside-cafe": {"text": "Salads, paninis, smoothies, baked goods and Park Avenue coffee."},
+  "corner-17-at-whispers-cafe":     {"text": "Chinese rice plates and noodles, dumplings and bao, boba tea, coffee and pastries."},
+  "ibbys-bistro":                   {"text": "Sit-down bistro. Salads, sandwiches and burgers at lunch; full entrees at dinner."},
+  "laJoys-coffee-cafe":             {"text": "Coffee, smoothies, lemonades, donuts, pastries, salads and sandwiches."},
+  "stanleys-sushi-and-tea":         {"text": "Sushi rolls, grab-and-go or made to order, poke bowls and bubble tea."},
+  "subway":                         {"text": "Footlongs, 6-inch subs, wraps and salads."},
+  "west-campus-cafe":               {"text": "Breakfast and lunch, plus a full coffee bar."},
+
+  "bear-bodega":                    {"text": "Open 24/7. Grab-and-go meals, snacks and grocery staples."},
+  "millbrook-market":               {"text": "Groceries, grab-and-go, snacks and fresh produce, with kosher, vegan and allergen-friendly options."},
+  "paws-go":                        {"text": "Groceries, grab-and-go, snacks and fresh produce, with kosher, vegan and allergen-friendly options."},
+  "picadeli-bears-den":             {"text": "Build-your-own salads and bowls."},
+
+  "costa-coffee":                   {"text": "Coffee machines in Bear Bodega, the DUC and Steinberg Hall."},
+  "ettas-micro-mart":               {"text": "Self-serve coffee, Farmer's Fridge salads and a grab-and-go fridge. Open 24/7."},
+  "farmers-fridge":                 {"text": "Salads, pasta and snacks. In Bear Bodega, the DUC and Steinberg Hall."},
+  "just-baked":                     {"text": "Hot and cold grab-and-go items. In Bear Bodega, the DUC and Steinberg Hall."}
+ }
+}
