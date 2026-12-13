@@ -117,3 +117,45 @@ extension OpenStatus {
         }
     }
 }
+
+// MARK: meal hours
+
+/// "7–10 AM", "11 AM–3 PM", "9 PM–12 AM".
+func compactRange(_ open: Int, _ close: Int) -> String {
+    func parts(_ m: Int) -> (String, String) {
+        let mm = ((m % 1440) + 1440) % 1440
+        let h = mm / 60, mi = mm % 60
+        let h12 = h % 12 == 0 ? 12 : h % 12
+        return (mi == 0 ? "\(h12)" : String(format: "%d:%02d", h12, mi), h < 12 ? "AM" : "PM")
+    }
+    let (a, ap) = parts(open), (b, bp) = parts(close)
+    return ap == bp ? "\(a)–\(b) \(bp)" : "\(a) \(ap)–\(b) \(bp)"
+}
+
+extension MenuStore {
+    /// Meal windows for a hall on a date, worked out from its stations' hours.
+    /// Sodexo publishes no meal times, but stations open per meal (Bistro Grille
+    /// 7–10, 11–3, 5–9). All-day counters and long Grubhub-only windows are
+    /// ignored by keeping spans of 5 hours or less. Late night runs from the end
+    /// of dinner to the hall's close.
+    func mealWindows(hall: String, date: Date) -> [String: (Int, Int)] {
+        let spans = places.filter { $0.parent == hall }
+            .flatMap { $0.hours.spans(for: date) }
+            .filter { $0.close - $0.open <= 300 }
+        func window(_ from: Int, _ to: Int) -> (Int, Int)? {
+            let s = spans.filter { $0.open >= from && $0.open < to }
+            guard let o = s.map(\.open).min(), let c = s.map(\.close).max() else { return nil }
+            return (o, c)
+        }
+        var out: [String: (Int, Int)] = [:]
+        if let b = window(0, 600) { out["breakfast"] = b }
+        if let l = window(600, 840) { out["lunch"] = l; out["brunch"] = l }
+        if let d = window(960, 1140) {
+            out["dinner"] = d
+            if let hallClose = place(hall)?.hours.spans(for: date).map(\.close).max(), hallClose > d.1 + 30 {
+                out["late night"] = (d.1, hallClose)
+            }
+        }
+        return out
+    }
+}

@@ -46,13 +46,10 @@ final class LocationModel: NSObject, CLLocationManagerDelegate {
     }
 
     /// "6 min" walking, estimated: straight line x 1.3 for paths, at 80 m/min.
-    /// Off campus it switches to miles; far away it says nothing.
+    /// Always shown, however far (user's choice): "14,250 min" off campus.
     func walkLabel(to p: Place) -> String? {
         guard let m = meters(to: p) else { return nil }
-        let minutes = Int((m * 1.3 / 80).rounded(.up))
-        if minutes <= 1 { return "1 min" }
-        if minutes <= 45 { return "\(minutes) min" }
-        let miles = m / 1609.34
-        return miles < 30 ? String(format: "%.1f mi", miles) : nil
+        let minutes = max(1, Int((m * 1.3 / 80).rounded(.up)))
+        return "\(minutes.formatted()) min"
     }
 }

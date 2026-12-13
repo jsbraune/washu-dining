@@ -54,15 +54,10 @@ struct HallsView: View {
             let meal = day.meals.first { $0.name == mealName } ?? day.meals[0]
             VStack(alignment: .leading, spacing: 6) {
                 HStack(spacing: 4) {
-                    if day.meals.count > 1 {
-                        Picker("Meal", selection: Binding(get: { meal.name }, set: { mealName = $0 })) {
-                            ForEach(day.meals) { Text($0.name).tag($0.name) }
-                        }
-                        .pickerStyle(.segmented)
-                    } else {
-                        Text(meal.name).font(.subheadline.weight(.semibold))
-                        Spacer()
-                    }
+                    MealPicker(meals: day.meals.map(\.name),
+                               windows: store.mealWindows(hall: store.selectedHall,
+                                                          date: Campus.date(fromISO: store.selectedDate) ?? Date()),
+                               selection: Binding(get: { meal.name }, set: { mealName = $0 }))
                     FilterButton(show: $showFilters)
                 }
                 FilterSummary()
@@ -148,6 +143,45 @@ struct DateStrip: View {
     private func fmt(_ d: Date, _ f: String) -> String {
         let df = DateFormatter(); df.timeZone = Campus.tz; df.dateFormat = f
         return df.string(from: d)
+    }
+}
+
+/// Segmented-style meal picker with each meal's hours in small type.
+struct MealPicker: View {
+    var meals: [String]
+    var windows: [String: (Int, Int)]
+    @Binding var selection: String
+    @Namespace private var ns
+
+    var body: some View {
+        HStack(spacing: 2) {
+            ForEach(meals, id: \.self) { m in
+                let on = m == selection
+                Button { withAnimation(.snappy(duration: 0.25)) { selection = m } } label: {
+                    VStack(spacing: 1) {
+                        Text(m).font(.subheadline.weight(on ? .semibold : .regular))
+                        if let w = windows[m.lowercased()] {
+                            Text(compactRange(w.0, w.1)).font(.caption2).foregroundStyle(.secondary)
+                        }
+                    }
+                    .foregroundStyle(.primary)
+                    .frame(maxWidth: .infinity, minHeight: 40)
+                    .contentShape(Rectangle())
+                    .background {
+                        if on {
+                            RoundedRectangle(cornerRadius: 9)
+                                .fill(Color(.systemBackground))
+                                .shadow(color: .black.opacity(0.12), radius: 2, y: 1)
+                                .matchedGeometryEffect(id: "pill", in: ns)
+                        }
+                    }
+                }
+                .buttonStyle(.plain)
+                .accessibilityAddTraits(on ? .isSelected : [])
+            }
+        }
+        .padding(3)
+        .background(Color(.tertiarySystemFill), in: RoundedRectangle(cornerRadius: 11))
     }
 }
 

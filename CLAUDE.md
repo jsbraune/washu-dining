@@ -110,6 +110,16 @@ normalizer. Sources (checked 2026-12-13):
   serving; commas search several dishes; hits come from hall days, café
   menus, then café blurbs (boba is only in Corner 17's blurb).
 
+## Meal hours
+
+Sodexo publishes no per-meal times (checked the menu API, the hours page and
+a web search 2026-12-13). The app works them out from the hall's stations'
+hours: spans of 5 h or less, opening before 10:00 = breakfast, 10:00-14:00 =
+lunch/brunch, 16:00-19:00 = dinner; late night = dinner end to hall close.
+All-day counters and long Grubhub-only windows are excluded by the 5 h cap.
+Matches what the web has: Bear Plate dinner 5-9, kosher hot lunch 11-3, older
+late-night grill from 9:30 PM.
+
 ## Allergens
 
 Sodexo's own warning: anything may contain or contact the major allergens.

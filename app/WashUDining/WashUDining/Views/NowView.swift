@@ -53,6 +53,15 @@ struct NowView: View {
         case .ready:
             List {
                 StaleBanner()
+                if location.denied {
+                    Button {
+                        if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
+                    } label: {
+                        Label("Turn on location to see walking times", systemImage: "location.slash")
+                            .font(.footnote)
+                            .foregroundStyle(Theme.accent)
+                    }
+                }
                 ForEach(areas, id: \.self) { area in
                     let rows = places(in: area)
                     if !rows.isEmpty {
