@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-13T16:24:54+00:00",
+ "fetchedAt": "2026-12-14T09:40:07+00:00",
  "locations": [
   {
    "building": "Village House",
@@ -7704,6 +7704,6 @@
    "slug": "west-campus-cafe"
   }
  ],
- "sha256": "eead923d76f2162c3f6a8c27a3cfc7dded2dee82bea489e732ea439ddda6cc96",
+ "sha256": "21e75a0c0618cee60af45908a6c3e113f99f80d1bfe4c7c4a18c60ced6241e4e",
  "source": "https://washudining.sodexomyway.com/en-us/locations"
 }
