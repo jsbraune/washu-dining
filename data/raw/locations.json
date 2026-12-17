@@ -1,133 +1,11 @@
 {
- "fetchedAt": "2026-12-14T09:40:07+00:00",
+ "fetchedAt": "2026-12-17T17:16:26+00:00",
  "locations": [
   {
    "building": "Village House",
    "description": "The Village Coffee Connection serves coffee, tea, pastries, and bakery treats out of the Coffee Connection. Proudly serving Kaldi’s Coffee and Firepot Tea.",
    "hours": {
     "seasonalHours": [
-     {
-      "from": "2026-11-23T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Monday",
-         "Tuesday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "10",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "08",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-24T23:59:00Z"
-     },
-     {
-      "from": "2026-11-25T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Wednesday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "06",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "09",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-25T23:59:00Z"
-     },
-     {
-      "from": "2026-11-26T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Thursday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Thanksgiving Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-26T23:59:00Z"
-     },
-     {
-      "from": "2026-11-27T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Friday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "02",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "09",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-27T23:59:00Z"
-     },
-     {
-      "from": "2026-11-28T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Saturday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "09",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "09",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-28T23:59:00Z"
-     },
      {
       "from": "2026-12-16T06:00:00Z",
       "openingHours": [
@@ -156,32 +34,6 @@
      },
      {
       "from": "2026-12-17T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Thursday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "06",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "08",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-12-17T23:59:00Z"
-     },
-     {
-      "from": "2026-12-18T06:00:00Z",
       "openingHours": [
        {
         "days": [
@@ -273,161 +125,6 @@
    "hours": {
     "seasonalHours": [
      {
-      "from": "2026-11-23T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Monday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "10",
-           "minute": "00",
-           "period": "AM"
-          },
-          "label": "Grubhub Orders",
-          "startTime": {
-           "hour": "08",
-           "minute": "00",
-           "period": "AM"
-          }
-         },
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "03",
-           "minute": "00",
-           "period": "PM"
-          },
-          "label": "Grubhub Orders",
-          "startTime": {
-           "hour": "11",
-           "minute": "00",
-           "period": "AM"
-          }
-         },
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "08",
-           "minute": "00",
-           "period": "PM"
-          },
-          "label": "Grubhub Orders only",
-          "startTime": {
-           "hour": "05",
-           "minute": "00",
-           "period": "PM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-24T23:59:00Z"
-     },
-     {
-      "from": "2026-11-25T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Wednesday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "10",
-           "minute": "00",
-           "period": "AM"
-          },
-          "label": "Grubhub Orders",
-          "startTime": {
-           "hour": "08",
-           "minute": "00",
-           "period": "AM"
-          }
-         },
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "06",
-           "minute": "00",
-           "period": "PM"
-          },
-          "label": "Grubhub Orders",
-          "startTime": {
-           "hour": "11",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-25T23:59:00Z"
-     },
-     {
-      "from": "2026-11-26T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Thursday",
-         "Friday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Thanksgiving Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-27T23:59:00Z"
-     },
-     {
-      "from": "2026-11-28T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Saturday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "03",
-           "minute": "00",
-           "period": "PM"
-          },
-          "label": "In Person Orders",
-          "startTime": {
-           "hour": "10",
-           "minute": "00",
-           "period": "AM"
-          }
-         },
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "08",
-           "minute": "00",
-           "period": "PM"
-          },
-          "label": "Grubhub Orders",
-          "startTime": {
-           "hour": "05",
-           "minute": "00",
-           "period": "PM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-28T23:59:00Z"
-     },
-     {
       "from": "2026-12-16T06:00:00Z",
       "openingHours": [
        {
@@ -484,47 +181,6 @@
      },
      {
       "from": "2026-12-17T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Thursday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "10",
-           "minute": "00",
-           "period": "AM"
-          },
-          "label": "In-Person Ordering",
-          "startTime": {
-           "hour": "08",
-           "minute": "00",
-           "period": "AM"
-          }
-         },
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "06",
-           "minute": "00",
-           "period": "PM"
-          },
-          "label": "Grubhub Ordering",
-          "startTime": {
-           "hour": "11",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-12-17T23:59:00Z"
-     },
-     {
-      "from": "2026-12-18T06:00:00Z",
       "openingHours": [
        {
         "days": [
@@ -4286,128 +3942,6 @@
    "hours": {
     "seasonalHours": [
      {
-      "from": "2026-11-23T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Monday",
-         "Tuesday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "10",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "08",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-24T23:59:00Z"
-     },
-     {
-      "from": "2026-11-25T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Wednesday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "06",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "09",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-25T23:59:00Z"
-     },
-     {
-      "from": "2026-11-26T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Thursday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Thanksgiving Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-26T23:59:00Z"
-     },
-     {
-      "from": "2026-11-27T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Friday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "02",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "09",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-27T23:59:00Z"
-     },
-     {
-      "from": "2026-11-28T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Saturday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "09",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "09",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-28T23:59:00Z"
-     },
-     {
       "from": "2026-12-16T06:00:00Z",
       "openingHours": [
        {
@@ -4435,32 +3969,6 @@
      },
      {
       "from": "2026-12-17T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Thursday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "06",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "08",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-12-17T23:59:00Z"
-     },
-     {
-      "from": "2026-12-18T06:00:00Z",
       "openingHours": [
        {
         "days": [
@@ -4550,28 +4058,6 @@
    "description": null,
    "hours": {
     "seasonalHours": [
-     {
-      "from": "2026-11-23T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Monday",
-         "Tuesday",
-         "Wednesday",
-         "Thursday",
-         "Friday",
-         "Saturday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Thanksgiving Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-28T23:59:00Z"
-     },
      {
       "from": "2026-12-15T06:00:00Z",
       "openingHours": [
@@ -5751,30 +5237,7 @@
    "building": "Village House",
    "description": "The Seasons station at Village House is a salad bar concept featuring a variety of fresh and in-season produce, along with proteins, toppings and composed salads.\r\n\r\n[Today's menu with allergen & nutritional information - listed under Salad Bar.](https://washudining.sodexomyway.com/en-us/locations/village-house-dining)",
    "hours": {
-    "seasonalHours": [
-     {
-      "from": "2026-11-23T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Monday",
-         "Tuesday",
-         "Wednesday",
-         "Thursday",
-         "Friday",
-         "Saturday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Thanksgiving Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-28T23:59:00Z"
-     }
-    ],
+    "seasonalHours": [],
     "standardHours": [
      {
       "days": [
@@ -5852,26 +5315,6 @@
    "hours": {
     "seasonalHours": [
      {
-      "from": "2026-11-25T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Wednesday",
-         "Thursday",
-         "Friday",
-         "Saturday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Thanksgiving Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-28T23:59:00Z"
-     },
-     {
       "from": "2026-12-17T06:00:00Z",
       "openingHours": [
        {
@@ -5887,16 +5330,7 @@
         "hours": [
          {
           "allDay": "false",
-          "finishTime": {
-           "hour": "12",
-           "minute": "00",
-           "period": "AM"
-          },
-          "startTime": {
-           "hour": "12",
-           "minute": "00",
-           "period": "AM"
-          }
+          "label": "Winter Break"
          }
         ]
        }
@@ -6467,156 +5901,7 @@
    "hours": {
     "seasonalHours": [
      {
-      "from": "2026-11-23T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Monday",
-         "Tuesday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "08",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "08",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-24T23:59:00Z"
-     },
-     {
-      "from": "2026-11-25T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Wednesday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "06",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "08",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-25T23:59:00Z"
-     },
-     {
-      "from": "2026-11-26T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Thursday",
-         "Friday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Thanskgiving Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-27T23:59:00Z"
-     },
-     {
-      "from": "2026-11-28T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Saturday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "08",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "10",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-28T23:59:00Z"
-     },
-     {
-      "from": "2026-11-29T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Sunday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "09",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "10",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-29T23:59:00Z"
-     },
-     {
       "from": "2026-12-17T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Thursday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "06",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "08",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-12-17T23:59:00Z"
-     },
-     {
-      "from": "2026-12-18T06:00:00Z",
       "openingHours": [
        {
         "days": [
@@ -6681,28 +5966,6 @@
    "description": "Our Simple Servings menu items are made without the top 9 major food allergens: Eggs, Gluten, Milk, Peanuts, Sesame, Shellfish, Soy, Tree Nuts and Wheat.\r\n\r\nTo ensure the safety of our students, we minimize cross-contact through enhanced sanitation procedures, dedicated cooking spaces, frequent staff trainings, and process monitoring.\r\n\r\n[Today's menu with nutritional information.](https://washudining.sodexomyway.com/en-us/locations/village-house-dining)\r\n\r\nAlso find Simple Servings at the Bear’s Den and the DUC.",
    "hours": {
     "seasonalHours": [
-     {
-      "from": "2026-11-23T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Monday",
-         "Tuesday",
-         "Wednesday",
-         "Thursday",
-         "Friday",
-         "Saturday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Thanksgiving Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-28T23:59:00Z"
-     },
      {
       "from": "2026-12-17T06:00:00Z",
       "openingHours": [
@@ -6952,53 +6215,6 @@
    "hours": {
     "seasonalHours": [
      {
-      "from": "2026-11-24T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Tuesday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "04",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "10",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-24T23:59:00Z"
-     },
-     {
-      "from": "2026-11-25T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Wednesday",
-         "Thursday",
-         "Friday",
-         "Saturday",
-         "Sunday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Thanksgiving Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-29T23:59:00Z"
-     },
-     {
       "from": "2026-12-14T06:00:00Z",
       "openingHours": [
        {
@@ -7041,17 +6257,7 @@
         "hours": [
          {
           "allDay": "false",
-          "finishTime": {
-           "hour": "12",
-           "minute": "00",
-           "period": "AM"
-          },
-          "label": "Winter Break",
-          "startTime": {
-           "hour": "12",
-           "minute": "00",
-           "period": "AM"
-          }
+          "label": "Winter Break"
          }
         ]
        }
@@ -7210,128 +6416,6 @@
    "hours": {
     "seasonalHours": [
      {
-      "from": "2026-11-23T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Monday",
-         "Tuesday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "10",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "08",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-24T23:59:00Z"
-     },
-     {
-      "from": "2026-11-25T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Wednesday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "06",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "08",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-25T23:59:00Z"
-     },
-     {
-      "from": "2026-11-26T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Thursday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Thanksgiving"
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-26T23:59:00Z"
-     },
-     {
-      "from": "2026-11-27T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Friday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "02",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "09",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-27T23:59:00Z"
-     },
-     {
-      "from": "2026-11-28T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Saturday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "09",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "09",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-28T23:59:00Z"
-     },
-     {
       "from": "2026-12-16T06:00:00Z",
       "openingHours": [
        {
@@ -7359,32 +6443,6 @@
      },
      {
       "from": "2026-12-17T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Thursday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "06",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "08",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-12-17T23:59:00Z"
-     },
-     {
-      "from": "2026-12-18T06:00:00Z",
       "openingHours": [
        {
         "days": [
@@ -7479,53 +6537,6 @@
    "description": "The Spice Market station at Village House offers Halal Comfort Food from a wide variety of global cuisines including Asian, Mexican, Creole, Indian, and more.\r\n\r\n[Today's menu with allergen & nutritional information - listed under Showcase.](https://washudining.sodexomyway.com/en-us/locations/village-house-dining)",
    "hours": {
     "seasonalHours": [
-     {
-      "from": "2026-11-23T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Monday",
-         "Tuesday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "08",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "05",
-           "minute": "00",
-           "period": "PM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-24T23:59:00Z"
-     },
-     {
-      "from": "2026-11-25T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Wednesday",
-         "Thursday",
-         "Friday",
-         "Saturday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Thanksgiving Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-28T23:59:00Z"
-     },
      {
       "from": "2026-12-17T06:00:00Z",
       "openingHours": [
@@ -7704,6 +6715,6 @@
    "slug": "west-campus-cafe"
   }
  ],
- "sha256": "21e75a0c0618cee60af45908a6c3e113f99f80d1bfe4c7c4a18c60ced6241e4e",
+ "sha256": "a6c67196a316053d3ff75f90b19d8b76ba6cd41b86d0d822756464df246f1ac4",
  "source": "https://washudining.sodexomyway.com/en-us/locations"
 }
