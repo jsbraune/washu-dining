@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-17T17:16:26+00:00",
+ "fetchedAt": "2026-12-17T20:40:00+00:00",
  "locations": [
   {
    "building": "Village House",
@@ -2685,7 +2685,7 @@
         ],
         "hours": [
          {
-          "allDay": "true",
+          "allDay": "false",
           "finishTime": {
            "hour": "12",
            "minute": "00",
@@ -3191,7 +3191,7 @@
    "hours": {
     "seasonalHours": [
      {
-      "from": "2025-05-20T06:00:00Z",
+      "from": "2026-12-17T06:00:00Z",
       "openingHours": [
        {
         "days": [
@@ -3205,36 +3205,13 @@
         ],
         "hours": [
          {
-          "allDay": false,
-          "label": "Summer Hours - "
+          "allDay": "false",
+          "label": "Winter Break"
          }
         ]
        }
       ],
-      "to": "2025-08-14T23:59:59Z"
-     },
-     {
-      "from": "2025-08-15T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Monday",
-         "Tuesday",
-         "Wednesday",
-         "Thursday",
-         "Friday",
-         "Saturday",
-         "Sunday"
-        ],
-        "hours": [
-         {
-          "allDay": false,
-          "label": "Open 24/7"
-         }
-        ]
-       }
-      ],
-      "to": "2025-08-24T23:59:59Z"
+      "to": "2027-01-14T23:59:00Z"
      }
     ],
     "standardHours": [
@@ -3250,7 +3227,7 @@
       ],
       "hours": [
        {
-        "allDay": true,
+        "allDay": "true",
         "label": "Open 24/7"
        }
       ]
@@ -6715,6 +6692,6 @@
    "slug": "west-campus-cafe"
   }
  ],
- "sha256": "a6c67196a316053d3ff75f90b19d8b76ba6cd41b86d0d822756464df246f1ac4",
+ "sha256": "eab348fbe9a87cc4b8a8a316c28492d3c36e2cfad876e60ec3396dadd7235f73",
  "source": "https://washudining.sodexomyway.com/en-us/locations"
 }

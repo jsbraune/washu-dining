@@ -9,7 +9,7 @@
   "laJoys-coffee-cafe",
   "west-campus-cafe"
  ],
- "generatedAt": "2026-12-17T17:22:57+00:00",
+ "generatedAt": "2026-12-17T20:45:19+00:00",
  "halls": {
   "bears-den": {
    "dates": [
@@ -92,7 +92,7 @@
    ]
   }
  },
- "lastSuccessfulFetch": "2026-12-17T17:16:26+00:00",
+ "lastSuccessfulFetch": "2026-12-17T20:40:00+00:00",
  "problems": [],
  "unmapped": []
 }
