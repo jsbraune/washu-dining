@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-18T00:56:31+00:00",
+ "fetchedAt": "2026-12-18T16:51:29+00:00",
  "locations": [
   {
    "building": "Village House",
@@ -2308,6 +2308,60 @@
    "slug": "coffeestamp"
   },
   {
+   "building": "McDonnell Pediatrics Research Building – 1st Floor",
+   "description": "Collins Farms is an ode to the owner Sophie Gianaris’s grandparent’s farm that has been in their family for decades. The farm, which grows corn and soybeans and is home to cows and horses, is where her mother grew up and where she learned an appreciation for a healthy diet. Collins Farms was founded in the Summer of 2021 in Edwardsville, IL. Collins Farms brings a gourmet experience that feels familiar. Using her grandfather’s saying, “Get your Greens!” Collins Farms is ready to share a little bit of home with our community, especially through their salads and baked goods. Collins Farms serves salads, paninis, coffee, smoothies, and desserts! Collins Farms proudly serves Exit 11 Coffee.",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-12-18T13:14:01Z",
+      "openingHours": [
+       {
+        "days": [],
+        "hours": [
+         {
+          "allDay": "false"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-03T23:59:11Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "02",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "07",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": null,
+   "lng": null,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "WashU Medicine: Collins Farm Café",
+   "slug": "collins-farm-cafe"
+  },
+  {
    "building": "Parkside Cafe",
    "description": "Collins Farms is an ode to the owner Sophie Gianaris’s grandparent’s farm that has been in their family for decades. The farm, which grows corn and soybeans and is home to cows and horses, is where her mother grew up and where she learned an appreciation for a healthy diet. Collins Farms was founded in the Summer of 2021 in Edwardsville, IL. Now here at Parkside Café, Collins Farms brings a gourmet experience that feels familiar. Using her grandfather’s saying, “Get your Greens!” Collins Farms is ready to share a little bit of home with our community, especially through their salads and baked goods. Collins Farms at Parkside Café is located at Schnuck Pavilion serving salads, paninis, coffee, smoothies, and desserts! Collins Farms at Parkside Cafe proudly serves Park Avenue Coffee.",
    "hours": {
@@ -3395,6 +3449,222 @@
    "menuLinks": [],
    "name": "Kalamata",
    "slug": "kalamata-DUCdining"
+  },
+  {
+   "building": "Mid Campus Center – 2nd Floor",
+   "description": "Kaldi’s offers a coffeehouse experience with brewed coffee and espresso beverages, fresh baked pastries & muffins, sandwiches, wraps and soups. Guests are encouraged to order and pay online to avoid wait times and congregating\r\n\r\nOrder Online Link: [Order Online | Kaldi's Coffee - MCC - WashU Med Campus](https://order.kaldiscoffee.com/order/kaldis-coffee-mcc)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-12-18T13:11:39Z",
+      "openingHours": [
+       {
+        "days": [],
+        "hours": [
+         {
+          "allDay": "false"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-03T23:59:45Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "05",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "05",
+         "minute": "30",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": null,
+   "lng": null,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "WashU Medicine: Kaldi’s Coffee - MCC Kaldi’s Café, FL2",
+   "slug": "kaldis-cafe-fl2"
+  },
+  {
+   "building": "Jeffrey T. Fort Neuroscience Research Building, 3rd Floor",
+   "description": "Kaldi’s offers a coffeehouse experience with brewed coffee and espresso beverages, fresh baked pastries & muffins, sandwiches, wraps and soups. Guests are encouraged to order and pay online to avoid wait times and congregating.\r\n\r\nOrder online link: [Kaldis | Neuroscience Research Building](https://order.incentivio.com/c/kaldis/locations/neuroscienceresearchbuilding)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-12-18T13:12:47Z",
+      "openingHours": [
+       {
+        "days": [],
+        "hours": [
+         {
+          "allDay": "false"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-03T23:59:54Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "02",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "08",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": null,
+   "lng": null,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "WashU Medicine: Kaldi’s Coffee - Jeffrey T. Fort NRB Kaldi’s Café, FL3",
+   "slug": "kalids-cafe-nrb"
+  },
+  {
+   "building": "Gary C. Werths Building at Siteman Cancer Center, 1st Floor",
+   "description": "Kaldi’s offers a coffeehouse experience with brewed coffee and espresso beverages, fresh baked pastries & muffins, sandwiches, wraps and soups. Guests are encouraged to order and pay online to avoid wait times and congregating.\r\n\r\nOrder online link: [Order Online | Kaldi's Coffee - SCC - WashU Med Campus](https://order.kaldiscoffee.com/order/kaldis-coffee-scc)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-12-18T06:00:23Z",
+      "openingHours": [
+       {
+        "days": [],
+        "hours": [
+         {
+          "allDay": "false"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-03T23:59:00Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "02",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "08",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": null,
+   "lng": null,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "WashU Medicine: Kaldi’s Coffee - Gary C. Werths Building at SCC Kaldi’s Café, FL1",
+   "slug": "kalids-cafe-scc"
+  },
+  {
+   "building": "Farrell Learning & Teaching Center – 1st Floor",
+   "description": "Kaldi’s offers a coffeehouse experience with brewed coffee and espresso beverages, fresh baked pastries & muffins, sandwiches, wraps and soups. Guests are encouraged to order and pay online to avoid wait times and congregating.\r\n\r\nOrder online link: [Order Online | Kaldi's Coffee - Farrell - WashU Med Campus](https://order.kaldiscoffee.com/order/kaldis-coffee-farrell)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-12-18T13:13:23Z",
+      "openingHours": [
+       {
+        "days": [],
+        "hours": [
+         {
+          "allDay": "false"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-03T23:59:32Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "02",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "07",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": null,
+   "lng": null,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "WashU Medicine: Kaldi’s Coffee - FLTC Kaldi’s Café, FL1",
+   "slug": "kaslids-fltc-cafe"
   },
   {
    "building": "Law Cafe",
@@ -5073,6 +5343,60 @@
    "slug": "semolinas-bears-den"
   },
   {
+   "building": "McDonnell Medical Sciences Building – 1st Floor",
+   "description": "Managed by Sodexo, Shell Café offers a variety of made-to-order grill items, a daily Chef's Table station, specialty pizzas, soups and a fresh salad bar. Grab n’ go items, fountain beverages, and bottled beverages are also available.\r\n\r\nStations Include:\r\n\r\n- Bistro Grille\r\n- Chef's Table\r\n- Oodles (Noodles)\r\n- Seasons (Salad)\r\n- Simmer (Soup)\r\n- Slices (Pizza)",
+   "hours": {
+    "seasonalHours": [
+     {
+      "from": "2026-12-18T13:09:33Z",
+      "openingHours": [
+       {
+        "days": [],
+        "hours": [
+         {
+          "allDay": "false"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-03T23:59:43Z"
+     }
+    ],
+    "standardHours": [
+     {
+      "days": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "02",
+         "minute": "00",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "07",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "lat": null,
+   "lng": null,
+   "menuIds": [],
+   "menuLinks": [],
+   "name": "WashU Medicine: Shell Café",
+   "slug": "shell-cafe"
+  },
+  {
    "building": "Bear's Den",
    "description": "Our Simple Servings menu items are made without the top 9 major food allergens: Eggs, Gluten, Milk, Peanuts, Sesame, Shellfish, Soy, Tree Nuts and Wheat.\r\n\r\nTo ensure the safety of our students, we minimize cross-contact through enhanced sanitation procedures, dedicated cooking spaces, frequent staff trainings, and process monitoring.\r\n\r\nAlso find Simple Servings at the DUC and the Village.\r\n\r\n[Today's menu with nutritional information.](https://washudining.sodexomyway.com/en-us/locations/bears-den)",
    "hours": {
@@ -6323,6 +6647,6 @@
    "slug": "west-campus-cafe"
   }
  ],
- "sha256": "506d50cc004a79519b97527ab73a2df706ff53091891401ce1e410a1c2db0a8f",
+ "sha256": "eb9b8029a8e916581cb201e49d07e1356675a23169df51f4ca71abdd098a8356",
  "source": "https://washudining.sodexomyway.com/en-us/locations"
 }
