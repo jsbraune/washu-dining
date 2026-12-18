@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-17T20:40:00+00:00",
+ "fetchedAt": "2026-12-18T00:56:31+00:00",
  "locations": [
   {
    "building": "Village House",
@@ -1045,27 +1045,6 @@
    "hours": {
     "seasonalHours": [
      {
-      "from": "2026-11-25T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Wednesday",
-         "Thursday",
-         "Friday",
-         "Saturday",
-         "Sunday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Thanksgiving Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-29T23:59:00Z"
-     },
-     {
       "from": "2026-12-17T06:00:00Z",
       "openingHours": [
        {
@@ -1768,51 +1747,11 @@
    "hours": {
     "seasonalHours": [
      {
-      "from": "2026-10-03T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Saturday",
-         "Sunday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Fall Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-10-04T23:59:00Z"
-     },
-     {
-      "from": "2026-11-25T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Wednesday",
-         "Thursday",
-         "Friday",
-         "Saturday",
-         "Sunday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Thanksgiving Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-29T23:59:00Z"
-     },
-     {
       "from": "2026-12-17T06:00:00Z",
       "openingHours": [
        {
         "days": [
-         "Thursday",
-         "Friday"
+         "Thursday"
         ],
         "hours": [
          {
@@ -1831,13 +1770,14 @@
         ]
        }
       ],
-      "to": "2026-12-18T23:59:00Z"
+      "to": "2026-12-17T23:59:00Z"
      },
      {
-      "from": "2026-12-19T06:00:00Z",
+      "from": "2026-12-18T06:00:00Z",
       "openingHours": [
        {
         "days": [
+         "Friday",
          "Saturday",
          "Sunday"
         ],
@@ -1884,51 +1824,10 @@
       "openingHours": [
        {
         "days": [
-         "Thursday",
-         "Friday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Winter Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-12-25T23:59:00Z"
-     },
-     {
-      "from": "2026-12-26T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Saturday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "03",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "09",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-12-26T23:59:00Z"
-     },
-     {
-      "from": "2026-12-27T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
          "Monday",
+         "Thursday",
+         "Friday",
+         "Saturday",
          "Sunday"
         ],
         "hours": [
@@ -2747,27 +2646,6 @@
    "hours": {
     "seasonalHours": [
      {
-      "from": "2026-11-25T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Wednesday",
-         "Thursday",
-         "Friday",
-         "Saturday",
-         "Sunday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Thanksgiving Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-29T23:59:00Z"
-     },
-     {
       "from": "2026-12-17T06:00:00Z",
       "openingHours": [
        {
@@ -2843,27 +2721,6 @@
    "hours": {
     "seasonalHours": [
      {
-      "from": "2026-11-25T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Wednesday",
-         "Thursday",
-         "Friday",
-         "Saturday",
-         "Sunday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Thanksgiving Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-29T23:59:00Z"
-     },
-     {
       "from": "2026-12-17T06:00:00Z",
       "openingHours": [
        {
@@ -2888,13 +2745,14 @@
         ]
        }
       ],
-      "to": "2026-12-18T23:59:00Z"
+      "to": "2026-12-17T23:59:00Z"
      },
      {
-      "from": "2026-12-19T06:00:00Z",
+      "from": "2026-12-18T23:59:00Z",
       "openingHours": [
        {
         "days": [
+         "Friday",
          "Saturday",
          "Sunday"
         ],
@@ -2941,51 +2799,10 @@
       "openingHours": [
        {
         "days": [
-         "Thursday",
-         "Friday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Winter Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-12-25T23:59:00Z"
-     },
-     {
-      "from": "2026-12-26T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Saturday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "03",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "09",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-12-26T23:59:00Z"
-     },
-     {
-      "from": "2026-12-27T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
          "Monday",
+         "Thursday",
+         "Friday",
+         "Saturday",
          "Sunday"
         ],
         "hours": [
@@ -3323,55 +3140,6 @@
    "hours": {
     "seasonalHours": [
      {
-      "from": "2026-11-21T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Monday",
-         "Tuesday",
-         "Wednesday",
-         "Thursday",
-         "Friday",
-         "Saturday",
-         "Sunday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Thanksgiving Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-30T23:59:00Z"
-     },
-     {
-      "from": "2026-11-20T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Friday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "03",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "11",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-20T23:59:00Z"
-     },
-     {
       "from": "2026-12-17T06:00:00Z",
       "openingHours": [
        {
@@ -3558,27 +3326,6 @@
    "description": "The Kalamata station at the DUC serves menu items inspired by Eastern Mediterranean cuisine, and is all Halal. This station features falafel, gyros, rice bowls, souvlaki, sides, and dips.\r\n\r\n \r\n\r\n[Today's menu with allergen & nutritional information - listed under Showcase.](https://washudining.sodexomyway.com/en-us/locations/duc-dining)",
    "hours": {
     "seasonalHours": [
-     {
-      "from": "2026-11-25T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Wednesday",
-         "Thursday",
-         "Friday",
-         "Saturday",
-         "Sunday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Thanksgiving Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-29T23:59:00Z"
-     },
      {
       "from": "2026-12-17T06:00:00Z",
       "openingHours": [
@@ -4905,53 +4652,6 @@
    "hours": {
     "seasonalHours": [
      {
-      "from": "2026-11-25T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Wednesday",
-         "Thursday",
-         "Friday",
-         "Saturday",
-         "Sunday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Thanksgiving Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-29T23:59:00Z"
-     },
-     {
-      "from": "2026-11-20T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Friday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "03",
-           "minute": "00",
-           "period": "PM"
-          },
-          "startTime": {
-           "hour": "11",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-20T23:59:00Z"
-     },
-     {
       "from": "2026-12-17T06:00:00Z",
       "openingHours": [
        {
@@ -5485,27 +5185,6 @@
    "hours": {
     "seasonalHours": [
      {
-      "from": "2026-11-25T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Wednesday",
-         "Thursday",
-         "Friday",
-         "Saturday",
-         "Sunday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Thanksgiving Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-29T23:59:00Z"
-     },
-     {
       "from": "2026-12-17T06:00:00Z",
       "openingHours": [
        {
@@ -5580,54 +5259,6 @@
    "description": "Simple Servings Plus is reserved for students with food allergies or dietary restrictions. To ensure safety and quality of the program, it’s customizable and made-to-order for students on the allergen-friendly student list. The Simple Servings Plus menu can only be ordered through Grubhub and is also prepared without the top 9 food allergens and prevent cross-contact.\r\n\r\nBefore using Simple Servings Plus, students need approval from a registered dietitian, who will coordinate with the culinary team to meet their dietary needs.\r\n\r\n***Grubhub:***\r\n\r\nMonday through Friday: 11 am to 7 pm",
    "hours": {
     "seasonalHours": [
-     {
-      "from": "2026-10-02T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Friday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "finishTime": {
-           "hour": "03",
-           "minute": "00",
-           "period": "PM"
-          },
-          "label": "Fall Break",
-          "startTime": {
-           "hour": "11",
-           "minute": "00",
-           "period": "AM"
-          }
-         }
-        ]
-       }
-      ],
-      "to": "2026-10-02T23:59:00Z"
-     },
-     {
-      "from": "2026-11-25T06:00:00Z",
-      "openingHours": [
-       {
-        "days": [
-         "Wednesday",
-         "Thursday",
-         "Friday",
-         "Saturday",
-         "Sunday"
-        ],
-        "hours": [
-         {
-          "allDay": "false",
-          "label": "Thanksgiving Break"
-         }
-        ]
-       }
-      ],
-      "to": "2026-11-29T23:59:00Z"
-     },
      {
       "from": "2026-12-17T06:00:00Z",
       "openingHours": [
@@ -6692,6 +6323,6 @@
    "slug": "west-campus-cafe"
   }
  ],
- "sha256": "eab348fbe9a87cc4b8a8a316c28492d3c36e2cfad876e60ec3396dadd7235f73",
+ "sha256": "506d50cc004a79519b97527ab73a2df706ff53091891401ce1e410a1c2db0a8f",
  "source": "https://washudining.sodexomyway.com/en-us/locations"
 }

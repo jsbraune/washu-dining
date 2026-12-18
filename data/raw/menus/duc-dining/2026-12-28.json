@@ -1178,7 +1178,7 @@
        "addedSugar": "",
        "addons": [],
        "allergens": [],
-       "calcium": "20mg",
+       "calcium": "19mg",
        "calories": "87",
        "caloriesFromFat": "21",
        "carbohydrates": "3g",
@@ -3575,10 +3575,10 @@
    "name": "Lunch"
   }
  ],
- "fetchedAt": "2026-12-13T16:28:29+00:00",
+ "fetchedAt": "2026-12-18T00:56:31+00:00",
  "hall": "duc-dining",
  "itemCount": 72,
  "locationId": "56412002",
  "menuId": "1410814",
- "sha256": "767b036d2db3f7919d99ced03b220ae6d3062958a2010ecc9449d24458adbd72"
+ "sha256": "ea5dfe4145ac6a60f55fdae0559d09b5972196fa1614acdf10bd1b4931e70292"
 }
