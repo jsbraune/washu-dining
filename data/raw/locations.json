@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-18T16:51:29+00:00",
+ "fetchedAt": "2026-12-19T00:51:31+00:00",
  "locations": [
   {
    "building": "Village House",
@@ -3456,10 +3456,13 @@
    "hours": {
     "seasonalHours": [
      {
-      "from": "2026-12-18T13:11:39Z",
+      "from": "2026-12-24T06:00:00Z",
       "openingHours": [
        {
-        "days": [],
+        "days": [
+         "Thursday",
+         "Friday"
+        ],
         "hours": [
          {
           "allDay": "false"
@@ -3467,7 +3470,24 @@
         ]
        }
       ],
-      "to": "2027-01-03T23:59:45Z"
+      "to": "2026-12-25T23:59:00Z"
+     },
+     {
+      "from": "2026-12-31T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday",
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-01T23:59:00Z"
      }
     ],
     "standardHours": [
@@ -3494,6 +3514,17 @@
         }
        }
       ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false"
+       }
+      ]
      }
     ]
    },
@@ -3510,10 +3541,13 @@
    "hours": {
     "seasonalHours": [
      {
-      "from": "2026-12-18T13:12:47Z",
+      "from": "2026-12-24T06:00:00Z",
       "openingHours": [
        {
-        "days": [],
+        "days": [
+         "Thursday",
+         "Friday"
+        ],
         "hours": [
          {
           "allDay": "false"
@@ -3521,7 +3555,24 @@
         ]
        }
       ],
-      "to": "2027-01-03T23:59:54Z"
+      "to": "2026-12-25T23:59:00Z"
+     },
+     {
+      "from": "2026-12-31T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday",
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-01T23:59:00Z"
      }
     ],
     "standardHours": [
@@ -3546,6 +3597,17 @@
          "minute": "00",
          "period": "AM"
         }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false"
        }
       ]
      }
@@ -3564,10 +3626,13 @@
    "hours": {
     "seasonalHours": [
      {
-      "from": "2026-12-18T06:00:23Z",
+      "from": "2026-12-24T06:00:00Z",
       "openingHours": [
        {
-        "days": [],
+        "days": [
+         "Thursday",
+         "Friday"
+        ],
         "hours": [
          {
           "allDay": "false"
@@ -3575,7 +3640,49 @@
         ]
        }
       ],
-      "to": "2027-01-03T23:59:00Z"
+      "to": "2026-12-25T23:59:00Z"
+     },
+     {
+      "from": "2026-12-31T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday"
+        ],
+        "hours": [
+         {
+          "allDay": "false",
+          "finishTime": {
+           "hour": "02",
+           "minute": "00",
+           "period": "PM"
+          },
+          "startTime": {
+           "hour": "07",
+           "minute": "00",
+           "period": "AM"
+          }
+         }
+        ]
+       }
+      ],
+      "to": "2026-12-31T23:59:00Z"
+     },
+     {
+      "from": "2027-01-01T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-01T23:59:00Z"
      }
     ],
     "standardHours": [
@@ -3584,22 +3691,52 @@
        "Monday",
        "Tuesday",
        "Wednesday",
-       "Thursday",
+       "Thursday"
+      ],
+      "hours": [
+       {
+        "allDay": "false",
+        "finishTime": {
+         "hour": "04",
+         "minute": "30",
+         "period": "PM"
+        },
+        "startTime": {
+         "hour": "07",
+         "minute": "00",
+         "period": "AM"
+        }
+       }
+      ]
+     },
+     {
+      "days": [
        "Friday"
       ],
       "hours": [
        {
         "allDay": "false",
         "finishTime": {
-         "hour": "02",
+         "hour": "03",
          "minute": "00",
          "period": "PM"
         },
         "startTime": {
-         "hour": "08",
+         "hour": "07",
          "minute": "00",
          "period": "AM"
         }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false"
        }
       ]
      }
@@ -3618,10 +3755,13 @@
    "hours": {
     "seasonalHours": [
      {
-      "from": "2026-12-18T13:13:23Z",
+      "from": "2026-12-24T06:00:00Z",
       "openingHours": [
        {
-        "days": [],
+        "days": [
+         "Thursday",
+         "Friday"
+        ],
         "hours": [
          {
           "allDay": "false"
@@ -3629,7 +3769,24 @@
         ]
        }
       ],
-      "to": "2027-01-03T23:59:32Z"
+      "to": "2026-12-25T23:59:00Z"
+     },
+     {
+      "from": "2026-12-31T06:00:00Z",
+      "openingHours": [
+       {
+        "days": [
+         "Thursday",
+         "Friday"
+        ],
+        "hours": [
+         {
+          "allDay": "false"
+         }
+        ]
+       }
+      ],
+      "to": "2027-01-01T23:59:00Z"
      }
     ],
     "standardHours": [
@@ -3651,9 +3808,20 @@
         },
         "startTime": {
          "hour": "07",
-         "minute": "00",
+         "minute": "30",
          "period": "AM"
         }
+       }
+      ]
+     },
+     {
+      "days": [
+       "Saturday",
+       "Sunday"
+      ],
+      "hours": [
+       {
+        "allDay": "false"
        }
       ]
      }
@@ -6647,6 +6815,6 @@
    "slug": "west-campus-cafe"
   }
  ],
- "sha256": "eb9b8029a8e916581cb201e49d07e1356675a23169df51f4ca71abdd098a8356",
+ "sha256": "9c36b278aefa9217dd4cc1ea9609910330e0719a30fb0746188d66e48f4bc876",
  "source": "https://washudining.sodexomyway.com/en-us/locations"
 }
