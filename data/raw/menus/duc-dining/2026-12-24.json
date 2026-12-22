@@ -3347,12 +3347,12 @@
        "polyunsaturatedFat": "1g",
        "portion": "ENTREE",
        "portionSize": "ENTREE",
-       "potassium": "250mg",
+       "potassium": "251mg",
        "price": 0.0,
        "protein": "21g",
        "saturatedFat": "4g",
        "sizes": [],
-       "sodium": "288mg",
+       "sodium": "289mg",
        "sugar": "0",
        "transFat": "0",
        "vitaminA": "14mcg",
@@ -3467,10 +3467,10 @@
    "name": "Lunch"
   }
  ],
- "fetchedAt": "2026-12-13T16:28:29+00:00",
+ "fetchedAt": "2026-12-22T18:05:10+00:00",
  "hall": "duc-dining",
  "itemCount": 70,
  "locationId": "56412002",
  "menuId": "1410814",
- "sha256": "69c5a310205255677d6b9f5e626e0b509042563754ea2725d58a8f6e3d926f94"
+ "sha256": "361c2d5ea9355765c000c9e5a6a7905c9b68527b0491c5629616ff40aae212b3"
 }
